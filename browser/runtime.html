@@ -3,11 +3,67 @@
 <script src="pyodide.js"></script>
 <script>
 const statusLine=document.getElementById("startup");
+let interpretTopic;
+const modelState=document.querySelector("#model-state")
+let worker,ready=false,sequence=0
+const waiting=new Map()
+function stopModel(){
+  if(worker) worker.terminate()
+  worker=null
+  ready=false
+  for(const finish of waiting.values())finish(null)
+  modelState.textContent="Local rules active · Language model unavailable"
+}
+function startModel(){
+  if(worker) return
+  if(navigator.connection?.saveData){
+    modelState.textContent="Local rules active · Data Saver"
+    return
+  }
+  modelState.textContent="Loading on-device language model…"
+  try {
+    worker=new Worker("intent.js?v=__BUILD__")
+    worker.onerror=stopModel
+    worker.onmessage=({data})=>{
+      if(data.failed) return stopModel()
+      if(data.ready){
+        ready=true
+        modelState.textContent="On-device language model ready · SmolLM2"
+      }
+      if(data.progress)modelState.textContent="Loading on-device language model · "+data.progress+"%"
+      if(data.turn)waiting.get(data.turn)?.(data.topic)
+    }
+  } catch {stopModel()}
+}
+async function assist(result){
+  if(ready)modelState.textContent="On-device language model ready · SmolLM2"
+  if(result.paused || !result.session) return result
+  if(result.warm) startModel()
+  if(result.dialogue){
+    let topic=null
+    if(ready){
+      topic=await new Promise(resolve=>{
+        const turn=++sequence
+        const timeout=setTimeout(()=>waiting.get(turn)?.(null),4500)
+        waiting.set(turn,value=>{clearTimeout(timeout);waiting.delete(turn);resolve(value)})
+        worker.postMessage({...result.dialogue,turn})
+      })
+    }
+    const interpret=interpretTopic
+    const focus=JSON.parse(interpret(result.dialogue.question,topic??-1,!!result.dialogue.lookup))
+    if(focus.reply)result.reply=focus.reply
+    result.focus=focus.index
+    result.interpreter=topic===null?"rules":"SmolLM2"
+    if(topic!==null)modelState.textContent="Follow-up interpreted on device · SmolLM2 + rules"
+  }
+  return result
+}
 const engine=Promise.all([loadPyodide({indexURL:new URL("./",location.href).href}),fetch("guide.json?v=__BUILD__").then(r=>r.json())]).then(([py,files])=>{
 for(const dir of ["mediguide","skills","data"])py.FS.mkdirTree(py.FS.cwd()+"/"+dir);
 for(const [path,body] of Object.entries(files))py.FS.writeFile(path,body);
 py.runPython(files["bridge.py"]);
 statusLine.textContent="Fictional cases only · No live bookings · Search stays in this browser";
+interpretTopic=py.globals.get("focus_topic");
 return py.globals.get("respond");
 }).catch(e=>{statusLine.textContent="Guide unavailable. Reload to try again.";throw e});
 let matcher;
@@ -16,7 +72,7 @@ async function localRequest(path,options={}) {
   const raw=options.body||"{}";
   const first=run(path,raw);
   const {encode}=JSON.parse(first);
-  if(!encode) return new Response(first);
+  if(!encode) return path==="/api/chat" ? Response.json(await assist(JSON.parse(first))) : new Response(first);
   statusLine.textContent="Searching locally… Loading the local search model.";
   let similarities={};
   try {
@@ -28,7 +84,8 @@ async function localRequest(path,options={}) {
     statusLine.textContent="Course demo · Using keyword search · Fictional cases only";
     matcher=null;
   }
-  return new Response(run(path,JSON.stringify({...JSON.parse(raw),similarities})));
+  const answer=JSON.parse(run(path,JSON.stringify({...JSON.parse(raw),similarities})));
+  return Response.json(path==="/api/chat" ? await assist(answer) : answer);
 }
 
 </script>

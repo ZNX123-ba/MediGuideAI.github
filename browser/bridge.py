@@ -26,6 +26,9 @@ def request(path, data):
         raise ValueError("Unknown local request")
     if not data.get("session"):
         agent = Agent(course_only=True)
+    previous = agent.profile.previous
+    had_booking = agent.profile.booked or agent.profile.order_only
+    discussed = agent.profile.discussed_service
     b = data.get("booking")
     text = data.get("message", "")
     # Only structured form submissions may use the booking path.
@@ -37,8 +40,29 @@ def request(path, data):
     else:
         reply = agent.run(text, web=True)
     p = agent.profile
-    return dict(reply=reply, session="local", paused=bool(p.escalation),
-                department=p.department or TRIAGE.get(p.pending, {}).get("department", ""))
+    clinic = p.department or TRIAGE.get(p.pending, {}).get("department","")
+    service = SERVICES.get(p.service_id,{}).get("service_name","")
+    paused = bool(p.escalation or "Routine plan paused" in reply)
+    state = {} if paused else dict(age=p.age,sex=p.sex,duration=p.duration,
+        day=p.appointment_day,time=p.appointment_time,service=p.service_id,solo=p.test_only,
+        clinic=clinic,booked=p.booked,serviceName=service)
+    result = dict(reply=reply, session="local", paused=paused, department=clinic,
+                  state=state,warm=bool(not paused and (clinic or p.booked or p.discussed_service)))
+    if b:
+        p.previous=text[:300]
+    if (not b and discussed and discussed==p.discussed_service and not paused and not p.pending
+            and not (p.booked or p.order_only or p.clarification or p.pending_exam)
+            and "The available records do not confirm a department." in reply
+            and text.strip().endswith("?")):
+        result["dialogue"]=dict(visit=SERVICES[discussed]["service_name"],previous=previous,
+                                question=text,lookup=True)
+    if (not b and had_booking and (p.booked or p.order_only) and not paused and not p.pending
+            and "Pending appointment" not in reply and "[Pre-Visit Prep Pack]" in reply
+            and (text.endswith("?") or text.lower().startswith(("what","when","which","how","where","can ","do ","will ","is ","may ")))
+            and not any(x in text.lower() for x in ("booked","scheduled","confirmed","cancel"))):
+        result["dialogue"]=dict(visit=", ".join(filter(None,[clinic,service,p.appointment_day,p.appointment_time])),
+                                previous=previous,question=text)
+    return result
 
 
 def respond(path, raw):
@@ -56,3 +80,11 @@ def respond(path, raw):
         return json.dumps({"encode":str(query)})
     finally:
         INDEX.similarities = None
+
+
+def focus_topic(question, model_choice, lookup=False):
+    from mediguide.agent import followup_topic
+    index = followup_topic(question,model_choice)
+    if lookup:
+        return json.dumps({"reply":agent.service_followup(index)})
+    return json.dumps({"index": index})

@@ -1,22 +1,9 @@
 {
-  "policy": "Use the exact booked test and the ordering team’s instructions. Confirm food, water and medication instructions with the team. No blanket eight-hour fasting rule applies.",
-  "by_exam": {
-    "chest_xray": "SVC002",
-    "abdominal_ultrasound": "SVC003",
-    "pelvic_ultrasound": "SVC004",
-    "blood_test": "SVC001",
-    "gastroscopy": "SVC013",
-    "colonoscopy": "SVC014",
-    "bp_monitor": "SVC015",
-    "audiometry": "SVC023"
-  },
+  "confirmed": "preparation",
   "special": {
-    "menstruation": "Tell the team if you are menstruating and ask whether the exact exam has cycle-specific instructions.",
-    "pregnancy": "If pregnancy is possible, tell imaging staff before any X-ray. The team will decide how to proceed.",
-    "fasting": "Follow the exact instructions on the test order. Confirm the fasting interval and water rules with the ordering team."
+    "menstruating": ["period", "menstr", "cycle"],
+    "possible_pregnancy": ["pregnan"],
+    "fasting": ["fast", "food", "eat", "drink"]
   },
-  "consultation": "Follow the appointment letter. Confirm any separately ordered test before fasting or changing your routine.",
-  "consultation_notes": {
-    "Otorhinolaryngology (ENT)": "For an ENT consultation, note when symptoms began and any changes in hearing. If hearing suddenly drops, alert the on-site nurse immediately."
-  }
+  "unconfirmed": "Follow your appointment letter. A consultation alone does not establish a fasting or test requirement."
 }

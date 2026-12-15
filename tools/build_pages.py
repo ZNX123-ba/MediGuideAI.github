@@ -33,6 +33,9 @@ def check_generated():
 def build():
     check_generated()
     package = {"data/"+k:v for k,v in DOCS.items()}
+    for skill in ("prep_rules","time_simulation","materials_checklist","escort_logic","wayfinding"):
+        path = f"skills/{skill}.json"
+        package[path] = (ROOT/path).read_text()
     package["data/__init__.py"] = ""
     for name in ("agent","booking","catalog","context","followup","guidance","library","rules","safety","visit","__init__"):
         path = "mediguide/"+name+".py"
@@ -51,7 +54,9 @@ def build():
     assert len(matrix)==len(keys)*5*384*4
     terms = json.dumps({"keys":keys, "vocab":vocab},ensure_ascii=False,sort_keys=True,separators=(",",":"))
     guide = json.dumps(package,ensure_ascii=False,sort_keys=True,separators=(",",":"))
-    fingerprint = hashlib.sha256(guide.encode()+terms.encode()+matrix).hexdigest()[:12]
+    shutil.copyfile(BROWSER/"intent.js", DEST/"intent.js")
+    fingerprint = hashlib.sha256(guide.encode()+terms.encode()+matrix+
+        (DEST/"intent.js").read_bytes()+(DEST/"intent/manifest.json").read_bytes()).hexdigest()[:12]
     page = (ROOT/"mediguide/web.html").read_text()
     start, end = page.index("<!-- runtime -->"), page.index("<!-- end runtime -->")
     page = page[:start]+(BROWSER/"runtime.html").read_text()+page[end+len("<!-- end runtime -->"):]

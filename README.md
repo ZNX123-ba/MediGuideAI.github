@@ -26,7 +26,19 @@ The 13 files listed in `mediguide/library.py` are pinned by digest in `data/mani
 | `workflow.txt`, supplied `README.md` | Workflow and interpretation conventions, available for review separately from clinical entries |
 | `visit_plan.py`, `export_cards.py` | Runtime plan composition and build-time regeneration checks |
 
-The library finds 119 unique IDs. Plan and test vectors can rank reference matches but cannot select a clinic or confirm an order. Language recognition, safety checks and the fixed disclaimer are application controls. The separate mock logistics under `skills/` and the experimental dialogue adapter are excluded from the published bundle. Neither the website nor the command-line entry point enables external model calls. The app can miss phrasings and return an incorrect match. Its coverage tests are not clinical validation.
+The library finds 119 unique IDs. Plan and test vectors can rank reference matches but cannot select a clinic or confirm an order. Language recognition, safety checks and the fixed disclaimer are application controls. The earlier fictional logistics in `legacy/mock_skills/` and the experimental remote adapter are excluded from the published bundle. Neither the website nor the command-line entry point enables external model calls. The app can miss phrasings and return an incorrect match. Its coverage tests are not clinical validation.
+
+## Local dialogue and visit planning
+
+The GitHub Pages edition runs the Python agent in Pyodide. The five JSON files in `skills/` control the fields and rules evaluated by `mediguide/visit.py`. The build copies each file into `docs/guide.json`. The application reads them from its in-memory file system. The supplied `compose` and `navigation_reply` functions format eligible case plans. A booking adds a five-part pack. The timing calculation uses the reported time and structured allowances, with separate handling for integrated, consecutive and later visits. A reported booking does not reserve a hospital slot.
+
+After a clinic or service is identified, a worker can load SmolLM2-135M-Instruct from the same site (about 99 MB on first use). The worker reads the last message, the current question and relevant visit details to select a follow-up topic. Its output vocabulary contains only preparation, time, documents, companion, location and other. The agent retains the fictional profile, checks warnings first and handles explicit instructions deterministically. The model can route an indirect service question or bring a relevant part of the pack to the top. It cannot clear a clinical check, confirm an order or generate medical facts. Mistakes are possible. Expand the full plan to check all five sections. New case clears the active dialogue.
+
+The page works in rules mode during startup, with Data Saver enabled, on timeout or if the worker fails. The Python development server and CLI use rules without the browser worker. There is no hospital booking integration. Only the uploaded information can supply times, directions or test instructions.
+
+### Model provenance
+
+The bundled weights derive from HuggingFaceTB/SmolLM2-135M-Instruct (Apache 2.0, see `docs/licenses/smollm2.txt`). The optional release tool `python tools/build_intent.py PATH` expects the original `onnx/model_q4.onnx` and `tokenizer.json` together under PATH as `model_q4.onnx` and `tokenizer.json`. It needs onnx, onnxruntime and numpy. It verifies the source model digest, quantizes the token embeddings to int8, restricts the output projection to six tokens and splits the graph into checksummed files. It is unnecessary for a normal page build.
 
 ## Run and publish
 

@@ -3,19 +3,17 @@ import re
 from dataclasses import asdict, dataclass
 
 from .followup import HEARING, NEGATIVE, CLARIFY, hearing_reply
-from .booking import CANCELLED, CONFIRMED, DAY, booked_clinic, read_time
+from .booking import CANCELLED, CONFIRMED, DAY, booked_clinic, read_time, ORDER, POSSIBLE, confirmed_order
 from .rules import Skills, rows
 from .search import INDEX
-from data.visit_plan import LINKS
+from data.visit_plan import LINKS, DISCLAIMER
 from .context import context, named_services, topic_match
-from .visit import source_pack, test_details, standalone_pack
+from .visit import source_pack, test_details, navigation
 from .library import ROUTING, ALIASES, normal
 from .guidance import (Directory, UNKNOWN, ASK_TEST, UNSUPPORTED, NEGATED_TEST,
                        check_answer, ambiguity, reference_case, options_text, resolve_exam)
 from .safety import medication_request, normalize_message, screen, signals
 
-DISCLAIMER = ("Disclaimer: I am an AI triage assistant. This suggestion is for reference only and does not "
-              "constitute a medical diagnosis. Please consult a doctor for professional medical advice.")
 PACK_LABELS = ("Exam Precautions", "Estimated Timeline", "Materials Checklist", "Escort Advice", "Navigation")
 AGE = re.compile(r"\b(?:age\s*[:=]?\s*|i(?: am|'m)\s+)(\d{1,3})\b|\b(\d{1,3})[- ]year[s -]*old\b", re.I)
 SEX = re.compile(r"\b(female|male|woman|man|nonbinary|non-binary|prefer not to say)\b", re.I)
@@ -49,7 +47,10 @@ class Profile:
     escalation: str = ""
     discussed_service: str = ""
     test_only: bool = False
+    order_only: bool = False
     pending_exam: str = ""
+    confirm_service: str = ""
+    previous: str = ""
     skin_reported: bool = False
     medicine_reported: bool = False
     emergency_help: bool = False
@@ -88,6 +89,7 @@ def wording(text):
 class Agent:
     def __init__(self, dialogue=None, in_hospital=True, course_only=False):
         self.profile = Profile()
+        self.course_only = course_only
         self.dialogue = dialogue
         self.in_hospital = in_hospital
         self.skills = Directory() if course_only else Skills()
@@ -129,14 +131,14 @@ class Agent:
 
     def clear_booking(self):
         p = self.profile
-        p.discussed_service = p.pending_exam = ""
-        p.test_only = False
+        p.discussed_service = p.pending_exam = p.confirm_service = ""
+        p.order_only = p.test_only = False
         p.booked = False
         p.service_id = p.exam = p.session = p.appointment_time = p.appointment_day = ""
         p.fasting = p.surgery = False
         p.sedation = None
 
-    def extract(self, text, interpreted):
+    def demographics(self, text, interpreted):
         profile = self.profile
         age = AGE.search(text)
         if not age and "age" in interpreted:
@@ -154,6 +156,9 @@ class Agent:
         if interpreted.get("symptoms") and not profile.symptoms:
             profile.symptoms = interpreted["symptoms"]
 
+    def extract(self, text, interpreted):
+        self.demographics(text, interpreted)
+        profile = self.profile
         lower = text.lower().replace("’", "'")
         if CANCELLED.search(lower):
             self.clear_booking()
@@ -182,6 +187,15 @@ class Agent:
 
         if not profile.booked:
             return
+        self.read_slot(lower)
+        if isinstance(self.skills,Directory):
+            return
+        self.mock_exam(lower)
+
+    def read_slot(self,lower):
+        profile = self.profile
+        if re.search(r"^(?:can|will|would|could|should|how|when|what|do|is|may)\b",lower,re.I) and not CONFIRMED.search(lower):
+            return
         day = DAY.search(lower)
         if day:
             profile.appointment_day = day.group().capitalize()
@@ -192,6 +206,8 @@ class Agent:
         elif re.search(r"\b(morning|afternoon)\b", lower):
             profile.session = "morning" if "morning" in lower else "afternoon"
             profile.appointment_time = ""
+    def mock_exam(self, lower):
+        profile = self.profile
         exams = [key for key, row in self.skills.catalog.items() if any(
             re.search(r"\b" + re.escape(alias) + r"\b", lower) for alias in row["aliases"])]
         if "consultation only" in lower:
@@ -207,6 +223,7 @@ class Agent:
 
     def prepare_booking(self, clinic, day, time, service_id="", sedated=False):
         p = self.profile
+        p.confirm_service = ""
         if p.escalation:
             return self.urgent(p.escalation, p.escalation == "R014")
         if clinic == "TEST_ONLY":
@@ -226,7 +243,7 @@ class Agent:
         p.booked = True
         p.department = clinic
         p.appointment_day, p.appointment_time = day, time
-        p.test_only = False
+        p.order_only = p.test_only = False
         p.pending_exam = ""
         p.discussed_service = p.service_id = service_id
         p.sedation = sedated
@@ -237,17 +254,29 @@ class Agent:
         p = self.profile
         if p.test_only and p.service_id:
             sid = p.service_id
-            return render(f"Your booked test · {self.skills.services[sid]['service_name']} [{sid}]",
-                          pack=standalone_pack(p, sid))
+            label = "Your requested test" if p.order_only else "Your booked test"
+            return render(f"{label} · {self.skills.services[sid]['service_name']} [{sid}]",
+                          pack=source_pack(self.skills, p, sid))
         heading = f"Your booked visit · {p.department}"
         if p.scenario:
             heading += f" [{p.scenario}]"
+        if p.scenario and not p.pending:
+            heading = navigation(p,p.service_id)
         return render(heading, pack=source_pack(self.skills, p, p.service_id))
 
     def run(self, text, *, web=False):
-        if web:
+        web = web or self.course_only
+        if web and not isinstance(self.skills, Directory):
             self.skills = Directory()
-        return self._turn(text, web=web)
+        reply = self._turn(text, web=web)
+        p = self.profile
+        if web and p.service_id and (p.booked or p.order_only) and "Pending appointment" not in reply and "Routine plan paused" not in reply:
+            prep = self.skills.services[p.service_id][self.skills.prep["confirmed"]]
+            if re.search(r"\b(?:eat|fast\w*|drink|water|breakfast|food|meal|lunch)\b",text,re.I) and not re.search(
+                    r"\b(?:eat|fast\w*|drink\w*|water|food|fluid\w*|meal|diet)\b",prep,re.I):
+                reply=reply.replace("1. Exam Precautions: ", "1. Exam Precautions: The records do not confirm any food or drink restrictions for this test. Check with the ordering team. ")
+        self.profile.previous = text[:300]
+        return reply
 
     def _turn(self, text, *, web=False):
         text = normalize_message(text)
@@ -318,7 +347,27 @@ class Agent:
                 and asked not in HEARING and re.fullmatch(r"(?:yes|yes i do|i do|yes i have)[.! ]*",text,re.I)
                 and self.scenarios[asked]["clarifying_question"].startswith(("Have you developed", "Are you more breathless", "Have you suddenly lost", "Has your vision"))):
             return self.urgent(asked, True)
+        self.demographics(reported,{})
+        # A booking and a declined test may be reported in the same message.
+        if web and CANCELLED.search(text) and CONFIRMED.search(text):
+            clauses = re.split(r"[.!?;]|\bbut\b",text,flags=re.I)
+            kept = next((c for c in clauses if CONFIRMED.search(c) and not CANCELLED.search(c)
+                         and booked_clinic(c,self.skills.map["departments"])),None)
+            if kept and any(CANCELLED.search(c) and named_services(c) for c in clauses):
+                text = kept + ". Consultation only."
         services = named_services(text)
+        awaiting = p.confirm_service
+        just_confirmed = False
+        p.confirm_service = ""
+        if web and awaiting and not services and not (exact or priority or asked):
+            if re.fullmatch(r"(?:yes|yes,? (?:it is|it was|confirmed)|confirmed)[.! ]*",text,re.I):
+                just_confirmed = True
+                text = "I have booked that test."
+                services = {awaiting}
+            elif NEGATIVE.fullmatch(text):
+                return render("Follow your appointment letter. Ask the ordering team to confirm the test before preparing.")
+        resolving = False
+        ordered = False
         scheduling = ASK_TEST.search(text)
         # A new concern takes precedence over logistics, including a new test question.
         simultaneous = next((k for k,v in CLARIFY.items() if re.search(v,text,re.I)), "")
@@ -327,6 +376,26 @@ class Agent:
         explicit_booking = CONFIRMED.search(text) and not CANCELLED.search(text) and not re.search(
             r"\b(?:if|before|once|whether) i (?:have )?booked",text,re.I)
         if web and not (exact or priority):
+            if p.booked and services and re.search(r"\b(?:actually|correction|instead|changed to)\b",text,re.I) and not (CANCELLED.search(text) or POSSIBLE.search(text) or "?" in text) and p.service_id:
+                text = "I booked " + text
+                explicit_booking = True
+            if ORDER.search(text) and services and not POSSIBLE.search(text) and not CANCELLED.search(text):
+                explicit_booking = True
+            if CANCELLED.search(text) and p.booked and not p.test_only and (
+                    services or re.search(r"\b(?:test|exam|scan|ecg|x[ -]?ray|ultrasound|ct)\b",text,re.I)) and not re.search(
+                    r"\b(?:whole|consultation|clinic appointment|both)\b",text,re.I):
+                if not services or p.service_id in services:
+                    p.service_id = p.discussed_service = p.exam = p.pending_exam = ""
+                return self.booking_reply()
+            if CANCELLED.search(text) and p.order_only:
+                self.clear_booking()
+                return render('Test details cleared. Check any changes with the ordering team.')
+            if CANCELLED.search(text) and services and not p.booked:
+                p.discussed_service = next(iter(services)) if len(services)==1 else ""
+                return render("No test booking was recorded.", "Follow the ordering team’s instructions if the test is confirmed.")
+            if CANCELLED.search(text) and p.booked:
+                self.clear_booking()
+                return render("The booking has been cleared from this case. No changes were made at the hospital.")
             if re.search(r"\b(?:no|without) (?:a |an )?(?:resting )?(?:ecg|ekg|mri|blood test|ultrasound|scan|test|gastroscopy|colonoscopy)\b",text,re.I):
                 services = set()
                 p.service_id = p.exam = p.discussed_service = ""
@@ -360,13 +429,23 @@ class Agent:
                 if len(services)==1 and not explicit_booking:
                     # Keep the original question, including its requested detail.
                     text = p.pending_exam + " " + text
+                resolving = bool(CONFIRMED.search(p.pending_exam) and not POSSIBLE.search(p.pending_exam))
                 p.pending_exam = ""
-                explicit_booking = explicit_booking or p.booked
+                explicit_booking = explicit_booking or resolving
+            if len(services)==1:
+                sid = next(iter(services))
+                ordered = bool(explicit_booking and confirmed_order(
+                    text,sid,named_services,lambda c: booked_clinic(c,self.skills.map["departments"]),resolving))
+                if not ordered and not p.booked and not booked_clinic(text,self.skills.map["departments"]) and explicit_booking and not resolving:
+                    explicit_booking = False
+                    scheduling = True
             if not services and scheduling and not (p.booked or p.pending or p.department or explicit_booking) and re.search(
                     r"\b(?:scan|test|procedure|imaging|exam|operation)\b",text,re.I):
                 return render("What exact test is listed on your order?", UNKNOWN)
         if not web and not services and scheduling and p.discussed_service and re.search(r"\b(?:it|that|this test|same day)\b",text,re.I):
             services = {p.discussed_service}
+        if web and services and not explicit_booking and not exact and not priority:
+            scheduling = scheduling or bool(POSSIBLE.search(text))
         direct = len(services)==1 and (normal(text) in ALIASES[next(iter(services))] or
                                       re.search(r"\bSVC\d{3}\b",text,re.I))
         inquiry = len(services)==1 and (scheduling or direct) and (web or not p.booked) and not (exact or explicit_booking or priority or CANCELLED.search(text))
@@ -374,16 +453,28 @@ class Agent:
             sid = next(iter(services))
             # "ENT" inside the name of SVC024 does not establish a separate consultation.
             booking_text = re.sub(re.escape(self.skills.services[sid]["service_name"]), "", text, flags=re.I)
-            if (explicit_booking and not NEGATED_TEST.search(text) and
-                    not (booked_clinic(booking_text,self.skills.map["departments"]) or p.department or p.pending)
-                    and not re.search(r"\b(?:might|maybe|do i need|should i|if i)\b",text,re.I)):
+            if (ordered and not NEGATED_TEST.search(text) and
+                    not (booked_clinic(booking_text,self.skills.map["departments"]) or p.department or p.pending)):
                 self.extract(booking_text,{})
+                self.read_slot(text.lower())
                 p.department = p.scenario = ""
-                p.booked = p.test_only = True
+                p.order_only = just_confirmed or not re.search(r"booked|scheduled|appointment|booking",text,re.I)
+                p.booked = not p.order_only
+                p.test_only = True
                 p.discussed_service = p.service_id = sid
+                return self.booking_reply()
+            if (p.booked or p.order_only) and sid == p.service_id and inquiry and not re.search(
+                    r"same[ -]day|today|opening hours|phone|where|floor|contact",text,re.I):
+                self.read_slot(text.lower())
                 return self.booking_reply()
             if p.test_only and p.booked and sid == p.service_id and not inquiry:
                 self.extract(text,{})
+                return self.booking_reply()
+        if web and p.order_only and (explicit_booking or (read_time(text) and "?" not in text)) and not (exact or priority or services):
+            if not booked_clinic(text,self.skills.map["departments"]):
+                p.order_only = False
+                p.booked = True
+                self.read_slot(text.lower())
                 return self.booking_reply()
         if web and p.test_only and p.booked and (read_time(text) or DAY.search(text)) and not (explicit_booking or priority or exact or scheduling):
             self.extract(text,{})
@@ -467,14 +558,23 @@ class Agent:
             heading = self.skills.services[sid]["service_name"] + f" [{sid}]"
             if key and any(x["triage_id"]==key and x["service_id"]==sid for x in LINKS):
                 heading = f"{self.scenarios[key]['department']} [{key}] · " + heading
-            return render(heading, test_details(self.skills,key,sid,text))
+            details = test_details(self.skills,key,sid,text,p.booked and sid == p.service_id)
+            if "Has the ordering team" in details:
+                p.confirm_service = sid
+            return render(heading, details)
         if candidate and candidate != p.pending and candidate != p.scenario:
+            if p.symptoms and not DURATION.search(text):
+                p.duration = ""
             p.department = p.scenario = ""
             self.clear_booking()
             p.first_visit_clear = False
             p.pending = candidate
             p.symptoms = wording(text)
         self.extract(text, interpreted)
+        if ordered:
+            p.order_only = False
+            p.booked = True
+            self.read_slot(text.lower())
         if p.booked and not p.department and not p.pending:
             p.department = booked_clinic(text, self.skills.map["departments"])
         if p.pending == "KB007" and ASTHMA_WARNING.search(text) and not SAFE.search(text):
@@ -556,7 +656,7 @@ class Agent:
                 if not web and p.pending not in {"KB001", "KB002", "KB007"} and not p.pending.startswith("NEW"):
                     question += f" Confirm these conditions after answering: {row['condition']} You may reply ‘All conditions apply’ once confirmed."
                 return render(f"Checking whether {row['department']} fits your visit [{p.pending}].", question + ("" if web else self.missing()))
-        if p.booked and not p.department and p.test_only and p.service_id:
+        if (p.booked or p.order_only) and not p.department and p.test_only and p.service_id:
             return self.booking_reply()
         if p.booked and not p.department:
             return render("Which clinic is named on your booking?",
@@ -574,42 +674,20 @@ class Agent:
         if not p.booked:
             guidance = row.get("next_step", "Contact the clinic to confirm your appointment.")
             if web and p.scenario:
-                from data.visit_plan import compose
-                plan = compose(p.scenario)
-                guidance += f" Allow {plan['consultation_allowance']} for the consultation visit (estimate). Bring: {plan['case_materials']}"
-                if p.scenario in HEARING:
-                    ear = re.search(r"\b(left|right) ear\b", p.symptoms, re.I)
-                    if ear:
-                        guidance += f" Mention your {ear.group().lower()} and when the symptoms started."
-                guidance += " " + options_text(plan)
-                if plan.get("timing_note"):
-                    guidance += " " + plan["timing_note"]
-                if plan.get("companion_note"):
-                    guidance += " " + plan["companion_note"]
+                body = navigation(p)
+                return render(body.replace(p.department+".",f"{p.department} [{p.scenario}].",1))
             return render(decision, guidance
                           + " Tell me your booked day and time for your preparation pack.")
         if web:
-            named = services
-            if NEGATED_TEST.search(text) and not re.search("consultation only",text,re.I):
-                p.service_id = p.exam = p.discussed_service = ""
-                return self.booking_reply()
-            if "consultation only" in text.lower():
-                p.service_id = p.discussed_service = ""
-            elif named or re.search(r"\b(?:ultrasound|x[ -]?ray|blood test|gastroscopy|colonoscopy)\b", text, re.I):
-                if re.search(r"\b(?:might|maybe|not booked|no test|do i need|should i|if i)\b", text, re.I):
-                    p.exam = ""
-                elif len(named) == 1:
-                    p.discussed_service = p.service_id = named.pop()
-                    p.exam = next((k for k,r in self.skills.catalog.items() if r["service"] == p.service_id), "")
-                elif not named and p.exam:
-                    p.service_id = self.skills.catalog[p.exam]["service"]
-                else:
+            if re.search(r"consultation only|only booked (?:the )?(?:clinic|consultation)",text,re.I) or NEGATED_TEST.search(text):
+                p.service_id = p.discussed_service = p.exam = ""
+            elif len(services) == 1:
+                sid = next(iter(services))
+                p.discussed_service = sid
+                if ordered:
+                    p.service_id = sid
+                elif POSSIBLE.search(text) and p.service_id == sid:
                     p.service_id = ""
-                    return render(f"Your booked visit · {p.department}",
-                                  "Select the exact booked exam in the form for its instructions.",
-                                  pack=source_pack(self.skills, p))
-            elif p.exam:
-                p.service_id = self.skills.catalog[p.exam]["service"]
             return self.booking_reply()
         decision = f"Your booked visit · {p.department}"
         exam = p.exam or None
@@ -618,9 +696,40 @@ class Agent:
                           pack=self.skills.pack(p, None))
         return render(decision, pack=self.skills.pack(p, exam))
 
+    def service_followup(self, topic):
+        """Resolve elliptical logistics questions only after the safety pass."""
+        p = self.profile
+        if p.escalation or p.pending or p.booked or p.order_only or not p.discussed_service or topic not in range(5):
+            return ""
+        sid = p.discussed_service
+        intent = ("preparation", "how long", "materials", "escort", "where")[topic]
+        details = test_details(self.skills,p.scenario,sid,intent)
+        if "Has the ordering team" in details:
+            p.confirm_service = sid
+        return render(self.skills.services[sid]["service_name"],details)
+
     def missing(self):
         fields = [label for label, value in [
             ("age", self.profile.age), ("sex (or prefer not to say)", self.profile.sex),
             ("how long the symptoms have been present", self.profile.duration),
         ] if value is None or value == ""]
         return " Please also share " + ", ".join(fields) + "." if fields else ""
+
+
+def followup_topic(text, model_choice):
+    """Route a follow-up to an existing pack section. Never edit the visit."""
+    if re.search(r"\b(?:all|full|whole|complete|everything|entire|pack)\b",text,re.I):
+        return None
+    patterns = (
+        r"fast\w*|drink|eat\w*|food|breakfast|diet|wear|period|bladder|preparation",
+        r"how long|finish\w*|start|duration|schedule|time|when|minutes|how much of my day",
+        r"bring|documents|paperwork|materials|checklist|id card",
+        r"escort|companion|alone|accompan\w*|with me|pick me up|my own|family",
+        r"where|floor|building|direction\w*|phone|address|location|desk",
+    )
+    matches = [i for i,pattern in enumerate(patterns) if re.search(r"\b(?:"+pattern+r")\b",text,re.I)]
+    if len(matches)==1:
+        return matches[0]
+    if not matches and model_choice in range(5):
+        return model_choice
+    return None

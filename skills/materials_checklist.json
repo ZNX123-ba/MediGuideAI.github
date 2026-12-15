@@ -1,10 +1,4 @@
 {
-  "base": [
-    "Valid identification and appointment details",
-    "Referral letter, if issued",
-    "Relevant medical history, past reports, medication and allergy list"
-  ],
-  "insurance": "Medical insurance card or claim form, if claiming.",
-  "fasting": "Optional snack for after the test, only once staff say you may eat.",
-  "surgery": "Confirm admission documents and whether to bring a change of clothes with the surgical team."
+  "consultation": ["consultation_materials", "case_materials"],
+  "confirmed": ["bring_for_registration", "bring_for_this_test"]
 }

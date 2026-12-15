@@ -68,4 +68,4 @@ class FollowUp(unittest.TestCase):
         for k in ['KB002','KB007','KB009']:
             a=Agent()
             a.run(a.records[k]['utterance'],web=True)
-            self.assertIn('we recommend:',a.run('No.',web=True))
+            self.assertIn('Clinic to contact:',a.run('No.',web=True))

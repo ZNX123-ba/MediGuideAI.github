@@ -17,11 +17,11 @@ def rows(name, key):
 
 class Skills:
     def __init__(self):
-        self.prep = load("skills", "prep_rules")
-        self.time = load("skills", "time_simulation")
-        self.materials = load("skills", "materials_checklist")
-        self.escort = load("skills", "escort_logic")
-        self.map = load("skills", "wayfinding")
+        self.prep = load("legacy/mock_skills", "prep_rules")
+        self.time = load("legacy/mock_skills", "time_simulation")
+        self.materials = load("legacy/mock_skills", "materials_checklist")
+        self.escort = load("legacy/mock_skills", "escort_logic")
+        self.map = load("legacy/mock_skills", "wayfinding")
         self.catalog = load("data", "exam_catalog")
         self.services = rows("service_directory", "service_id")
         self.reviews = rows("scenario_review", "triage_id")

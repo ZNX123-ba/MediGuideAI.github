@@ -3,6 +3,7 @@ import re
 from data.visit_plan import SERVICES, REVIEWS, TRIAGE, compose
 from .library import normal, ALIASES, ROUTING, WORKFLOW, DOCS
 from .followup import NEGATIVE
+from .rules import load
 
 CLINICS = sorted({r["department"] for r in TRIAGE.values() if r["action"] == "department"})
 UNKNOWN = ("The available records cannot confirm this. Please check with hospital staff "
@@ -19,6 +20,13 @@ if "consultation-first" not in DOCS["README.md"]:
 
 class Directory:
     """Only the current service and case records can supply factual logistics."""
+    def __init__(self):
+        self.prep = load("skills","prep_rules")
+        self.time = load("skills","time_simulation")
+        self.materials = load("skills","materials_checklist")
+        self.escort = load("skills","escort_logic")
+        self.wayfinding = load("skills","wayfinding")
+
     services = SERVICES
     reviews = REVIEWS
     map = {"departments": CLINICS}

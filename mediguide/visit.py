@@ -1,85 +1,105 @@
-"""Patient-facing planning based on the course records and a reported appointment."""
-from data.visit_plan import compose, MATERIALS
+"""Evaluate five declarative skills against this edition's uploaded tables."""
 from datetime import datetime, timedelta
-from data.visit_plan import SERVICES
+import re
+from data.visit_plan import compose, navigation_reply, MATERIALS, DISCLAIMER, LINKS
 
 
-def duration(bounds):
-    low, high = bounds
-    if high is None:
-        return f"at least {low} minutes"
-    return f"{low} minutes" if low == high else f"{low}–{high} minutes"
+def navigation(profile, service_id=""):
+    plan = compose(profile.scenario, service_id or None)
+    # Persistence despite treatment cannot be inferred from a reflux referral.
+    if not service_id and profile.scenario == "KB010" and not re.search(
+            r"persist\w* despite treatment", profile.symptoms, re.I):
+        plan.update(options=[], case_note="Plan for the consultation first.",
+                    test_note="Ask the specialist whether further investigation is relevant.")
+    return navigation_reply(plan).removesuffix(DISCLAIMER).rstrip()
 
 
-def timeline(profile, review, service):
-    bounds = review.get("consultation_minutes", [30, 60])
-    day = profile.appointment_day
+def finish(start, bounds):
+    def clock(minutes):
+        end = start + timedelta(minutes=minutes)
+        return end.strftime("%H:%M") + (" next day" if end.date() != start.date() else "")
+    lo, hi = bounds
+    if hi is None:
+        return "no earlier than " + clock(lo)
+    return clock(lo) if lo == hi else clock(lo) + "–" + clock(hi)
+
+
+def timeline(rule, profile, review, service):
     time = profile.appointment_time
-    heading = " ".join(filter(None, [day, time])) or profile.session or "Time to confirm"
-    parts = [f"Appointment: {heading}. Allow {duration(bounds)} for registration, waiting and review (course estimate)."]
-    if time:
-        arrival = datetime.strptime(time, "%H:%M")
-        if (arrival + timedelta(minutes=bounds[1])).day == 1:
-            early, late = (arrival + timedelta(minutes=n) for n in bounds)
-            parts.append(f"If check-in starts at {arrival:%H:%M}, finish around {early:%H:%M}–{late:%H:%M}.")
-    if service:
-        parts.append(f"Separate test visit: {duration(service['allowance_minutes'])}, including the procedure. "
-                     f"Procedure estimate: {service['procedure_duration']}. "
-                     f"{service['timing_scope']}")
+    start = datetime.strptime(time,"%H:%M") if time else None
+    label = " ".join(filter(None,[profile.appointment_day, time or profile.session]))
+    parts = [f"Appointment: {label or 'time to confirm'}. Course estimates only."]
+    bounds = review.get(rule["consultation"])
+    if not profile.test_only:
+        if bounds:
+            lo, hi = bounds
+            parts.append(f"Consultation including registration and waiting: {lo}–{hi} minutes.")
+            if start:
+                parts.append(f"If check-in starts at {time}, estimated finish {finish(start,bounds)}.")
+        else:
+            parts.append("Consultation duration is unavailable. Confirm the finish time with the clinic.")
+    if not service:
+        return " ".join(parts + ["Only the consultation is included."])
+    allowance = service[rule["test"]]
+    parts.append(f"Test visit alone: {service[rule['allowance']]}. Procedure already included. {service[rule['scope']]}")
+    if profile.test_only:
+        if start:
+            parts.append(f"Estimated finish {finish(start,allowance)}.")
+        return " ".join(parts)
+    schedule = next((x["scheduling"] for x in LINKS if x["triage_id"] == profile.scenario
+                     and x["service_id"] == service["service_id"]), None)
+    mode = rule["scheduling"].get(schedule)
+    if mode == "separate":
+        parts.append("Plan for a separate test date. Check the test letter for its start time.")
+    elif mode and bounds:
+        if mode == "integrated":
+            parts.append("If included in the review, use the clinic’s quoted slot without adding time.")
+        if start:
+            total = [a+b if b is not None else None for a,b in zip(bounds,allowance)]
+            parts.append(f"Only if booked back-to-back, estimated test start {finish(start,bounds)} "
+                         f"and finish {finish(start,total)}. Confirm the actual slot with the team.")
     else:
-        parts.append("Only the consultation is included.")
+        parts.append("The records do not confirm when the test fits into this visit. Check both times with the team.")
     return " ".join(parts)
 
 
-def location(service, reception):
-    unit = service or reception
+def location(rule, service):
     if not service:
-        detail = ("Confirm the clinic room on your appointment letter. For directions, ask at "
-                  "Specialist Outpatient Centre reception on 1/F. This is an enquiry point.")
-    elif service["location_kind"] == "enquiry_point":
-        detail = f"{unit['floor']} Specialist Outpatient Centre reception (directions only). {unit['location_scope']}"
-    else:
-        detail = f"{unit['centre']}, {unit['floor']}. {unit['location_scope']}"
-    return (f"{unit['building']}. {detail} "
-            f"{'Reception' if unit['location_kind'] == 'enquiry_point' else 'Centre'} hours: "
-            f"{unit['centre_hours']} Phone: {unit['centre_phone']}.")
+        return rule["unknown"]
+    address = ", ".join(service[key] for key in rule["address"] if service.get(key))
+    hours, phone = (service[k] for k in rule["contact"])
+    enquiry = service[rule["kind"]] == rule["directions_only"]
+    note = ("Directions desk only. The ordering team will confirm the test site." if enquiry
+            else "Follow your test letter for the exact room.")
+    return (f"{address}. {note} {service[rule['scope']]} "
+            f"{'Reception' if enquiry else 'Centre'} hours: {hours} Phone: {phone}.")
 
 
 def source_pack(skills, profile, service_id=""):
-    review = skills.reviews.get(profile.scenario, {})
-    service = skills.services.get(service_id)
-    plan = compose(profile.scenario, service_id or None) if review else {}
+    review = {} if profile.test_only else skills.reviews.get(profile.scenario, {})
+    service = skills.services.get(service_id) if service_id and (profile.booked or profile.order_only) else None
+    plan = compose(profile.scenario,service_id or None) if review else {"consultation_materials":MATERIALS}
     prep = []
-    if profile.pending in {"KB009", "KB010"}:
-        prep.append("If you have sudden severe pain, vomit blood or pass black, sticky stools, "
-                    "alert the nearest hospital nurse immediately.")
-    elif profile.pending:
-        prep.append("The earlier symptom check is still open. Tell the triage nurse about current or worsening symptoms.")
-    if profile.scenario == "KB009":
-        prep.append("Note where it hurts and how the pain relates to meals.")
+    if profile.pending:
+        prep.append("The earlier symptom check is still open. Tell hospital staff about any current or worsening symptoms.")
     if service:
-        prep.append(f"{service['service_name']} [{service_id}]: {service['preparation']}")
+        instructions = service[skills.prep["confirmed"]]
+        prep.append(f"{service['service_name']} [{service_id}]: {instructions}")
+        for key, terms in skills.prep["special"].items():
+            if getattr(profile,key) and not any(t in instructions.lower() for t in terms):
+                concern = {"menstruating":"cycle restrictions","possible_pregnancy":"pregnancy precautions",
+                           "fasting":"fasting instructions"}[key]
+                prep.append(f"Confirm {concern} with the ordering team. This record does not specify them.")
     else:
-        prep.append("Bring your appointment letter. Follow any instructions on it. "
-                    "A consultation alone does not establish a fasting or test requirement.")
-    if profile.menstruating and service_id != "SVC004":
-        prep.append("The records do not confirm cycle restrictions for this visit. Ask the ordering team.")
-    items = [service["bring_for_registration"] if service else plan.get("consultation_materials", MATERIALS)]
-    if review.get("bring"):
-        items.insert(0, plan["case_materials"])
+        prep.append(skills.prep["unconfirmed"])
+    items = [] if profile.test_only else [plan[k] for k in skills.materials["consultation"] if plan.get(k)]
+    notes = [review.get(skills.escort["review"])]
     if service:
-        items.extend(["Bring your referral, medicine list and relevant previous results.", service["bring_for_this_test"]])
-    if profile.surgery:
-        items.append("Ask the surgical team to confirm any additional admission requirements.")
-    escort = (service and service["companion"]) or plan.get("companion_note") or (
-        "The supplied clinic information does not specify a mandatory escort. "
-        "Confirm with the clinic if you need help during the visit.")
-    if (profile.age is not None and profile.age < 18) or profile.department == "Paediatrics":
-        escort = "Follow the paediatric team’s instructions for a parent or guardian. " + escort
-    if service and plan.get("timing_note"):
-        prep.append(plan["timing_note"])
-    return (" ".join(prep), timeline(profile, review, service), " • ".join(items), escort,
-            location(service, skills.services["SVC001"]))
+        items.extend(service[k] for k in skills.materials["confirmed"])
+        notes.append(service[skills.escort["confirmed"]])
+    escort = " ".join(dict.fromkeys(filter(None,notes))) or skills.escort["unknown"]
+    return (" ".join(prep), timeline(skills.time,profile,review,service),
+            " • ".join(dict.fromkeys(items)), escort, location(skills.wayfinding,service))
 
 
 def service_question(skills, scenario, sid):
@@ -98,50 +118,26 @@ def service_question(skills, scenario, sid):
         parts.append(f"Consultation estimate: {plan['consultation_allowance']}. {option['time_explanation']}")
     parts.extend([f"Test visit alone: {service['visit_planning_allowance']}, including the procedure ({service['procedure_duration']}).",
                   test_location(service), f"Call {service['centre_phone']} to confirm the request and time. {service['centre_hours']}",
-                  service['bring_for_this_test'], "These are planning estimates. No appointment has been made."])
+                  "These are planning estimates. No appointment has been made."])
     return " ".join(parts)
 
 
-def standalone_pack(profile, service_id):
-    """A test on its own has no separate assumed consultation or appointment slot."""
-    s = SERVICES[service_id]
-    when = " ".join(x for x in (profile.appointment_day,profile.appointment_time) if x)
-    window = f"{when}. " if when else ""
-    lo,hi = s["allowance_minutes"]
-    if profile.appointment_time and hi is not None:
-        start = datetime.strptime(profile.appointment_time,"%H:%M")
-        ends = [start+timedelta(minutes=n) for n in sorted({lo,hi})]
-        if ends[-1].day == 1:
-            window += "Estimated finish " + "–".join(t.strftime("%H:%M") for t in ends) + ". "
-    window += (f"Test visit alone: {s['visit_planning_allowance']} (course estimate). "
-               f"Procedure: {s['procedure_duration']}, already included. {s['timing_scope']}")
-    escort = s['companion']
-    if profile.age is not None and profile.age < 18:
-        escort = "Confirm parent or guardian arrangements with the paediatric team. " + escort
-    return (s["preparation"],window,s["bring_for_registration"]+" "+s["bring_for_this_test"],
-            escort, location(s,None))
-
-
-def test_details(skills, scenario, sid, text):
-    """Give general test details conditionally, with no implicit booking."""
-    import re
-    s = SERVICES[sid]
+def test_details(skills, scenario, sid, text, confirmed=False):
+    """An enquiry is not evidence of an order."""
+    s = skills.services[sid]
     low = text.lower()
-    info = service_question(skills, scenario, sid)
-    if re.search(r"\b(?:fast\w*|eat|drink|water|food)\b",low) and not re.search(
-            r"\b(?:fast\w*|eat\w*|drink\w*|water|food|fluid\w*|diet)\b", s["preparation"], re.I):
-        return ("The available records cannot confirm food or drink restrictions for this test. "
-                "Check the appointment letter or call the team. " + location(s,None))
-    if re.search(r"\b(?:period|menstruat\w*)\b",low) and "period" not in s["preparation"].lower():
-        return "The records do not specify cycle restrictions for this test. Ask the ordering team."
-    if re.search(r"\b(?:prep\w*|wear|fast\w*|period|eat|drink|water|pregnan\w*|bladder|instructions|food|menstruat\w*)\b",low):
-        return f"If this exact test is ordered, follow your appointment letter. {s['preparation']} {location(s,None)}"
-    if re.search(r"\b(?:companion|escort|family|alone|accompan\w*|sedation|take me home)\b",low):
-        return f"For this specific test: {s['companion']} {s['companion_basis']}"
-    if re.search(r"\b(?:materials|bring|checklist|documents|registration)\b",low):
-        return s["bring_for_registration"]+" "+s["bring_for_this_test"]
+    if re.search(r"\b(?:prep\w*|wear|fast\w*|period|eat|drink|water|pregnan\w*|bladder|instructions|food|menstruat\w*|companion|escort|family|alone|accompan\w*|sedation|take me home|materials|bring|checklist|documents|registration)\b",low):
+        if not confirmed:
+            return ("I cannot confirm personal instructions from a possible test. Has the ordering team "
+                    "confirmed this exact test? Follow your test letter and check with the team.")
+        if re.search(r"\b(?:companion|escort|family|alone|accompan\w*|sedation|take me home)\b",low):
+            return s[skills.escort["confirmed"]]
+        if re.search(r"\b(?:materials|bring|checklist|documents|registration)\b",low):
+            return " ".join(s[k] for k in skills.materials["confirmed"])
+        return s[skills.prep["confirmed"]]
     if re.search(r"\b(?:where|address|hours|open|phone|contact|location|floor|building|close)\b",low) and not re.search(r"same[ -]day|today|how long",low):
-        return location(s,None)
+        return location(skills.wayfinding,s)
+    info = service_question(skills,scenario,sid)
     if not re.search(r"same[ -]day|today",low):
         info = info.removeprefix("The available records cannot confirm same-day testing. Ask the centre to check availability. ")
     return info

@@ -1,0 +1,40 @@
+{
+  "morning": {
+    "start": "08:30",
+    "close": "12:30"
+  },
+  "afternoon": {
+    "start": "13:30",
+    "close": "17:30"
+  },
+  "registration_minutes": 15,
+  "waiting_minutes": 30,
+  "consultation_minutes": 20,
+  "transfer_minutes": 10,
+  "exam_durations": {
+    "chest_xray": 10,
+    "abdominal_ultrasound": 15,
+    "pelvic_ultrasound": 20,
+    "blood_test": 10,
+    "gastroscopy": 30,
+    "colonoscopy": 30,
+    "bp_monitor": 15,
+    "audiometry": 20
+  },
+  "exam_allowances": {
+    "chest_xray": 30,
+    "abdominal_ultrasound": 45,
+    "pelvic_ultrasound": 60,
+    "blood_test": 30,
+    "gastroscopy": 240,
+    "colonoscopy": 120,
+    "bp_monitor": 30,
+    "audiometry": 45
+  },
+  "department_sessions": {
+    "Gastroenterology & Hepatology": "morning",
+    "Cardiology": "morning",
+    "Respiratory Medicine": "afternoon",
+    "Otorhinolaryngology (ENT)": "morning"
+  }
+}

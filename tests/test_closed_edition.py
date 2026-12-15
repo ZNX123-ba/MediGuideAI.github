@@ -17,7 +17,7 @@ class EditionTests(unittest.TestCase):
             self.assertEqual(bundle["data/"+name],text)
             self.assertTrue(search(name)[0]["reference_text"])
             self.assertNotRegex(str(search(name)),r"https?://|www\.")
-        for name in ("sources.csv","department_cards.txt","mediguide/dialogue.py","skills/wayfinding.json"):
+        for name in ("sources.csv","department_cards.txt","mediguide/dialogue.py","legacy/mock_skills/wayfinding.json"):
             self.assertFalse(any(k.endswith(name) for k in bundle))
         self.assertIn("connect-src 'self'",(ROOT/"docs/index.html").read_text())
         self.assertNotIn("https://",(ROOT/"docs/index.html").read_text())
@@ -49,7 +49,7 @@ class EditionTests(unittest.TestCase):
         for k,r in SERVICES.items():
             a=Agent(course_only=True)
             for text, expected in [
-                (k,k),("How should I prepare?",r["preparation"]),
+                (k,k),("How should I prepare?","Has the ordering team"),("Yes",r["preparation"]),
                 ("Can I go alone?",r["companion"]),("What should I bring?",r["bring_for_this_test"]),
                 ("Which floor?",r["floor"]),("What are the hours?",r["centre_hours"]),
             ]:

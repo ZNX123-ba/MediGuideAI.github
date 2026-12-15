@@ -37,12 +37,19 @@
 .directory button{text-align:left;border:0;padding:0 2px}
 :focus-visible{outline:3px solid #3478b9;outline-offset:1px}
 #reference input{width:auto;flex:1}
+#model-state{font-size:.83rem;color:#45665b;margin-left:auto}
+header .brand{gap:10px;flex-wrap:wrap}
+#case-state{background:#f4faf7;color:#285246;padding:10px 16px;font-size:.88rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.pack-item.focus{border-left:4px solid var(--teal);padding:10px 12px;background:white;border-radius:6px}
+.bubble summary{cursor:pointer;font-weight:600;color:var(--teal);margin-top:10px}
+@media(max-width:720px){#model-state{width:100%;font-size:.76rem;margin:0}}
 </style>
-<header><div class="brand"><span class="cross" aria-hidden="true">+</span>MediGuide AI</div></header>
+<header><div class="brand"><span class="cross" aria-hidden="true">+</span>MediGuide AI<span id="model-state" role="status">Local rules active</span></div></header>
 <main>
 <section class="intro"><h1>Plan your hospital visit</h1><p>Find a clinic, then get a preparation pack for your booked visit.</p><p id="startup" role="status">Loading the guide… Use fictional cases only.</p></section>
 <div class="layout">
 <section class="panel" aria-labelledby="chat"><div class="bar"><h2 id="chat">Triage chat</h2><button id="reset">New case</button></div>
+<div id="case-state" hidden></div>
 <div id="log" role="log" aria-label="Conversation"></div>
 <form id="form"><label for="message">Fictional patient message</label><div class="compose"><textarea autocomplete="off" spellcheck="false" id="message" maxlength="2000" rows="2" required placeholder="Describe your symptoms or referral"></textarea><button class="primary" id="send">Send</button></div></form></section>
 <aside class="sidebar">
@@ -185,41 +192,59 @@ const submit = document.querySelector("#send");
 const reset = document.querySelector("#reset");
 const examples = document.querySelector("#examples");
 let session = null;
-function linkify(parent, text) {
-  for(const part of text.split(/(\[(?:KB|NEW|SVC|R)\d{3}\])/g)) {
-    if (/^\[(?:KB|NEW|R|SVC)\d{3}\]$/.test(part)) parent.append(action(part,()=>openRecord(part.slice(1,-1)),"record-link"));
-    else parent.append(part);
-  }
+function patientCopy(text){
+  return text.replace(/\s*\[(?:(?:KB|NEW|SVC|R)\d{3}|E[\w-]+|reported warning sign)\]/g,"")
 }
-function append(text, role) {
+function showState(state={}){
+  const row=document.querySelector("#case-state")
+  const summary=[state.age!=null?"Age "+state.age:"",state.sex,state.duration,state.clinic,
+    state.serviceName,state.day,state.time].filter(Boolean).join(" · ")
+  row.hidden=!summary
+  row.textContent=(state.booked?"Your booking · ":"This case · ")+summary
+  if(state.solo) document.querySelector("#department").value="TEST_ONLY"
+  if(state.day)document.querySelector("#day").value=state.day
+  if(state.time)document.querySelector("#slot").value=state.time
+  examSelect.value=state.service||""
+}
+function append(text, role, focus=null) {
   const message = document.createElement("div");
   message.className = "bubble " + role;
   if (text.includes("emergency help now") || text.includes("Alert the nearest hospital triage nurse now") || text.includes("[R014]")) message.classList.add("alert");
   if (role === "assistant" && text.startsWith("[Department Recommendation]")) {
+    text=patientCopy(text);
     const [recommendation, rest] = text.replace(/^\[Department Recommendation\]\n/, "").split("\n[Pre-Visit Prep Pack]\n");
     const [heading, ...details] = recommendation.split("\n");
     const title = document.createElement("strong");
-    if (message.classList.contains("alert")) title.textContent=heading;
-    else linkify(title,heading);
-    message.append(title);
-    if (details.length) linkify(message, details.join("\n"));
+    const focused=Number.isInteger(focus)&&focus>=0&&focus<5;
+    const restOfAnswer=focused?node("details"):message;
+    if(focused)restOfAnswer.append(node("summary","View the full visit plan"));
+    title.textContent=heading;
+    restOfAnswer.append(title);
+    if(details.length) restOfAnswer.append(details.join("\n").trim());
     const [pack, disclaimer] = (rest || "").split("\n[Disclaimer]\n");
     if (pack && !pack.includes("Pending appointment confirmation") && !pack.includes("Routine plan paused")) {
-      message.append("\n\n");
+      restOfAnswer.append("\n");
       const heading = document.createElement("strong");
       heading.textContent = "Pre-Visit Prep Pack";
-      message.append(heading);
-      for (const line of pack.split("\n")) {
+      restOfAnswer.append(heading);
+      for (const [i,line] of pack.split("\n").entries()) {
         const item = document.createElement("div");
         item.className = "pack-item";
         const label = document.createElement("strong");
         const split = line.indexOf(": ");
         label.textContent = line.slice(0, split);
         item.append(label);
-        linkify(item, line.slice(split + 2));
-        message.append(item);
+        item.append(line.slice(split+2));
+        restOfAnswer.append(item);
+        if(focus===i){
+          const selected=item.cloneNode(true);
+          selected.classList.add("focus");
+          selected.querySelector("strong").textContent=label.textContent.slice(3);
+          message.append(selected);
+        }
       }
     }
+    if(focused)message.append(restOfAnswer);
     if (heading.startsWith("One hearing check")) {
       const answers = document.createElement("div");
       answers.className = "answers";
@@ -253,9 +278,11 @@ function newCase() {
   document.querySelector(".booked").hidden = false;
   document.querySelector("#booking").reset();
   updateExamLabel();
+  showState();
+  if(typeof ready!=="undefined" && ready) modelState.textContent="On-device language model ready · SmolLM2";
   log.replaceChildren();
   input.value = "";
-  append("Tell me what brings you in, when it started, and whether this is a planned review or referral.", "assistant");
+  append("Tell me what brings you in and when it started. Include age and sex if you wish, or share the clinic and test on your fictional booking.", "assistant");
 }
 async function send(text, booking = null) {
   if (!text.trim() || submit.disabled) return;
@@ -276,7 +303,8 @@ async function send(text, booking = null) {
     document.querySelector(".booked").hidden = !!result.paused;
     document.querySelector("#department").value = result.department || "";
     updateExamLabel();
-    append(result.reply, "assistant");
+    if(result.state){showState(result.state);updateExamLabel()}
+    append(result.reply, "assistant",result.focus);
   } catch (error) {
     append("Unable to load the guide. Please reload the page or ask hospital staff for assistance.", "assistant");
     input.value = text;

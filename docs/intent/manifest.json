@@ -1,0 +1,22 @@
+{
+  "smol-0.bin": {
+    "bytes": 32000000,
+    "sha256": "25f691512413593f47fa808ac26a5488f7a960e9e24c4dd34781b53ccbe0b792"
+  },
+  "smol-1.bin": {
+    "bytes": 32000000,
+    "sha256": "639da3780d5140bd3ca1c5974c4667ecdf4838e9050ddf819984ed2d0f0eee67"
+  },
+  "smol-2.bin": {
+    "bytes": 32000000,
+    "sha256": "6d02c904b357521b58f381747be87de985cb3286f957c02660bf03c2e8ce092d"
+  },
+  "smol-3.bin": {
+    "bytes": 1290750,
+    "sha256": "c5479a031e207de15020877131c06ab6836efd3e8cb8f7d18e796d34039115ce"
+  },
+  "tokens.json": {
+    "bytes": 1365091,
+    "sha256": "7d3ed0d4cad452b7ecad9d235437586c87e99a20182a785e207817c8d358b575"
+  }
+}

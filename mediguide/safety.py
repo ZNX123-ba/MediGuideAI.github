@@ -68,6 +68,7 @@ def screen(text, possible_pregnancy=False):
 
 
 def medication_request(text):
+    text = re.sub(r"how much (?:time|of my day) (?:will|does) (?:that|it|this|the visit|the test) take", "", text, flags=re.I)
     return bool(re.search(
         r"\b(?:twice|adjust|reduce|change|double|increase|decrease|stop|skip|halve)\b.{0,32}"
         r"\b(?:dose|medicines?|medications?|prescription|pills?|tablets?)\b"
