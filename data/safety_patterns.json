@@ -1,0 +1,134 @@
+{
+  "emergency_contact_source": "https://www.hkfsd.gov.hk/eng/source/safety/uambu.htm",
+  "fallback_message": "If you are in Hong Kong, call 999 now for an ambulance. Elsewhere, call your local emergency number now. If already in hospital, alert staff immediately.",
+  "rules": [
+    {
+      "id": "E-UNCONSCIOUS",
+      "patterns": [
+        "\\b(?:lost consciousness|unconscious|unresponsive|won't wake up|not waking up)\\b"
+      ]
+    },
+    {
+      "id": "R001",
+      "patterns": [
+        "\\bchest (?:pain|pressure|tightness)\\b",
+        "\\b(?:pressing on|squeezing) (?:my|his|her|their) chest\\b",
+        "\\bchest (?:feels|is) (?:squeezed|tight|crushed)\\b",
+        "\\belephant (?:is )?sitting on (?:my|his|her|their) chest\\b"
+      ]
+    },
+    {
+      "id": "R002",
+      "patterns": [
+        "\\b(?:slurred speech|speech sounded slurred|one-sided weakness)\\b",
+        "\\bsuddenly.{0,45}(?:couldn't lift one arm|can't speak)\\b"
+      ]
+    },
+    {
+      "id": "R003",
+      "patterns": [
+        "\\b(?:severe breathlessness|severe shortness of breath|can't breathe|cannot breathe|gasping for air)\\b",
+        "\\bshort of breath.{0,45}(?:can't|cannot) finish a sentence\\b"
+      ]
+    },
+    {
+      "id": "R004",
+      "patterns": [
+        "\\b(?:repeated seizures|prolonged seizure|another fit straight after|seizure won't stop)\\b"
+      ]
+    },
+    {
+      "id": "R005",
+      "patterns": [
+        "\\b(?:coughed up|coughing up) (?:a mouthful|a lot) of blood\\b",
+        "\\bcough(?:ed|ing) (?:up )?blood.{0,60}(?:struggling to breathe|breathless)\\b"
+      ]
+    },
+    {
+      "id": "R006",
+      "patterns": [
+        "\\bsudden(?:ly)? (?:severe|intense) (?:abdominal|stomach|tummy) pain\\b",
+        "\\btummy suddenly started hurting really badly\\b"
+      ]
+    },
+    {
+      "id": "R007",
+      "patterns": [
+        "\\b(?:vomiting blood|vomited blood|throwing up blood|blood in what i just threw up)\\b",
+        "\\b(?:stomach|abdominal) pain.{0,60}black,? sticky stools\\b"
+      ]
+    },
+    {
+      "id": "R008",
+      "patterns": [
+        "\\b(?:sudden sight loss|sudden vision loss|sudden severe eye pain|suddenly couldn't see)\\b"
+      ]
+    },
+    {
+      "id": "R009",
+      "patterns": [
+        "\\b(?:pregnant|pregnancy).{0,100}(?:tummy hurts terribly|severe abdominal pain).{0,80}(?:pass out|faint)\\b"
+      ]
+    },
+    {
+      "id": "R010",
+      "patterns": [
+        "\\b(?:streaks of blood in (?:my )?(?:phlegm|what i coughed up))\\b"
+      ]
+    },
+    {
+      "id": "R011",
+      "patterns": [
+        "\\b(?:blood in (?:my |the )?(?:urine|pee)|pee looks red)\\b"
+      ]
+    },
+    {
+      "id": "R012",
+      "patterns": [
+        "\\b(?:jaundice|eyes have turned yellow)\\b"
+      ]
+    },
+    {
+      "id": "R013",
+      "patterns": [
+        "\\b(?:difficulty swallowing|food keeps getting stuck)\\b"
+      ]
+    },
+    {
+      "id": "R014",
+      "patterns": [
+        "\\b(?:sudden hearing loss|suddenly couldn't hear)\\b"
+      ]
+    },
+    {
+      "id": "R015",
+      "patterns": [
+        "\\b(?:painful red eye|eye is very red and sore)\\b"
+      ]
+    },
+    {
+      "id": "R016",
+      "patterns": [
+        "\\b(?:breathlessness|short of breath).{0,65}(?:lying flat|lie flat)\\b"
+      ]
+    },
+    {
+      "id": "R017",
+      "patterns": [
+        "\\b(?:pregnant|pregnancy).{0,70}(?:spotting|bleeding|lower (?:tummy|abdominal) pain)\\b"
+      ]
+    },
+    {
+      "id": "R022",
+      "patterns": [
+        "\\b(?:change|double|halve|twice|increase|reduce|skip|stop|adjust).{0,30}\\b(?:dose|medication|prescription|pills)\\b"
+      ]
+    },
+    {
+      "id": "R018",
+      "patterns": [
+        "\\b(?:painful urination|stings when i pee|burning when i urinate)\\b"
+      ]
+    }
+  ]
+}

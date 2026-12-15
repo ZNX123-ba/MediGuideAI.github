@@ -1,0 +1,7 @@
+# Preserve the uploaded file digests and exact browser distribution.
+data/uploads/** -text
+docs/** -text
+*.onnx binary
+*.bin binary
+*.wasm binary
+*.zip binary

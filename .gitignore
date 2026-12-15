@@ -1,0 +1,25 @@
+# Python environments and generated files
+__pycache__/
+*.py[cod]
+.vendor/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+*.egg-info/
+
+# Rebuilt search indexes and runtime logs
+*.sqlite3*
+*.log
+
+# Local settings, credentials and editor files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.openai/
+.DS_Store
+.idea/
+.vscode/
+node_modules/

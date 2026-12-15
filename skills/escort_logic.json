@@ -1,0 +1,11 @@
+{
+  "required_if_sedated": [
+    "gastroscopy",
+    "colonoscopy"
+  ],
+  "required": "Required for the demo sedated procedure: arrange a responsible adult to take you home and verify the unit’s policy.",
+  "child": "A parent or guardian is recommended for children. Confirm the unit’s guardian requirements.",
+  "support": "Recommended: arrange a companion for mobility or other support as needed.",
+  "optional": "Optional for an independent adult at an unsedated visit; confirm any unit-specific rules.",
+  "unknown_sedation": "Confirm sedation with the unit. If sedation is planned, arrange a responsible adult escort."
+}

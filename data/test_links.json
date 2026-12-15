@@ -1,0 +1,338 @@
+[
+  {
+    "triage_id": "KB001",
+    "service_id": "SVC011",
+    "reason": "A resting ECG can record the heart rhythm during the assessment of recurring palpitations.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB002",
+    "service_id": "SVC015",
+    "reason": "The referral names ambulatory monitoring. Confirm that a fitting has been requested. The centre fits the cuff, records readings at home for about 24 hours and gives a return time.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB004",
+    "service_id": "SVC012",
+    "reason": "If the cardiologist suspects heart failure after reviewing the stable symptoms and prior results, an echo can assess how the heart pumps. New breathlessness at rest needs fresh triage.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB005",
+    "service_id": "SVC002",
+    "reason": "Depending on the history and chest examination, the clinician may consider a chest X-ray to investigate a persistent cough.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB006",
+    "service_id": "SVC002",
+    "reason": "Depending on the history and chest examination, the clinician may consider a chest X-ray to investigate a persistent cough.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB008",
+    "service_id": "SVC016",
+    "reason": "Spirometry is one type of lung-function assessment. Ask for the wording on the referral. A full lung-function panel has a different duration.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB010",
+    "service_id": "SVC013",
+    "reason": "If reflux persists despite appropriate treatment, the specialist may discuss gastroscopy. Follow the centre's scheduling and preparation instructions if it is ordered.",
+    "source": "",
+    "scheduling": "later_visit"
+  },
+  {
+    "triage_id": "KB011",
+    "service_id": "SVC001",
+    "reason": "For persistent diarrhoea the clinician may request blood tests, for example a coeliac screen or a blood count, after reviewing previous results. Stool investigations can also be chosen separately.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB012",
+    "service_id": "SVC001",
+    "reason": "A blood draw is one option if the history suggests a secondary cause such as hypothyroidism or anaemia. The examination and medication review may be sufficient initially.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB013",
+    "service_id": "SVC001",
+    "reason": "For transfer of hepatitis B care, the team may check liver blood tests or viral load if monitoring is due. The previous results and treatment plan help determine timing.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB014",
+    "service_id": "SVC001",
+    "reason": "A blood sample can be used to check kidney function alongside the urine findings.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB015",
+    "service_id": "SVC001",
+    "reason": "A blood sample can be used to check kidney function alongside the urine findings.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB016",
+    "service_id": "SVC001",
+    "reason": "A blood sample can be used to check kidney function alongside the urine findings.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB019",
+    "service_id": "SVC017",
+    "reason": "If the assessment suggests a peripheral nerve problem, the neurologist may arrange a nerve conduction study. An accompanying needle EMG is a separate protocol.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB020",
+    "service_id": "SVC018",
+    "reason": "After a suspected first seizure, follow the urgent specialist referral plan. A routine awake EEG may help if history and examination suggest an epileptic seizure. A normal EEG cannot exclude epilepsy.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB022",
+    "service_id": "SVC001",
+    "reason": "The clinician may review existing results and consider a blood test to assess glucose levels.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB023",
+    "service_id": "SVC001",
+    "reason": "If annual diabetes checks are due, the team may take blood for kidney function or HbA1c. A urine kidney check, foot review and retinal screening each have their own arrangements.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB024",
+    "service_id": "SVC001",
+    "reason": "The specialist may request thyroid function tests suited to the initial TSH result, for example free T4. Review the dates and results before repeating a sample.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB025",
+    "service_id": "SVC001",
+    "reason": "If assessing metabolic risk, the clinician may request blood glucose and lipids. Fasting depends on the specific order.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB026",
+    "service_id": "SVC001",
+    "reason": "If inflammatory arthritis is suspected after examination, the clinician may request blood tests to help assess inflammation.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB027",
+    "service_id": "SVC001",
+    "reason": "If symptoms and examination raise concern for muscle inflammation, the specialist may request blood tests to assess muscle injury or review recent results.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB028",
+    "service_id": "SVC001",
+    "reason": "If the assessment supports investigating lupus, the specialist may request antibody blood tests alongside the clinical examination. One result alone does not establish lupus.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB030",
+    "service_id": "SVC019",
+    "reason": "Arrange the referred breast clinic assessment promptly. A targeted diagnostic ultrasound is one possible investigation of a palpable lump. The breast team selects imaging based on age and findings.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB031",
+    "service_id": "SVC001",
+    "reason": "Blood tests may help assess liver function in a gallstone work-up. The clinician may already have sufficient results.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB031",
+    "service_id": "SVC003",
+    "reason": "The surgical team may review the existing scan and consider a further gallbladder ultrasound if more information is needed.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB032",
+    "service_id": "SVC020",
+    "reason": "For a distal radius fracture, the fracture clinic may repeat a wrist X-ray if movement of the fracture could change treatment. Follow the review interval in the discharge plan.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB039",
+    "service_id": "SVC005",
+    "reason": "The surgeon first reviews the existing chest CT. If surveillance is chosen, an interval low-dose chest CT may be scheduled. Use the plain CT budget only if the specified protocol is non-contrast.",
+    "source": "",
+    "scheduling": "later_visit"
+  },
+  {
+    "triage_id": "KB040",
+    "service_id": "SVC002",
+    "reason": "If the thoracic surgery team requests postoperative imaging, a chest X-ray can be part of follow-up. Check whether it was already arranged before the clinic visit.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB041",
+    "service_id": "SVC006",
+    "reason": "The team reviews existing images of the thymus mass first. If the surgeon needs additional imaging to characterise it, a contrast-enhanced chest CT is an option. Apply the CT budget only to a new order.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB042",
+    "service_id": "SVC026",
+    "reason": "If passage of the ureteric stone remains uncertain, the urologist may request follow-up imaging. Kidney and bladder ultrasound is one option. Use this estimate if that scan is selected.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB043",
+    "service_id": "SVC021",
+    "reason": "For a weak stream at specialist review, a urine flow measurement with a post-void bladder scan can assess flow and how much urine remains. This is a single service block.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB044",
+    "service_id": "SVC022",
+    "reason": "For recurrent cystitis, a urine culture can help document infection, especially during a symptomatic episode. For a well patient attending to discuss past episodes, review existing cultures first.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB046",
+    "service_id": "SVC023",
+    "reason": "Audiological assessment is appropriate for tinnitus. Pure-tone audiometry may be used to check for associated hearing loss. Sudden hearing loss needs urgent reassessment.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB047",
+    "service_id": "SVC023",
+    "reason": "For gradual hearing loss, an audiologist may use pure-tone audiometry to measure hearing levels in each ear.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB048",
+    "service_id": "SVC024",
+    "reason": "For a persistently blocked nostril the ENT clinician may use a thin flexible scope to inspect areas beyond the front of the nose. It may be done within the consultation.",
+    "source": "",
+    "scheduling": "may_be_included"
+  },
+  {
+    "triage_id": "KB049",
+    "service_id": "SVC024",
+    "reason": "The clinician first examines the front of the nose. Flexible nasal endoscopy may be considered for repeated one-sided bleeding or recurrence after packing or cautery. Apply the active-bleeding pathway if bleeding resumes.",
+    "source": "",
+    "scheduling": "may_be_included"
+  },
+  {
+    "triage_id": "KB050",
+    "service_id": "SVC024",
+    "reason": "If hoarseness persists, the ENT team may look at the vocal cords with a flexible scope through the nose. The procedure can take place during the clinic examination.",
+    "source": "",
+    "scheduling": "may_be_included"
+  },
+  {
+    "triage_id": "KB052",
+    "service_id": "SVC025",
+    "reason": "When glaucoma monitoring is due, a visual field test can track changes in peripheral vision. It may already be included in the eye clinic appointment.",
+    "source": "",
+    "scheduling": "may_be_included"
+  },
+  {
+    "triage_id": "KB054",
+    "service_id": "SVC001",
+    "reason": "For irregular cycles, a hormone blood test may be appropriate if the history raises a specific concern such as PCOS. Check pregnancy possibility and prior results with the clinician.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB055",
+    "service_id": "SVC004",
+    "reason": "If the assessment suggests a cause such as endometriosis, the clinician may discuss a pelvic ultrasound. The clinic determines the scan route.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB056",
+    "service_id": "SVC001",
+    "reason": "At the first antenatal visit the team may offer screening blood tests, for example a blood count and blood group. The team explains the tests and confirms timing.",
+    "source": "",
+    "scheduling": "may_be_included"
+  },
+  {
+    "triage_id": "KB058",
+    "service_id": "SVC001",
+    "reason": "Clarify the suspected trigger and reaction. If the history suggests an immediate food allergy, the clinician may offer a targeted specific-IgE blood test. A routine review alone does not justify an allergy panel.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB059",
+    "service_id": "SVC002",
+    "reason": "If the cough is confirmed to be daily for more than four weeks, paediatric assessment may include a chest X-ray. The recurrent-cough wording alone does not establish this pattern.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB059",
+    "service_id": "SVC016",
+    "reason": "Ask whether the cough is daily and has lasted over four weeks. If so, paediatric assessment may include spirometry if the child can perform it, and chest radiography. For separate brief episodes, start with the visit alone.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "KB064",
+    "service_id": "SVC012",
+    "reason": "The valve team may review existing images and consider a standard transthoracic echo to assess the valves.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "NEW001",
+    "service_id": "SVC011",
+    "reason": "A resting ECG can record the heart rhythm during the assessment of recurring palpitations.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "NEW002",
+    "service_id": "SVC002",
+    "reason": "Depending on the history and chest examination, the clinician may consider a chest X-ray to investigate a persistent cough.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  },
+  {
+    "triage_id": "NEW003",
+    "service_id": "SVC001",
+    "reason": "For persistent heavy periods, a blood test may help check for anaemia.",
+    "source": "",
+    "scheduling": "if_separate_slot"
+  }
+]

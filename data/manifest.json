@@ -1,0 +1,92 @@
+{
+  "d7184058562f-first_visit.jsonl": {
+    "sha256": "d7184058562fca8960d0acb9267fd77887a33d9c026ce2f9a9df75b6347caed1",
+    "copies": 3,
+    "role": "current"
+  },
+  "a6d85447b2e8-scenario_review.jsonl": {
+    "sha256": "a6d85447b2e8cfde6917ca4db94b0192efcf6a71aee4e63f65b338c021aaa9eb",
+    "copies": 3,
+    "role": "current"
+  },
+  "6fc245396423-knowledge_base.jsonl": {
+    "sha256": "6fc2453964232961c0542c20afef33396098efa508bab2f92e1091dabc6352f3",
+    "copies": 4,
+    "role": "current"
+  },
+  "b35664facb67-Pathway_Index.md": {
+    "sha256": "b35664facb6747c8f6d65407a25786891ce1fccf8b9f884c77980810e65c25d0",
+    "copies": 3,
+    "role": "current"
+  },
+  "c5f4f0306fef-sources.csv": {
+    "sha256": "c5f4f0306fef8f2d31c88a5d2a7f1ebfd6f43cc5a6d58bc576958f1b1c525791",
+    "copies": 1,
+    "role": "cross-reference"
+  },
+  "b3ea9ee0e43a-visit_plan.py": {
+    "sha256": "b3ea9ee0e43ab0016fbdcdbc0d32d712e8406cdfea4f47ff6aae9212ef4fb09f",
+    "copies": 3,
+    "role": "helper"
+  },
+  "506872b8e4d6-test_links.json": {
+    "sha256": "506872b8e4d666b9205f7398403bdccf1f1eec25ed0de24f6288596e4e0f0b34",
+    "copies": 3,
+    "role": "current"
+  },
+  "2bc7da45d6ec-service_directory.jsonl": {
+    "sha256": "2bc7da45d6ec6b41e9a1e47ca9ed4bd0a9f1099974a24e5225d3341e2462f1d5",
+    "copies": 3,
+    "role": "current"
+  },
+  "1d0823634985-visit_cards.txt": {
+    "sha256": "1d08236349852758b4d13c7979fcda3f33e820449fcba27ea8ac222c91f6853e",
+    "copies": 3,
+    "role": "current"
+  },
+  "f4bf0e6468f8-routing_rules.json": {
+    "sha256": "f4bf0e6468f82fd04e08e5b6d168dfe3e57ca80a2af19c4b3515df8d18b0ce1c",
+    "copies": 3,
+    "role": "current"
+  },
+  "f93417099898-README.md": {
+    "sha256": "f9341709989887e935a1882b42482bd5cb31154631d59901d0d8556decf0b8da",
+    "copies": 3,
+    "role": "current"
+  },
+  "d63839927d14-export_cards.py": {
+    "sha256": "d63839927d147844c77a9d2e4b213ba72def4fbdeb1012b02c44b3682047f7d1",
+    "copies": 3,
+    "role": "helper"
+  },
+  "408f6f18aabf-department_cards.txt": {
+    "sha256": "408f6f18aabf8bb5c1c71a8892a502e9fe1838bcdf4ac7e0f9d374fc351bb1d6",
+    "copies": 1,
+    "role": "cross-reference"
+  },
+  "7abfd7f501b9-service_cards.txt": {
+    "sha256": "7abfd7f501b953e8d36c5faf3a3059937697fca5e6c7031b148f6d09c903c6bb",
+    "copies": 3,
+    "role": "current"
+  },
+  "3477768f2dde-README.md": {
+    "sha256": "3477768f2ddeb07193758e53b98cd27a187f3b4fd630c05428a7d06a0e2f8003",
+    "copies": 2,
+    "role": "historical"
+  },
+  "ba41128868bc-knowledge_base.jsonl": {
+    "sha256": "ba41128868bcfabb736414779f49c62c15a724e5d99d571c79fa82ae4e039227",
+    "copies": 1,
+    "role": "historical"
+  },
+  "7be1f34f3545-workflow.txt": {
+    "sha256": "7be1f34f35453e94c6796ca3af9968d0ebab485e6a1c155ad68cd62b15572a49",
+    "copies": 3,
+    "role": "current"
+  },
+  "1ea9afc8baf3-routing_rules.json": {
+    "sha256": "1ea9afc8baf3bca810d303919b1524546d66f177374c7ed8e7acff8e17c4c0fa",
+    "copies": 1,
+    "role": "historical"
+  }
+}

@@ -1,0 +1,701 @@
+KB001 | Palpitations
+Patient: Sometimes it feels like my heart skips a beat. My doctor wants me to have my heart rhythm checked.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Is this your planned review, or do you have chest pain, breathlessness or a feeling that you might faint right now?
+Clinic: Cardiology
+Reason: The heart clinic assesses rhythm problems and provides ECG and blood pressure monitoring.
+Next step: Contact Cardiology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/cardiology
+
+===
+
+KB002 | High blood pressure follow-up
+Patient: I already have a follow-up plan for high blood pressure. My referral mentions a 24-hour blood pressure monitor.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Is this your planned review, or do you have chest pain, breathlessness or a feeling that you might faint right now?
+Clinic: Cardiology
+Reason: The heart clinic assesses rhythm problems and provides ECG and blood pressure monitoring.
+Next step: Contact Cardiology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/cardiology
+
+===
+
+KB003 | Chest discomfort after emergency assessment
+Patient: I was seen in A&E for a tight feeling in my chest. I feel fine now, and my discharge letter says to book a heart clinic appointment.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Is this your planned review, or do you have chest pain, breathlessness or a feeling that you might faint right now?
+Clinic: Cardiology
+Reason: The heart clinic assesses rhythm problems and provides ECG and blood pressure monitoring.
+Next step: Contact Cardiology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/cardiology
+
+===
+
+KB004 | Breathlessness when lying flat, scheduled review
+Patient: I used to get short of breath when I lay down. My doctor assessed me and asked me to see the heart team again. Things are stable now.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Is this your planned review, or do you have chest pain, breathlessness or a feeling that you might faint right now?
+Clinic: Cardiology
+Reason: The heart clinic assesses rhythm problems and provides ECG and blood pressure monitoring.
+Next step: Contact Cardiology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/cardiology
+
+===
+
+KB005 | Persistent cough
+Patient: I've had this cough for weeks. My GP suggested seeing a specialist to find out why.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Are you more breathless than usual, or have you coughed up blood?
+Clinic: Respiratory Medicine
+Reason: This service assesses persistent cough and conditions affecting the lungs and airways.
+Next step: Contact Respiratory Medicine about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/respiratory-medicine
+
+===
+
+KB006 | Persistent phlegm
+Patient: I keep coughing up phlegm. My doctor referred me to have my lungs checked.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Are you more breathless than usual, or have you coughed up blood?
+Clinic: Respiratory Medicine
+Reason: This service assesses persistent cough and conditions affecting the lungs and airways.
+Next step: Contact Respiratory Medicine about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/respiratory-medicine
+
+===
+
+KB007 | Asthma follow-up
+Patient: My asthma has been stable lately. Where can I book my usual review?
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Are you more breathless than usual, or have you coughed up blood?
+Clinic: Respiratory Medicine
+Reason: This service assesses persistent cough and conditions affecting the lungs and airways.
+Next step: Contact Respiratory Medicine about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/respiratory-medicine
+
+===
+
+KB008 | Lung function assessment
+Patient: My referral says I need a lung function assessment. Which clinic should I contact?
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Are you more breathless than usual, or have you coughed up blood?
+Clinic: Respiratory Medicine
+Reason: This service assesses persistent cough and conditions affecting the lungs and airways.
+Next step: Contact Respiratory Medicine about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/respiratory-medicine
+
+===
+
+KB009 | Recurring abdominal pain
+Patient: My stomach keeps hurting after meals. My family doctor suggested seeing a digestive specialist.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you developed sudden severe pain, vomited blood or passed black, sticky stools?
+Clinic: Gastroenterology & Hepatology
+Reason: This specialty assesses digestive symptoms and follows people with chronic liver disease.
+Next step: Contact Gastroenterology & Hepatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/gastroenterology
+
+===
+
+KB010 | Acid reflux and nausea
+Patient: I keep getting acid coming up and feeling sick. I've seen a doctor who wants me to follow up with a specialist.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you developed sudden severe pain, vomited blood or passed black, sticky stools?
+Clinic: Gastroenterology & Hepatology
+Reason: This specialty assesses digestive symptoms and follows people with chronic liver disease.
+Next step: Contact Gastroenterology & Hepatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/gastroenterology
+
+===
+
+KB011 | Long-standing diarrhoea
+Patient: My stools have been loose for a long time. My doctor wants this looked into.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you developed sudden severe pain, vomited blood or passed black, sticky stools?
+Clinic: Gastroenterology & Hepatology
+Reason: This specialty assesses digestive symptoms and follows people with chronic liver disease.
+Next step: Contact Gastroenterology & Hepatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/gastroenterology
+
+===
+
+KB012 | Persistent constipation
+Patient: I've been struggling to pass stools for months and now have a specialist referral.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you developed sudden severe pain, vomited blood or passed black, sticky stools?
+Clinic: Gastroenterology & Hepatology
+Reason: This specialty assesses digestive symptoms and follows people with chronic liver disease.
+Next step: Contact Gastroenterology & Hepatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/gastroenterology
+
+===
+
+KB013 | Chronic hepatitis follow-up
+Patient: I'm moving my hepatitis B follow-up to another hospital. Which clinic should I contact?
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you developed sudden severe pain, vomited blood or passed black, sticky stools?
+Clinic: Gastroenterology & Hepatology
+Reason: This specialty assesses digestive symptoms and follows people with chronic liver disease.
+Next step: Contact Gastroenterology & Hepatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/gastroenterology
+
+===
+
+KB014 | Protein in urine
+Patient: Several urine tests have shown protein. My doctor wants me to have my kidneys checked.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you had kidney or urine tests? Have you noticed blood in your urine or new breathlessness?
+Clinic: Nephrology
+Reason: This team assesses persistent protein in the urine, impaired kidney function and related swelling.
+Next step: Contact Nephrology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/nephrology
+
+===
+
+KB015 | Abnormal kidney function on follow-up
+Patient: My doctor says my kidney filtration rate is still low and asked me to bring my blood test results to a follow-up.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you had kidney or urine tests? Have you noticed blood in your urine or new breathlessness?
+Clinic: Nephrology
+Reason: This team assesses persistent protein in the urine, impaired kidney function and related swelling.
+Next step: Contact Nephrology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/nephrology
+
+===
+
+KB016 | Ankle swelling with protein in urine
+Patient: My ankles are swollen and my urine test showed protein. My referral says to follow up on my kidney function.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you had kidney or urine tests? Have you noticed blood in your urine or new breathlessness?
+Clinic: Nephrology
+Reason: This team assesses persistent protein in the urine, impaired kidney function and related swelling.
+Next step: Contact Nephrology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/nephrology
+
+===
+
+KB017 | Dialysis follow-up
+Patient: I'm on dialysis and moving house. Which team should I contact to arrange ongoing kidney care?
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you had kidney or urine tests? Have you noticed blood in your urine or new breathlessness?
+Clinic: Nephrology
+Reason: This team assesses persistent protein in the urine, impaired kidney function and related swelling.
+Next step: Contact Nephrology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/nephrology
+
+===
+
+KB018 | Recurring headaches
+Patient: These headaches feel like my usual ones. My GP suggested a specialist headache assessment.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Is this your usual problem, or have you suddenly developed weakness on one side, facial drooping or trouble speaking?
+Clinic: Neurology
+Reason: Neurology assesses headaches, peripheral nerve symptoms, tremor and seizure disorders.
+Next step: Contact Neurology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/neurology
+
+===
+
+KB019 | Long-standing numbness
+Patient: Both my feet have felt numb for months. I've been referred for a peripheral nerve assessment.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Is this your usual problem, or have you suddenly developed weakness on one side, facial drooping or trouble speaking?
+Clinic: Neurology
+Reason: Neurology assesses headaches, peripheral nerve symptoms, tremor and seizure disorders.
+Next step: Contact Neurology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/neurology
+
+===
+
+KB020 | Follow-up after a seizure
+Patient: A&E assessed me after a seizure. My discharge letter says to book an epilepsy clinic appointment.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Is this your usual problem, or have you suddenly developed weakness on one side, facial drooping or trouble speaking?
+Clinic: Neurology
+Reason: Neurology assesses headaches, peripheral nerve symptoms, tremor and seizure disorders.
+Next step: Contact Neurology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/neurology
+
+===
+
+KB021 | Hand tremor
+Patient: My hand has been shaking when I write. My doctor suggested having the tremor assessed.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Is this your usual problem, or have you suddenly developed weakness on one side, facial drooping or trouble speaking?
+Clinic: Neurology
+Reason: Neurology assesses headaches, peripheral nerve symptoms, tremor and seizure disorders.
+Next step: Contact Neurology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/neurology
+
+===
+
+KB022 | Raised blood glucose on repeat testing
+Patient: My blood sugar was still high at my repeat test. My GP has referred me to a diabetes specialist.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Do you have test results or a referral? Are you booking a review or feeling unwell now?
+Clinic: Endocrinology, Diabetes and Metabolism
+Reason: This service assesses diabetes, thyroid conditions and weight-related metabolic problems.
+Next step: Contact Endocrinology, Diabetes and Metabolism about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/endocrinology-diabetes-and-metabolism
+
+===
+
+KB023 | Diabetes follow-up
+Patient: I'm due for my routine diabetes complications screening. Which clinic should I contact?
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Do you have test results or a referral? Are you booking a review or feeling unwell now?
+Clinic: Endocrinology, Diabetes and Metabolism
+Reason: This service assesses diabetes, thyroid conditions and weight-related metabolic problems.
+Next step: Contact Endocrinology, Diabetes and Metabolism about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/endocrinology-diabetes-and-metabolism
+
+===
+
+KB024 | Abnormal thyroid function
+Patient: My doctor says my thyroid blood tests are abnormal and wants a specialist to follow up.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Do you have test results or a referral? Are you booking a review or feeling unwell now?
+Clinic: Endocrinology, Diabetes and Metabolism
+Reason: This service assesses diabetes, thyroid conditions and weight-related metabolic problems.
+Next step: Contact Endocrinology, Diabetes and Metabolism about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/endocrinology-diabetes-and-metabolism
+
+===
+
+KB025 | Weight and metabolic assessment
+Patient: My doctor suggested seeing a specialist about my weight and metabolic health.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Do you have test results or a referral? Are you booking a review or feeling unwell now?
+Clinic: Endocrinology, Diabetes and Metabolism
+Reason: This service assesses diabetes, thyroid conditions and weight-related metabolic problems.
+Next step: Contact Endocrinology, Diabetes and Metabolism about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/endocrinology-diabetes-and-metabolism
+
+===
+
+KB026 | Pain and swelling in several joints
+Patient: Several finger joints keep swelling up and feel stiff in the morning. My doctor referred me to a rheumatologist.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Was there an injury? Do several joints keep swelling, or has one joint suddenly become red, swollen and very painful?
+Clinic: Rheumatology
+Reason: Rheumatology assesses inflammatory joint, muscle and connective tissue conditions.
+Next step: Contact Rheumatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/rheumatology
+
+===
+
+KB027 | Muscle pain after initial assessment
+Patient: I've seen my GP about muscle pain. They want a specialist to check for an inflammatory muscle condition.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Was there an injury? Do several joints keep swelling, or has one joint suddenly become red, swollen and very painful?
+Clinic: Rheumatology
+Reason: Rheumatology assesses inflammatory joint, muscle and connective tissue conditions.
+Next step: Contact Rheumatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/rheumatology
+
+===
+
+KB028 | Lupus assessment referral
+Patient: My referral letter mentions possible lupus. Which specialty deals with that?
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Was there an injury? Do several joints keep swelling, or has one joint suddenly become red, swollen and very painful?
+Clinic: Rheumatology
+Reason: Rheumatology assesses inflammatory joint, muscle and connective tissue conditions.
+Next step: Contact Rheumatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/rheumatology
+
+===
+
+KB029 | Groin hernia referral
+Patient: My doctor says the bulge in my groin is a hernia and has referred me for assessment.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Do you have a referral? Have you developed sudden severe pain or vomiting?
+Clinic: General Surgery
+Reason: General surgery includes hernia, breast and gallbladder clinics for patients referred for a surgical assessment.
+Next step: Contact General Surgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/general-sugery
+
+===
+
+KB030 | Breast lump referral
+Patient: A breast lump showed up on examination. My doctor advised follow-up at a breast surgery clinic.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Do you have a referral? Have you developed sudden severe pain or vomiting?
+Clinic: General Surgery
+Reason: General surgery includes hernia, breast and gallbladder clinics for patients referred for a surgical assessment.
+Next step: Contact General Surgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/general-sugery
+
+===
+
+KB031 | Gallbladder surgery assessment
+Patient: I have confirmed gallstones. I'm not in acute pain now and want to book the surgical review on my referral.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Do you have a referral? Have you developed sudden severe pain or vomiting?
+Clinic: General Surgery
+Reason: General surgery includes hernia, breast and gallbladder clinics for patients referred for a surgical assessment.
+Next step: Contact General Surgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/general-sugery
+
+===
+
+KB032 | Fracture follow-up
+Patient: A&E put my broken wrist in a splint. My discharge letter says to come back for a review.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Is this a new injury or a review after treatment? Have your symptoms suddenly got worse?
+Clinic: Orthopaedics and Traumatology
+Reason: This team provides fracture follow-up and assesses sports injuries, joints and the spine.
+Next step: Contact Orthopaedics and Traumatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/orthopaedics-and-traumatology
+
+===
+
+KB033 | Sports injury follow-up
+Patient: I twisted my ankle playing football last month. My doctor referred me for a sports injury assessment.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Is this a new injury or a review after treatment? Have your symptoms suddenly got worse?
+Clinic: Orthopaedics and Traumatology
+Reason: This team provides fracture follow-up and assesses sports injuries, joints and the spine.
+Next step: Contact Orthopaedics and Traumatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/orthopaedics-and-traumatology
+
+===
+
+KB034 | Long-standing knee pain
+Patient: My knee has hurt when I walk for a long time. My doctor wants the joint checked for wear.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Is this a new injury or a review after treatment? Have your symptoms suddenly got worse?
+Clinic: Orthopaedics and Traumatology
+Reason: This team provides fracture follow-up and assesses sports injuries, joints and the spine.
+Next step: Contact Orthopaedics and Traumatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/orthopaedics-and-traumatology
+
+===
+
+KB035 | Low back pain referral
+Patient: I've seen a doctor about long-standing lower back pain and have a referral for a spine assessment.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Is this a new injury or a review after treatment? Have your symptoms suddenly got worse?
+Clinic: Orthopaedics and Traumatology
+Reason: This team provides fracture follow-up and assesses sports injuries, joints and the spine.
+Next step: Contact Orthopaedics and Traumatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/orthopaedics-and-traumatology
+
+===
+
+KB036 | Brain surgery assessment
+Patient: After my MRI, my doctor asked me to take my scans to a specialist to discuss whether a meningioma needs surgery.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Does your referral specify neurosurgery? Has there been sudden weakness or a change in alertness?
+Clinic: Neurosurgery
+Reason: This team assesses referred brain and spine conditions and discusses treatment options.
+Next step: Contact Neurosurgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/neurosurgery
+
+===
+
+KB037 | Spine surgery assessment
+Patient: My doctor referred me to neurosurgery for pressure on my spinal cord. How do I book?
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Does your referral specify neurosurgery? Has there been sudden weakness or a change in alertness?
+Clinic: Neurosurgery
+Reason: This team assesses referred brain and spine conditions and discusses treatment options.
+Next step: Contact Neurosurgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/neurosurgery
+
+===
+
+KB038 | Follow-up after brain surgery
+Patient: I've been stable since brain surgery. My discharge plan says to see the same team for a review.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Does your referral specify neurosurgery? Has there been sudden weakness or a change in alertness?
+Clinic: Neurosurgery
+Reason: This team assesses referred brain and spine conditions and discusses treatment options.
+Next step: Contact Neurosurgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/neurosurgery
+
+===
+
+KB039 | Lung nodule surgical referral
+Patient: After my lung scan, I received a referral to discuss a nodule with a chest surgeon.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Does your referral name a surgical team? Do you have new chest pain or breathlessness?
+Clinic: Cardio-thoracic Surgery
+Reason: The thoracic surgery team assesses referred conditions affecting the lungs and other structures in the chest.
+Next step: Contact Cardio-thoracic Surgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/cardio-thoracic-surgery
+
+===
+
+KB040 | Follow-up after pneumothorax surgery
+Patient: I'm doing well after surgery for a collapsed lung. My discharge plan says to see the chest surgery team.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Does your referral name a surgical team? Do you have new chest pain or breathlessness?
+Clinic: Cardio-thoracic Surgery
+Reason: The thoracic surgery team assesses referred conditions affecting the lungs and other structures in the chest.
+Next step: Contact Cardio-thoracic Surgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/cardio-thoracic-surgery
+
+===
+
+KB041 | Thymus surgery assessment
+Patient: I've been referred to a surgeon to discuss a mass in my thymus.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Does your referral name a surgical team? Do you have new chest pain or breathlessness?
+Clinic: Cardio-thoracic Surgery
+Reason: The thoracic surgery team assesses referred conditions affecting the lungs and other structures in the chest.
+Next step: Contact Cardio-thoracic Surgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/cardio-thoracic-surgery
+
+===
+
+KB042 | Ureteric stone follow-up
+Patient: A scan showed a stone in my ureter. My doctor asked me to arrange a urology review.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you already been assessed? Can you pass urine now? Do you have fever or severe pain in your side?
+Clinic: Urology
+Reason: Urology assesses urinary stones, problems passing urine, prostate conditions and recurrent infections referred for investigation.
+Next step: Contact Urology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/urology
+
+===
+
+KB043 | Enlarged prostate follow-up
+Patient: I've been diagnosed with an enlarged prostate and want to arrange routine follow-up for my weak urine stream.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you already been assessed? Can you pass urine now? Do you have fever or severe pain in your side?
+Clinic: Urology
+Reason: Urology assesses urinary stones, problems passing urine, prostate conditions and recurrent infections referred for investigation.
+Next step: Contact Urology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/urology
+
+===
+
+KB044 | Recurrent urinary tract infection referral
+Patient: I keep getting urinary infections. My family doctor has referred me for a urinary tract assessment.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you already been assessed? Can you pass urine now? Do you have fever or severe pain in your side?
+Clinic: Urology
+Reason: Urology assesses urinary stones, problems passing urine, prostate conditions and recurrent infections referred for investigation.
+Next step: Contact Urology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/urology
+
+===
+
+KB045 | Recurrent ear pain
+Patient: My ear keeps hurting. My GP suggested seeing an ear specialist for a review.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you suddenly lost hearing, had bleeding that will not stop or developed difficulty breathing?
+Clinic: Otorhinolaryngology (ENT)
+Reason: ENT clinics assess hearing problems and conditions of the ears, nose and throat.
+Next step: Contact Otorhinolaryngology (ENT) about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/otorhinolaryngology-ent
+
+===
+
+KB046 | Tinnitus
+Patient: I keep hearing a buzzing sound in my ear. My doctor suggested an ear and hearing assessment.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you suddenly lost hearing, had bleeding that will not stop or developed difficulty breathing?
+Clinic: Otorhinolaryngology (ENT)
+Reason: ENT clinics assess hearing problems and conditions of the ears, nose and throat.
+Next step: Contact Otorhinolaryngology (ENT) about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/otorhinolaryngology-ent
+
+===
+
+KB047 | Gradual hearing loss
+Patient: My hearing has slowly got worse over several years. I have a referral to get it checked.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you suddenly lost hearing, had bleeding that will not stop or developed difficulty breathing?
+Clinic: Otorhinolaryngology (ENT)
+Reason: ENT clinics assess hearing problems and conditions of the ears, nose and throat.
+Next step: Contact Otorhinolaryngology (ENT) about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/otorhinolaryngology-ent
+
+===
+
+KB048 | Persistent nasal blockage
+Patient: One side of my nose has felt blocked for a long time. My doctor suggested a nasal examination.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you suddenly lost hearing, had bleeding that will not stop or developed difficulty breathing?
+Clinic: Otorhinolaryngology (ENT)
+Reason: ENT clinics assess hearing problems and conditions of the ears, nose and throat.
+Next step: Contact Otorhinolaryngology (ENT) about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/otorhinolaryngology-ent
+
+===
+
+KB049 | Recurrent nosebleeds, now stopped
+Patient: I've had several nosebleeds. The bleeding has stopped, and my doctor asked me to book a nose clinic assessment.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you suddenly lost hearing, had bleeding that will not stop or developed difficulty breathing?
+Clinic: Otorhinolaryngology (ENT)
+Reason: ENT clinics assess hearing problems and conditions of the ears, nose and throat.
+Next step: Contact Otorhinolaryngology (ENT) about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/otorhinolaryngology-ent
+
+===
+
+KB050 | Recurrent sore throat and hoarseness
+Patient: My throat keeps getting sore and my voice goes hoarse. I've been referred for a throat examination.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Have you suddenly lost hearing, had bleeding that will not stop or developed difficulty breathing?
+Clinic: Otorhinolaryngology (ENT)
+Reason: ENT clinics assess hearing problems and conditions of the ears, nose and throat.
+Next step: Contact Otorhinolaryngology (ENT) about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/otorhinolaryngology-ent
+
+===
+
+KB051 | Gradual sight loss with known cataract
+Patient: My cataract has been making my sight worse over time. My doctor suggested a specialist assessment.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Has your vision suddenly changed? Is your eye red and painful, or have you injured it?
+Clinic: Ophthalmology
+Reason: The eye clinic assesses sight problems and provides follow-up for diagnosed eye conditions.
+Next step: Contact Ophthalmology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/ophthalmology
+
+===
+
+KB052 | Glaucoma follow-up
+Patient: I have glaucoma and would like to book my regular eye check.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Has your vision suddenly changed? Is your eye red and painful, or have you injured it?
+Clinic: Ophthalmology
+Reason: The eye clinic assesses sight problems and provides follow-up for diagnosed eye conditions.
+Next step: Contact Ophthalmology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/ophthalmology
+
+===
+
+KB053 | Follow-up for recurrent red eyes
+Patient: My eye specialist already assessed my recurring red eyes. I'm due for my review and have no new symptoms.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Has your vision suddenly changed? Is your eye red and painful, or have you injured it?
+Clinic: Ophthalmology
+Reason: The eye clinic assesses sight problems and provides follow-up for diagnosed eye conditions.
+Next step: Contact Ophthalmology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/ophthalmology
+
+===
+
+KB054 | Irregular periods
+Patient: My periods have been irregular for months. My doctor has referred me to a gynaecologist.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Is this a routine booking, or could you be pregnant and have pain or bleeding now?
+Clinic: Obstetrics and Gynaecology
+Reason: This service assesses menstrual and gynaecological concerns and provides antenatal care.
+Next step: Contact Obstetrics and Gynaecology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/obstetrics-and-gynaecology
+
+===
+
+KB055 | Period-related lower abdominal pain
+Patient: I get lower tummy pain with my periods. I've had an initial assessment and want to book the recommended gynaecology review.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Is this a routine booking, or could you be pregnant and have pain or bleeding now?
+Clinic: Obstetrics and Gynaecology
+Reason: This service assesses menstrual and gynaecological concerns and provides antenatal care.
+Next step: Contact Obstetrics and Gynaecology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/obstetrics-and-gynaecology
+
+===
+
+KB056 | Antenatal booking
+Patient: I've just found out I'm pregnant. I feel well and want to book my first antenatal visit.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Is this a routine booking, or could you be pregnant and have pain or bleeding now?
+Clinic: Obstetrics and Gynaecology
+Reason: This service assesses menstrual and gynaecological concerns and provides antenatal care.
+Next step: Contact Obstetrics and Gynaecology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/obstetrics-and-gynaecology
+
+===
+
+KB057 | Child development assessment
+Patient: My child is four. Our family doctor recommended a growth and development assessment.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first. The course prototype uses this route for children under 14.
+Ask if needed: How old is your child? Is this a planned review or is your child unwell now?
+Clinic: Paediatrics
+Reason: Paediatric clinics assess childhood conditions and concerns about growth and development.
+Next step: Contact Paediatrics about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/paediatrics
+
+===
+
+KB058 | Child allergy follow-up
+Patient: My eight-year-old has had several visits for allergies. Can a general paediatric clinic help with follow-up?
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first. The course prototype uses this route for children under 14.
+Ask if needed: How old is your child? Is this a planned review or is your child unwell now?
+Clinic: Paediatrics
+Reason: Paediatric clinics assess childhood conditions and concerns about growth and development.
+Next step: Contact Paediatrics about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/paediatrics
+
+===
+
+KB059 | Recurrent cough in a child, scheduled review
+Patient: My six-year-old keeps getting a cough. The doctor assessed it and suggested a paediatric review. My child is breathing normally now.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first. The course prototype uses this route for children under 14.
+Ask if needed: How old is your child? Is this a planned review or is your child unwell now?
+Clinic: Paediatrics
+Reason: Paediatric clinics assess childhood conditions and concerns about growth and development.
+Next step: Contact Paediatrics about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/paediatrics
+
+===
+
+KB060 | Child vaccination enquiry
+Patient: I'd like to arrange a vaccination consultation for my two-year-old.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first. The course prototype uses this route for children under 14.
+Ask if needed: How old is your child? Is this a planned review or is your child unwell now?
+Clinic: Paediatrics
+Reason: Paediatric clinics assess childhood conditions and concerns about growth and development.
+Next step: Contact Paediatrics about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/paediatrics
+
+===
+
+KB061 | Persistent low mood
+Patient: I've been feeling low for several weeks and would like a specialist assessment.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Are you arranging a routine assessment? Is there an immediate risk that you might hurt yourself or someone else?
+Clinic: Psychiatry
+Reason: This service assesses concerns about mood, anxiety and sleep.
+Next step: Contact Psychiatry about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/psychiatry
+
+===
+
+KB062 | Anxiety affecting daily life
+Patient: I've been so anxious it's affecting school. My doctor suggested booking a mental health appointment.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Are you arranging a routine assessment? Is there an immediate risk that you might hurt yourself or someone else?
+Clinic: Psychiatry
+Reason: This service assesses concerns about mood, anxiety and sleep.
+Next step: Contact Psychiatry about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/psychiatry
+
+===
+
+KB063 | Sleep problems with emotional distress
+Patient: I'm sleeping badly and feeling down most of the time. I have a referral for a mental health assessment.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Are you arranging a routine assessment? Is there an immediate risk that you might hurt yourself or someone else?
+Clinic: Psychiatry
+Reason: This service assesses concerns about mood, anxiety and sleep.
+Next step: Contact Psychiatry about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www.cuhkmc.hk/clinical-specialties/psychiatry
+
+===
+
+KB064 | Heart valve surgery assessment
+Patient: My cardiologist has referred me to a surgical team to discuss a heart valve operation.
+Use when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Ask if needed: Does your referral name a surgical team? Do you have new chest pain or breathlessness?
+Clinic: Cardio-thoracic Surgery
+Reason: Queen Mary Hospital's cardiac surgery service assesses patients referred for heart valve procedures. Follow the team named in the referral.
+Next step: Contact Cardio-thoracic Surgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Source: https://www8.ha.org.hk/qmh/services/clinical_department/department/ctsd/ctsd.aspx

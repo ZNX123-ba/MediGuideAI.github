@@ -1,0 +1,119 @@
+{
+  "label": "Fictional campus directions. Use your real appointment letter for actual directions.",
+  "departments": {
+    "Gastroenterology & Hepatology": [
+      "Building A",
+      "3F",
+      "East Zone"
+    ],
+    "Cardiology": [
+      "Building A",
+      "2F",
+      "North Zone"
+    ],
+    "Respiratory Medicine": [
+      "Building B",
+      "1F",
+      "West Zone"
+    ],
+    "Cardio-thoracic Surgery": [
+      "Building C",
+      "1F",
+      "East Zone"
+    ],
+    "Endocrinology, Diabetes and Metabolism": [
+      "Building C",
+      "3F",
+      "East Zone"
+    ],
+    "General Surgery": [
+      "Building C",
+      "1F",
+      "West Zone"
+    ],
+    "Nephrology": [
+      "Building C",
+      "2F",
+      "West Zone"
+    ],
+    "Neurology": [
+      "Building C",
+      "3F",
+      "West Zone"
+    ],
+    "Neurosurgery": [
+      "Building C",
+      "4F",
+      "West Zone"
+    ],
+    "Obstetrics and Gynaecology": [
+      "Building D",
+      "1F",
+      "East Zone"
+    ],
+    "Ophthalmology": [
+      "Building D",
+      "2F",
+      "East Zone"
+    ],
+    "Orthopaedics and Traumatology": [
+      "Building D",
+      "3F",
+      "East Zone"
+    ],
+    "Otorhinolaryngology (ENT)": [
+      "Building B",
+      "2F",
+      "East Zone"
+    ],
+    "Paediatrics": [
+      "Building D",
+      "1F",
+      "West Zone"
+    ],
+    "Psychiatry": [
+      "Building D",
+      "2F",
+      "West Zone"
+    ],
+    "Rheumatology": [
+      "Building D",
+      "4F",
+      "West Zone"
+    ],
+    "Urology": [
+      "Building E",
+      "1F",
+      "East Zone"
+    ]
+  },
+  "exam_units": {
+    "imaging": [
+      "Med-Tech Building",
+      "2F",
+      "Imaging Zone"
+    ],
+    "lab": [
+      "Med-Tech Building",
+      "2F",
+      "Lab Zone"
+    ],
+    "endoscopy": [
+      "Building A",
+      "4F",
+      "Day Procedure Zone"
+    ],
+    "cardiology": [
+      "Building A",
+      "2F",
+      "North Zone"
+    ],
+    "audiology": [
+      "Building B",
+      "2F",
+      "Audiology Zone"
+    ]
+  },
+  "unmapped": "Exact room is not in the mock directory; confirm it with reception.",
+  "booking_url": "https://mediguide-booking.example/appointments"
+}

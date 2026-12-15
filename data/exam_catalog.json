@@ -1,0 +1,102 @@
+{
+  "chest_xray": {
+    "name": "Plain chest X-ray",
+    "service": "SVC002",
+    "aliases": [
+      "chest x-ray",
+      "chest x ray",
+      "cxr"
+    ],
+    "duration": 10,
+    "allowance": 30,
+    "unit": "imaging"
+  },
+  "abdominal_ultrasound": {
+    "name": "Upper abdominal ultrasound",
+    "service": "SVC003",
+    "aliases": [
+      "upper abdominal ultrasound",
+      "liver ultrasound",
+      "gallbladder ultrasound",
+      "abdominal ultrasound",
+      "abdominal b-ultrasound"
+    ],
+    "duration": 15,
+    "allowance": 45,
+    "unit": "imaging"
+  },
+  "pelvic_ultrasound": {
+    "name": "Pelvic ultrasound",
+    "service": "SVC004",
+    "aliases": [
+      "pelvic ultrasound",
+      "transvaginal ultrasound",
+      "transabdominal pelvic ultrasound",
+      "pelvic b-ultrasound"
+    ],
+    "duration": 20,
+    "allowance": 60,
+    "unit": "imaging"
+  },
+  "blood_test": {
+    "name": "Routine venous blood draw",
+    "service": "SVC001",
+    "aliases": [
+      "blood test",
+      "blood draw",
+      "bloodwork",
+      "blood tests",
+      "blood work"
+    ],
+    "duration": 10,
+    "allowance": 30,
+    "unit": "lab"
+  },
+  "gastroscopy": {
+    "name": "Gastroscopy",
+    "service": "SVC013",
+    "aliases": [
+      "gastroscopy",
+      "upper gi endoscopy"
+    ],
+    "duration": 30,
+    "allowance": 240,
+    "unit": "endoscopy"
+  },
+  "colonoscopy": {
+    "name": "Colonoscopy",
+    "service": "SVC014",
+    "aliases": [
+      "colonoscopy",
+      "lower gi endoscopy"
+    ],
+    "duration": 30,
+    "allowance": 120,
+    "unit": "endoscopy"
+  },
+  "bp_monitor": {
+    "name": "24-hour blood pressure monitor fitting",
+    "service": "SVC015",
+    "aliases": [
+      "24-hour blood pressure monitor",
+      "abpm",
+      "blood pressure monitor fitting"
+    ],
+    "duration": 15,
+    "allowance": 30,
+    "unit": "cardiology"
+  },
+  "audiometry": {
+    "name": "Pure-tone audiometry",
+    "service": "SVC023",
+    "aliases": [
+      "pure-tone audiometry",
+      "pure tone audiometry",
+      "pta",
+      "audiogram"
+    ],
+    "duration": 20,
+    "allowance": 45,
+    "unit": "audiology"
+  }
+}

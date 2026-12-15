@@ -1,0 +1,587 @@
+SVC001 | Routine venous blood draw
+Also called: Blood test; venepuncture; blood sample
+Procedure or reference appointment duration: about 10 minutes
+Standalone planning allowance: 30 minutes
+Allowance basis: Simulated course planning estimate
+Time covered: Standalone test visit. Procedure time is included.
+Preparation for a confirmed order: Check the order for the specific blood test. Fast only when instructed. If fasting is requested, follow the clinic’s instructions on the interval and plain water. Ask the ordering team about diabetes medicines or time-sensitive doses before fasting.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Bring the blood-test order or electronic request details and a list of current medicines. Tell the collector if you have fainted during blood draws.
+Accompaniment: An independent adult can usually attend alone. A friend or family member can come for support if needles make you feel faint.
+Accompaniment basis: General planning guidance for an independent adult having an unsedated outpatient test. Individual support and unit policies may vary.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Specialist Outpatient Centre reception (ordering-clinic example)
+Floor: 1/F
+What the location means: Use the collection location on your test order. For a draw ordered through the Specialist Outpatient Centre, 1/F is the published reception for enquiries and directions. Hours below refer to that reception.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6388
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/specialist-outpatient-centre
+Service or specialty reference: https://www.cuhkmc.hk/f/page/1022/25906/Website%20Poster%20-%20Laboratory%20%2820260306%20clean%20version%29.cleaned.pdf
+
+===
+
+SVC002 | Plain chest X-ray
+Also called: Chest radiograph; chest X-ray; CXR
+Procedure or reference appointment duration: a few minutes
+Standalone planning allowance: 30 minutes
+Allowance basis: Simulated course planning estimate
+Time covered: Standalone test visit. Procedure time is included.
+Preparation for a confirmed order: For a routine plain chest film you can usually eat and drink normally. Wear a top you can easily remove. Jewellery, metal fasteners and underwired bras may need to be removed. Tell radiology before imaging if pregnancy is possible.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Bring the imaging request if issued and any previous chest images or reports the referring team asked you to bring.
+Accompaniment: An independent adult can usually attend alone. If you need help changing or standing, let radiology know in advance.
+Accompaniment basis: General planning guidance for an independent adult having an unsedated outpatient test. Individual support and unit policies may vary.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Imaging & Interventional Radiology Centre
+Floor: G/F
+What the location means: Use this centre for appointments assigned here. If the appointment letter names a different unit, follow the letter.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6533
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+Service or specialty reference: https://www.cuhkmc.hk/f/page/1025/25895/Website%20Poster%20-%20IIRC%20Plain%20X-Ray%20%2820260306%20clean%20version%29.cleaned.pdf
+
+===
+
+SVC003 | Upper abdominal ultrasound (hepatobiliary assessment)
+Also called: Liver ultrasound; gallbladder scan; upper abdominal ultrasound
+Procedure or reference appointment duration: 10–20 minutes
+Standalone planning allowance: 45 minutes
+Allowance basis: Simulated course planning estimate
+Time covered: Standalone test visit. Procedure time is included.
+Preparation for a confirmed order: The gallbladder is easier to see after fasting. Follow the food and fluid instructions on your scan letter. If fasting is difficult because of diabetes or timed medicine, call before the scan.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Bring the request showing the organs to be examined and any relevant earlier ultrasound report, if available.
+Accompaniment: An independent adult can usually attend alone for this external scan. Ask the centre in advance if you need mobility assistance.
+Accompaniment basis: General planning guidance for an independent adult having an unsedated outpatient test. Individual support and unit policies may vary.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Imaging & Interventional Radiology Centre
+Floor: G/F
+What the location means: Use this centre for appointments assigned here. If the appointment letter names a different unit, follow the letter.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6533
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+Service or specialty reference: https://www.cuhkmc.hk/f/page/1026/25894/Website%20Poster%20-%20IIRC%20US%20%2820260306%20clean%20version%29.cleaned.pdf
+
+===
+
+SVC004 | Pelvic ultrasound
+Also called: Pelvic scan; pelvic ultrasound; transabdominal pelvic ultrasound; transvaginal ultrasound
+Procedure or reference appointment duration: 15–30 minutes
+Standalone planning allowance: 45–60 minutes
+Allowance basis: Simulated course planning estimate
+Time covered: Standalone test visit. Procedure time is included.
+Preparation for a confirmed order: Check the scan route. A transabdominal pelvic scan usually needs a full bladder. Follow your letter for how much and when to drink. For an internal scan alone, an empty bladder is usually preferred. For a combined exam, wait for staff to tell you when to empty it. A period does not generally prevent a diagnostic transvaginal scan. Confirm any cycle-specific instructions.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Bring the request specifying external, internal or combined imaging, plus previous pelvic imaging if requested.
+Accompaniment: A relative is generally optional. For an internal scan, ask the team about a clinical chaperone and discuss consent before it begins.
+Accompaniment basis: General planning guidance for an independent adult having an unsedated outpatient test. Individual support and unit policies may vary.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Imaging & Interventional Radiology Centre
+Floor: G/F
+What the location means: Use this centre for appointments assigned here. If the appointment letter names a different unit, follow the letter.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6533
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+Service or specialty reference: https://www.cuhkmc.hk/f/page/1026/25894/Website%20Poster%20-%20IIRC%20US%20%2820260306%20clean%20version%29.cleaned.pdf
+Preparation references: https://www.cuhkmc.hk/f/page/4838/15818/20231206_Gynae%20Health_TEMPLATE%202023_Programme%20Leaflet%20Template%20copy-compressed.pdf
+
+===
+
+SVC005 | Routine CT without contrast
+Also called: CT plain scan; non-contrast CT; computed tomography without dye
+Procedure or reference appointment duration: 10–20 minutes
+Standalone planning allowance: 45 minutes
+Allowance basis: Simulated course planning estimate
+Time covered: Standalone test visit. Procedure time is included.
+Preparation for a confirmed order: Check the body region and that the order specifies no contrast. Wear clothing without metal near the area. Tell radiology if you may be pregnant. Follow any eating or drinking instructions specific to your exam.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Bring the request naming the body region and any relevant earlier images or reports requested for comparison.
+Accompaniment: An independent adult can usually attend alone for a routine scan without sedation.
+Accompaniment basis: General planning guidance for an independent adult having an unsedated outpatient test. Individual support and unit policies may vary.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Imaging & Interventional Radiology Centre
+Floor: G/F
+What the location means: Use this centre for appointments assigned here. If the appointment letter names a different unit, follow the letter.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6533
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+
+===
+
+SVC006 | CT with intravenous contrast
+Also called: Contrast-enhanced CT; CT with dye; IV contrast CT
+Procedure or reference appointment duration: 10–20 minutes for the scan
+Standalone planning allowance: 90 minutes
+Allowance basis: Simulated course planning estimate
+Time covered: Standalone test visit. Procedure time is included.
+Preparation for a confirmed order: Tell radiology in advance about a previous contrast reaction, kidney or thyroid disease, diabetes, medicines and possible pregnancy. Follow your appointment’s food and fluid instructions. Ask the team before changing any medicine.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Bring your medicine and allergy list, details of any previous contrast reaction, and any kidney-function result requested by the centre.
+Accompaniment: For IV contrast alone, an independent adult usually needs no escort. If sedation is planned, confirm collection arrangements with the centre.
+Accompaniment basis: General planning guidance for an independent adult having an unsedated outpatient test. Individual support and unit policies may vary.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Imaging & Interventional Radiology Centre
+Floor: G/F
+What the location means: Use this centre for appointments assigned here. If the appointment letter names a different unit, follow the letter.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6533
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+
+===
+
+SVC007 | Routine single-region MRI without sedation
+Also called: MRI scan; magnetic resonance imaging; MRI without sedation
+Procedure or reference appointment duration: 15–60 minutes, sometimes longer
+Standalone planning allowance: 90 minutes
+Allowance basis: Simulated course planning estimate
+Time covered: Standalone test visit. Procedure time is included.
+Preparation for a confirmed order: Complete the MRI safety questionnaire. Tell staff about implanted devices, surgical clips, possible metal fragments and possible pregnancy before entering the scanner area. Remove jewellery and follow the instructions for your body region. If you may need help with claustrophobia, contact the centre beforehand.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Bring implant identification cards or device model details if applicable, your MRI request and any earlier scans requested.
+Accompaniment: For the unsedated scan covered here, an independent adult can usually attend alone. If a sedative is arranged, organise an adult to take you home and follow the centre’s discharge advice.
+Accompaniment basis: General planning guidance for an independent adult having an unsedated outpatient test. Individual support and unit policies may vary.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Imaging & Interventional Radiology Centre
+Floor: G/F
+What the location means: Use this centre for appointments assigned here. If the appointment letter names a different unit, follow the letter.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6533
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+
+===
+
+SVC008 | Bone density scan (DXA)
+Also called: DXA; DEXA; hip and spine bone density scan
+Procedure or reference appointment duration: 10–20 minutes
+Standalone planning allowance: 45 minutes
+Allowance basis: Simulated course planning estimate
+Time covered: Standalone test visit. Procedure time is included.
+Preparation for a confirmed order: Wear clothes without metal at the hip or spine. Tell the team about possible pregnancy, recent barium studies or injected contrast. Check the appointment instructions about calcium supplements in advance.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Have a list of medicines and supplements, dates of recent contrast studies and an earlier DXA report if available.
+Accompaniment: An independent adult can usually attend alone. Tell the centre if you will need help getting onto the scanning table.
+Accompaniment basis: General planning guidance for an independent adult having an unsedated outpatient test. Individual support and unit policies may vary.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Imaging & Interventional Radiology Centre
+Floor: G/F
+What the location means: Use this centre for appointments assigned here. If the appointment letter names a different unit, follow the letter.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6533
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+
+===
+
+SVC009 | Screening mammogram
+Also called: Screening mammogram; breast screening; mammography
+Procedure or reference appointment duration: a few minutes for the images
+Standalone planning allowance: 30 minutes
+Allowance basis: External provider visit guidance, adopted for course demo
+Time covered: Standalone test visit. Procedure time is included.
+Preparation for a confirmed order: Wear a separate top that is easy to remove. On the day, avoid deodorant, antiperspirant and talcum powder on the breasts and underarms. Tell the team about implants, possible pregnancy or a new breast symptom. A new symptom calls for clinical assessment even if a screening appointment is booked.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Bring previous mammograms or reports from another centre if available, and details of breast implants or surgery if applicable.
+Accompaniment: An independent adult can usually attend alone. Contact the unit ahead of time if you want support during positioning.
+Accompaniment basis: General planning guidance for an independent adult having an unsedated outpatient test. Individual support and unit policies may vary.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Imaging & Interventional Radiology Centre
+Floor: G/F
+What the location means: Use this centre for appointments assigned here. If the appointment letter names a different unit, follow the letter.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6533
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+
+===
+
+SVC010 | EOSedge skeletal X-ray
+Also called: EOSedge; EOS spine X-ray; standing skeletal X-ray
+Procedure or reference appointment duration: 7 seconds for image acquisition; within 4 minutes for the examination
+Standalone planning allowance: 30 minutes
+Allowance basis: Simulated course planning estimate
+Time covered: Standalone test visit. Procedure time is included.
+Preparation for a confirmed order: Wear comfortable clothing without metal fasteners. Tell radiology if you may be pregnant or have difficulty standing still for the images.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Bring the imaging request and earlier spine or limb films if requested for comparison.
+Accompaniment: An independent adult can usually attend alone. For a child, confirm guardian arrangements with the centre before the visit.
+Accompaniment basis: General planning guidance for an independent adult having an unsedated outpatient test. Individual support and unit policies may vary.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Imaging & Interventional Radiology Centre
+Floor: G/F
+What the location means: Use this centre for appointments assigned here. If the appointment letter names a different unit, follow the letter.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6533
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+Service or specialty reference: https://www.cuhkmc.hk/hospital-service/centres/imaging-and-interventional-radiology-centre/eosedge
+Procedure reference: https://www.cuhkmc.hk/hospital-service/centres/imaging-and-interventional-radiology-centre/eosedge
+
+===
+
+SVC011 | Resting electrocardiogram (ECG)
+Also called: Resting ECG; EKG; electrocardiogram
+Procedure or reference appointment duration: 5–10 minutes
+Standalone planning allowance: 30 minutes
+Allowance basis: Simulated course planning estimate
+Time covered: Standalone test visit. Procedure time is included.
+Preparation for a confirmed order: Wear an easily removable top so electrodes can be placed on the chest. The team may need access to your wrists and ankles. Expect to lie still briefly while the recording is taken.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Bring the test request and any previous ECG requested for comparison. Under the CUHKMC Hospital Authority referral fee arrangement, bring the original HA referral letter.
+Accompaniment: An independent adult can usually attend alone. Ask the team if you would like a chaperone.
+Accompaniment basis: General planning guidance for an independent adult having an unsedated outpatient test. Individual support and unit policies may vary.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Cardiology Centre
+Floor: 2/F
+What the location means: Use this centre for appointments assigned here. If the appointment letter names a different unit, follow the letter.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6633
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/cardiology-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/cardiology-centre
+
+===
+
+SVC012 | Transthoracic echocardiogram (TTE)
+Also called: Heart ultrasound; standard echo; transthoracic echo; TTE
+Procedure or reference appointment duration: 30–40 minutes
+Standalone planning allowance: 60 minutes
+Allowance basis: Simulated course planning estimate
+Time covered: Standalone test visit. Procedure time is included.
+Preparation for a confirmed order: For a standard echo through the chest, you can usually eat and drink as normal. Wear an easily removable top. Check the test name: a stress echo or an echo using a probe down the throat has different instructions.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Bring the test request and any previous echo report requested by the clinician. Bring the original HA referral letter if using the CUHKMC Hospital Authority referral fee arrangement.
+Accompaniment: An independent adult can usually attend alone for a standard TTE. You can ask for a chaperone.
+Accompaniment basis: General planning guidance for an independent adult having an unsedated outpatient test. Individual support and unit policies may vary.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Cardiology Centre
+Floor: 2/F
+What the location means: Use this centre for appointments assigned here. If the appointment letter names a different unit, follow the letter.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6633
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/cardiology-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/cardiology-centre
+
+===
+
+SVC013 | Gastroscopy
+Also called: Gastroscopy; OGD; upper GI endoscopy; stomach camera
+Procedure or reference appointment duration: 15–30 minutes
+Standalone planning allowance: around 4 hours
+Allowance basis: External provider visit guidance, adopted for course demo
+Time covered: Standalone test visit. Procedure time is included.
+Preparation for a confirmed order: CUHKMC advises fasting for six hours before gastroscopy. Ask the endoscopy team for your exact food and clear-fluid cut-offs. Tell them about diabetes, possible pregnancy, allergies and blood-thinning medicines. Get individual medication instructions before the procedure.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Bring the referral or procedure letter, current medicine and allergy list, and the contact details of the adult taking you home.
+Accompaniment: CUHKMC recommends a family member or friend accompany you. Arrange a responsible adult to take you home after sedation. Follow your discharge instructions on supervision and driving.
+Accompaniment basis: CUHKMC endoscopy recommendation plus sedation discharge guidance.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Hui Siu Wing Endoscopy Centre
+Floor: 2/F
+What the location means: Use this centre for appointments assigned here. If the appointment letter names a different unit, follow the letter.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6033
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/endoscopy-centre
+Service or specialty reference: https://www.cuhkmc.hk/hospital-service/specialty-services/clinical-specialties-general-sugery/endoscopy-centre/health-check-items-esophagus-and-stomach
+Procedure reference: https://www.cuhkmc.hk/hospital-service/specialty-services/clinical-specialties-general-sugery/endoscopy-centre/health-check-items-esophagus-and-stomach
+Preparation references: https://www.cuhkmc.hk/hospital-service/specialty-services/clinical-specialties-general-sugery/endoscopy-centre/health-check-items-esophagus-and-stomach
+
+===
+
+SVC014 | Colonoscopy
+Also called: Colonoscopy; lower GI endoscopy; large bowel examination
+Procedure or reference appointment duration: about 30 minutes
+Standalone planning allowance: at least 2–3 hours
+Allowance basis: External provider visit guidance, adopted for course demo
+Time covered: Standalone test visit. Procedure time is included.
+Preparation for a confirmed order: Use the diet, prescribed bowel preparation and fluid cut-off in your endoscopy letter. The timing depends on the preparation and session. Contact the team beforehand about diabetes medicines, blood thinners, allergies or difficulty completing the preparation.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Bring the procedure letter, your medicine and allergy list, bowel-preparation instructions and your escort’s contact details.
+Accompaniment: CUHKMC recommends coming with a family member or friend after bowel preparation. For a sedated procedure, arrange a responsible adult to take you home and follow the discharge instructions.
+Accompaniment basis: CUHKMC endoscopy recommendation plus sedation discharge guidance.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Hui Siu Wing Endoscopy Centre
+Floor: 2/F
+What the location means: Use this centre for appointments assigned here. If the appointment letter names a different unit, follow the letter.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6033
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/endoscopy-centre
+Service or specialty reference: https://www.cuhkmc.hk/health-corner/gi-disease/colon/colorectal-cancer
+Procedure reference: https://www.cuhkmc.hk/health-corner/gi-disease/colon/colorectal-cancer
+Preparation references: https://www.cuhkmc.hk/hospital-service/specialty-services/clinical-specialties-general-sugery/endoscopy-centre/health-check-items-colon
+
+===
+
+SVC015 | 24-hour ambulatory blood pressure monitoring (fitting)
+Also called: ABPM; wearable BP cuff
+Procedure or reference appointment duration: About 15 minutes for fitting at the reference provider. Readings are taken over the following 24 hours.
+Standalone planning allowance: 30 minutes
+Allowance basis: Simulated course planning estimate informed by external procedure guidance
+Time covered: Day-one fitting only. Allow a separate return the next day, at the time supplied by the centre.
+Preparation for a confirmed order: Wear clothing that allows access to your upper arm. Follow the monitor team's instructions for wearing and returning the device.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Home BP log, medicine list and the monitoring request.
+Accompaniment: For an independent adult, attendance alone is usually feasible for this unsedated test. For a child, arrange for a parent or guardian. Follow the unit's instructions for support or transport.
+Accompaniment basis: General course guidance for a routine unsedated examination. Follow personal or unit instructions.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Cardiology Centre
+Floor: 2/F
+What the location means: Published CUHKMC centre contact and opening hours. Follow the appointment instructions for the actual test room and time.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6633
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/cardiology-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/cardiology-centre
+Reference scope: CUHKMC centre or specialty information. Procedure and timing descriptions also draw on external guidance.
+
+===
+
+SVC016 | Spirometry
+Also called: Breathing test; lung function; spirometer
+Procedure or reference appointment duration: The reference provider allows up to one hour for the appointment, including repeat measurements when needed.
+Standalone planning allowance: 60 minutes
+Allowance basis: Simulated course planning estimate informed by external procedure guidance
+Time covered: Basic spirometry visit. A comprehensive lung-function panel has a different schedule.
+Preparation for a confirmed order: Bring your inhalers. Follow the testing team's instructions about inhaler use, smoking, food and exercise before the test.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Referral specifying the test and any previous lung-function results.
+Accompaniment: For an independent adult, attendance alone is usually feasible for this unsedated test. For a child, arrange for a parent or guardian. Follow the unit's instructions for support or transport.
+Accompaniment basis: General course guidance for a routine unsedated examination. Follow personal or unit instructions.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Specialist Outpatient Centre reception (ordering-clinic example)
+Floor: 1/F
+What the location means: The Specialist Outpatient Centre is an enquiry point. Get the actual test site from the requesting team. These hours are for reception.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6388
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/specialist-outpatient-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/clinical-specialties/respiratory-medicine
+Reference scope: CUHKMC enquiry point or specialty scope. External guidance supports the procedure description. Confirm the exact service with the ordering team.
+
+===
+
+SVC017 | Peripheral nerve conduction study
+Also called: NCS; NCT; nerve conduction velocity
+Procedure or reference appointment duration: About 30–45 minutes for the nerve conduction test at the reference provider.
+Standalone planning allowance: 60 minutes
+Allowance basis: Simulated course planning estimate informed by external procedure guidance
+Time covered: Single study visit. If needle EMG is also requested, ask the unit for the combined duration.
+Preparation for a confirmed order: Tell the neurophysiology team about implanted cardiac devices before attending. Follow its skin and clothing instructions.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Referral, previous nerve studies and details of implanted devices.
+Accompaniment: For an independent adult, attendance alone is usually feasible for this unsedated test. For a child, arrange for a parent or guardian. Follow the unit's instructions for support or transport.
+Accompaniment basis: General course guidance for a routine unsedated examination. Follow personal or unit instructions.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Clinical Neuroscience Centre
+Floor: 7/F
+What the location means: Published CUHKMC centre contact and opening hours. Follow the appointment instructions for the actual test room and time.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 6629 2260
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/clinical-neuroscience-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/clinical-neuroscience-centre
+Reference scope: CUHKMC centre or specialty information. Procedure and timing descriptions also draw on external guidance.
+
+===
+
+SVC018 | Routine awake electroencephalogram
+Also called: EEG; brainwave recording
+Procedure or reference appointment duration: About one hour including setup and recording at the reference provider.
+Standalone planning allowance: 60–75 minutes
+Allowance basis: Simulated course planning estimate informed by external procedure guidance
+Time covered: Routine awake recording. Sleep-deprived, ambulatory and video EEG require different planning.
+Preparation for a confirmed order: Check the EEG unit's hair and medicine instructions. A sleep-deprived EEG requires a specific order.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Referral, medicine list and relevant prior EEG reports.
+Accompaniment: For an independent adult, attendance alone is usually feasible for this unsedated test. For a child, arrange for a parent or guardian. Follow the unit's instructions for support or transport.
+Accompaniment basis: General course guidance for a routine unsedated examination. Follow personal or unit instructions.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Clinical Neuroscience Centre
+Floor: 7/F
+What the location means: Published CUHKMC centre contact and opening hours. Follow the appointment instructions for the actual test room and time.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 6629 2260
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/clinical-neuroscience-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/clinical-neuroscience-centre
+Reference scope: CUHKMC centre or specialty information. Procedure and timing descriptions also draw on external guidance.
+
+===
+
+SVC019 | Targeted diagnostic breast ultrasound
+Also called: Symptomatic breast scan; palpable lump
+Procedure or reference appointment duration: A straightforward scan may take a few minutes. Further assessment or sampling can extend a breast clinic visit.
+Standalone planning allowance: 30–45 minutes
+Allowance basis: Simulated course planning estimate informed by external procedure guidance
+Time covered: Ultrasound appointment only. A one-stop breast clinic may include other investigations.
+Preparation for a confirmed order: Follow the breast unit's instructions for the scan. A separate biopsy order comes with its own guidance.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Referral identifying the lump and previous breast imaging, including images if available.
+Accompaniment: For an independent adult, attendance alone is usually feasible for this unsedated test. For a child, arrange for a parent or guardian. Follow the unit's instructions for support or transport.
+Accompaniment basis: General course guidance for a routine unsedated examination. Follow personal or unit instructions.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Imaging & Interventional Radiology Centre
+Floor: G/F
+What the location means: Published CUHKMC centre contact and opening hours. Follow the appointment instructions for the actual test room and time.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6533
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+Service or specialty reference: https://www.cuhkmc.hk/hospital-service/centres/imaging-and-interventional-radiology-centre/breast-imaging-and-intervention
+Reference scope: CUHKMC centre or specialty information. Procedure and timing descriptions also draw on external guidance.
+
+===
+
+SVC020 | Plain wrist X-ray
+Also called: Wrist radiograph; fracture alignment
+Procedure or reference appointment duration: The reference radiology service gives about 5–15 minutes for plain X-rays, depending on the body part.
+Standalone planning allowance: 30 minutes
+Allowance basis: Simulated course planning estimate informed by external procedure guidance
+Time covered: Wrist radiographs only. Allow separate time for cast care or reduction if the team plans it.
+Preparation for a confirmed order: Keep the splint as directed. Tell radiology staff if you may be pregnant and follow their instructions for positioning.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Request naming the wrist and side, fracture-clinic letter and prior films.
+Accompaniment: For an independent adult, attendance alone is usually feasible for this unsedated test. For a child, arrange for a parent or guardian. Follow the unit's instructions for support or transport.
+Accompaniment basis: General course guidance for a routine unsedated examination. Follow personal or unit instructions.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Imaging & Interventional Radiology Centre
+Floor: G/F
+What the location means: Published CUHKMC centre contact and opening hours. Follow the appointment instructions for the actual test room and time.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6533
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+Reference scope: CUHKMC enquiry point or specialty scope. External guidance supports the procedure description. Confirm the exact service with the ordering team.
+
+===
+
+SVC021 | Uroflowmetry with post-void bladder scan
+Also called: Urine flow rate; residual urine measurement
+Procedure or reference appointment duration: The reference unit allows about two hours when repeated voids and bladder refilling are needed.
+Standalone planning allowance: 120 minutes
+Allowance basis: External visit guidance adopted for the course example
+Time covered: Adopts a two-hour external visit budget for a repeat-flow protocol. A unit using a single void may give a shorter allowance.
+Preparation for a confirmed order: Use the unit's bladder-filling instructions. Ask for individual advice if you have a fluid restriction.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Flow-test request and a completed bladder diary if the unit supplied one.
+Accompaniment: For an independent adult, attendance alone is usually feasible for this unsedated test. For a child, arrange for a parent or guardian. Follow the unit's instructions for support or transport.
+Accompaniment basis: General course guidance for a routine unsedated examination. Follow personal or unit instructions.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Urology Centre
+Floor: 2/F
+What the location means: Published CUHKMC centre contact and opening hours. Follow the appointment instructions for the actual test room and time.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6088
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/urology-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/urology-centre
+Reference scope: CUHKMC centre or specialty information. Procedure and timing descriptions also draw on external guidance.
+
+===
+
+SVC022 | Midstream urine sample for culture
+Also called: Urine culture; MSU; specimen drop-off
+Procedure or reference appointment duration: Brief collection or drop-off. Laboratory processing and the time to receive results are separate.
+Standalone planning allowance: 15–30 minutes
+Allowance basis: Simulated course planning estimate informed by external procedure guidance
+Time covered: Collection or drop-off block only. A sample already collected at home may simply be handed in.
+Preparation for a confirmed order: Use the clinic's sterile container, labelling and delivery instructions. Collect a specimen when the team asks for one.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Specimen request and, only if instructed, a labelled specimen.
+Accompaniment: For an independent adult, attendance alone is usually feasible for this unsedated test. For a child, arrange for a parent or guardian. Follow the unit's instructions for support or transport.
+Accompaniment basis: General course guidance for a routine unsedated examination. Follow personal or unit instructions.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Specialist Outpatient Centre reception (ordering-clinic example)
+Floor: 1/F
+What the location means: The Specialist Outpatient Centre is an enquiry point. Get the actual test site from the requesting team. These hours are for reception.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6388
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/specialist-outpatient-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/specialist-outpatient-centre
+Reference scope: CUHKMC enquiry point or specialty scope. External guidance supports the procedure description. Confirm the exact service with the ordering team.
+
+===
+
+SVC023 | Pure-tone audiometry
+Also called: PTA; audiogram; hearing threshold test
+Procedure or reference appointment duration: About 15–30 minutes for pure-tone testing at the reference provider.
+Standalone planning allowance: 30–45 minutes
+Allowance basis: Simulated course planning estimate informed by external procedure guidance
+Time covered: Single hearing assessment. Other audiology tests can add time.
+Preparation for a confirmed order: Tell the audiologist about hearing aids, recent ear problems and any support needed to follow instructions.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Hearing aids if used, previous audiograms and referral.
+Accompaniment: For an independent adult, attendance alone is usually feasible for this unsedated test. For a child, arrange for a parent or guardian. Follow the unit's instructions for support or transport.
+Accompaniment basis: General course guidance for a routine unsedated examination. Follow personal or unit instructions.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Specialist Outpatient Centre reception (ordering-clinic example)
+Floor: 1/F
+What the location means: The Specialist Outpatient Centre is an enquiry point. Get the actual test site from the requesting team. These hours are for reception.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6388
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/specialist-outpatient-centre
+Service or specialty reference: https://www.cuhkmc.hk/clinical-specialties/otorhinolaryngology-ent
+Reference scope: CUHKMC enquiry point or specialty scope. External guidance supports the procedure description. Confirm the exact service with the ordering team.
+
+===
+
+SVC024 | Flexible ENT nasendoscopy (nose or larynx)
+Also called: Flexible nasal endoscopy; flexible laryngoscopy; vocal cord examination
+Procedure or reference appointment duration: For a laryngeal exam, the reference centre describes about 1–2 minutes with the scope in place and up to 30 minutes for the appointment. Nasal protocols can differ.
+Standalone planning allowance: 30 minutes
+Allowance basis: Simulated course planning estimate informed by external procedure guidance
+Time covered: Add 30 minutes only for a separate procedure slot. If performed within the consultation, use the clinic's single visit budget.
+Preparation for a confirmed order: Follow the ENT unit's instructions. If local anaesthetic spray is used, ask the team when eating and drinking can resume.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: ENT referral and previous scope reports.
+Accompaniment: For an independent adult, attendance alone is usually feasible for this unsedated test. For a child, arrange for a parent or guardian. Follow the unit's instructions for support or transport.
+Accompaniment basis: General course guidance for a routine unsedated examination. Follow personal or unit instructions.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Specialist Outpatient Centre reception (ordering-clinic example)
+Floor: 1/F
+What the location means: The Specialist Outpatient Centre is an enquiry point. Get the actual test site from the requesting team. These hours are for reception.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6388
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/specialist-outpatient-centre
+Service or specialty reference: https://www.cuhkmc.hk/clinical-specialties/otorhinolaryngology-ent
+Reference scope: CUHKMC enquiry point or specialty scope. External guidance supports the procedure description. Confirm the exact service with the ordering team.
+
+===
+
+SVC025 | Visual field test (automated perimetry)
+Also called: Visual fields; Humphrey test; glaucoma monitoring
+Procedure or reference appointment duration: Typically 5–10 minutes per eye for a Humphrey test at the reference provider.
+Standalone planning allowance: 30 minutes
+Allowance basis: Simulated course planning estimate informed by external procedure guidance
+Time covered: Add a separate testing block only if the eye clinic schedules it separately from its usual review.
+Preparation for a confirmed order: Bring your glasses and follow the eye clinic's instructions about drops and other tests planned the same day.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Glasses, eye-drop list and prior field results.
+Accompaniment: For an independent adult, attendance alone is usually feasible for this unsedated test. For a child, arrange for a parent or guardian. Follow the unit's instructions for support or transport.
+Accompaniment basis: General course guidance for a routine unsedated examination. Follow personal or unit instructions.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Eye Centre
+Floor: 2/F
+What the location means: Published CUHKMC centre contact and opening hours. Follow the appointment instructions for the actual test room and time.
+Centre hours: Mon–Fri 09:00–18:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6233
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/eye-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/eye-centre
+Reference scope: CUHKMC centre or specialty information. Procedure and timing descriptions also draw on external guidance.
+
+===
+
+SVC026 | Kidney and bladder ultrasound
+Also called: Renal tract ultrasound; urinary tract ultrasound
+Procedure or reference appointment duration: The scan usually takes about 10–20 minutes at the reference provider.
+Standalone planning allowance: 45 minutes
+Allowance basis: Simulated course planning estimate informed by external procedure guidance
+Time covered: Kidney and bladder scan appointment. Ask the clinic whether bladder preparation starts before arrival.
+Preparation for a confirmed order: Follow the ultrasound unit's bladder-filling instructions. Ask the unit about any fluid restriction before preparing.
+Registration: Have your HKID or other valid ID and your appointment details ready. If claiming through insurance, bring your medical benefit card or claim form, as applicable.
+Bring for this test: Referral specifying the urinary tract and earlier stone imaging.
+Accompaniment: For an independent adult, attendance alone is usually feasible for this unsedated test. For a child, arrange for a parent or guardian. Follow the unit's instructions for support or transport.
+Accompaniment basis: General course guidance for a routine unsedated examination. Follow personal or unit instructions.
+Hospital: CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin, New Territories, Hong Kong
+Centre or enquiry point: Imaging & Interventional Radiology Centre
+Floor: G/F
+What the location means: Published CUHKMC centre contact and opening hours. Follow the appointment instructions for the actual test room and time.
+Centre hours: Mon–Fri 09:00–17:00 | Sat 09:00–13:00 | Sun and Hong Kong public holidays closed (Hong Kong time).
+Centre contact: +852 3946 6533
+Centre reference: https://www.cuhkmc.hk/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+Service or specialty reference: https://www.cuhkmc.hk/medical-centres-allied-health/imaging-and-interventional-radiology-centre
+Reference scope: CUHKMC enquiry point or specialty scope. External guidance supports the procedure description. Confirm the exact service with the ordering team.

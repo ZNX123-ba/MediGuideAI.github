@@ -1,0 +1,1427 @@
+KB002 | High blood pressure follow-up
+Patient wording: I already have a follow-up plan for high blood pressure. My referral mentions a 24-hour blood pressure monitor.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Is this your planned review, or do you have chest pain, breathlessness or a feeling that you might faint right now?
+Clinic: Cardiology
+Navigation: Contact Cardiology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/cardiology
+Plan: conditional test
+Visit assessment: The referral names ambulatory monitoring. Confirm that a fitting has been requested. The centre fits the cuff, records readings at home for about 24 hours and gives a return time.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Home readings and any monitor request.
+Possible test: 24-hour ambulatory blood pressure monitoring (fitting) [SVC015].
+Where for 24-hour ambulatory blood pressure monitoring (fitting): If arranged at CUHK Medical Centre, the service centre is the Cardiology Centre on 2/F. Follow your test letter for the exact room.
+Test visit alone: 30 minutes. Simulated course planning estimate informed by external procedure guidance.
+Day-one fitting only. Allow a separate return the next day, at the time supplied by the centre.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB003 | Chest discomfort after emergency assessment
+Patient wording: I was seen in A&E for a tight feeling in my chest. I feel fine now, and my discharge letter says to book a heart clinic appointment.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Is this your planned review, or do you have chest pain, breathlessness or a feeling that you might faint right now?
+Clinic: Cardiology
+Navigation: Contact Cardiology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/cardiology
+Plan: consultation first
+Visit assessment: The chest discomfort has resolved after emergency assessment. Use the discharge plan and previous ECG or blood results to decide the next step. New or returning chest pain needs fresh triage.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: A&E discharge summary, ECG and blood results if available.
+The estimate covers the review. Bring previous images to avoid budgeting a repeat test that may not be needed.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB004 | Breathlessness when lying flat, scheduled review
+Patient wording: I used to get short of breath when I lay down. My doctor assessed me and asked me to see the heart team again. Things are stable now.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Is this your planned review, or do you have chest pain, breathlessness or a feeling that you might faint right now?
+Clinic: Cardiology
+Navigation: Contact Cardiology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/cardiology
+Plan: conditional test
+Visit assessment: If the cardiologist suspects heart failure after reviewing the stable symptoms and prior results, an echo can assess how the heart pumps. New breathlessness at rest needs fresh triage.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Prior heart scans and a note of when lying flat causes symptoms.
+Possible test: Transthoracic echocardiogram (TTE) [SVC012].
+Where for Transthoracic echocardiogram (TTE): If arranged at CUHK Medical Centre, the service centre is the Cardiology Centre on 2/F. Follow your test letter for the exact room.
+Test visit alone: 60 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 90–120 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB007 | Asthma follow-up
+Patient wording: My asthma has been stable lately. Where can I book my usual review?
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Are you more breathless than usual, or have you coughed up blood?
+Clinic: Respiratory Medicine
+Navigation: Contact Respiratory Medicine about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/respiratory-medicine
+Plan: consultation first
+Visit assessment: A stable asthma review can cover symptom control, reliever use, attacks and inhaler technique during the consultation. Budget a separate lung-function appointment only if requested.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Your inhalers, spacer if used and written asthma plan.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB008 | Lung function assessment
+Patient wording: My referral says I need a lung function assessment. Which clinic should I contact?
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Are you more breathless than usual, or have you coughed up blood?
+Clinic: Respiratory Medicine
+Navigation: Contact Respiratory Medicine about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/respiratory-medicine
+Plan: conditional test
+Visit assessment: Spirometry is one type of lung-function assessment. Ask for the wording on the referral. A full lung-function panel has a different duration.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Lung-function referral, inhalers and earlier breathing-test results.
+Possible test: Spirometry [SVC016].
+Where for Spirometry: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 60 minutes. Simulated course planning estimate informed by external procedure guidance.
+Basic spirometry visit. A comprehensive lung-function panel has a different schedule.
+If separately scheduled on the same day, allow about 90–120 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB009 | Recurring abdominal pain
+Patient wording: My stomach keeps hurting after meals. My family doctor suggested seeing a digestive specialist.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you developed sudden severe pain, vomited blood or passed black, sticky stools?
+Clinic: Gastroenterology & Hepatology
+Navigation: Contact Gastroenterology & Hepatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/gastroenterology
+Plan: consultation first
+Visit assessment: Clarify where the pain is and review the pattern after meals. Several organs can cause this symptom. The description alone does not identify a particular scan or endoscopy.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: A brief meal and pain diary and previous abdominal investigations.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB010 | Acid reflux and nausea
+Patient wording: I keep getting acid coming up and feeling sick. I've seen a doctor who wants me to follow up with a specialist.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you developed sudden severe pain, vomited blood or passed black, sticky stools?
+Clinic: Gastroenterology & Hepatology
+Navigation: Contact Gastroenterology & Hepatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/gastroenterology
+Plan: conditional test
+Visit assessment: If reflux persists despite appropriate treatment, the specialist may discuss gastroscopy. Follow the centre's scheduling and preparation instructions if it is ordered.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Previous treatments, how long you tried them and any prior endoscopy report.
+Possible test: Gastroscopy [SVC013].
+Where for Gastroscopy: If arranged at CUHK Medical Centre, the service centre is the Hui Siu Wing Endoscopy Centre on 2/F. Follow your test letter for the exact room.
+Test visit alone: around 4 hours. External provider visit guidance, adopted for course demo.
+Standalone test visit. Procedure time is included.
+Plan about 30–60 minutes for this consultation. If booked, allow around 4 hours for the test on its own date.
+Procedure reference: https://www.cuhkmc.hk/hospital-service/specialty-services/clinical-specialties-general-sugery/endoscopy-centre/health-check-items-esophagus-and-stomach
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB011 | Long-standing diarrhoea
+Patient wording: My stools have been loose for a long time. My doctor wants this looked into.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you developed sudden severe pain, vomited blood or passed black, sticky stools?
+Clinic: Gastroenterology & Hepatology
+Navigation: Contact Gastroenterology & Hepatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/gastroenterology
+Plan: conditional test
+Visit assessment: For persistent diarrhoea the clinician may request blood tests, for example a coeliac screen or a blood count, after reviewing previous results. Stool investigations can also be chosen separately.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: A record of stool frequency, medicines and previous stool or blood results.
+Possible test: Routine venous blood draw [SVC001].
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB012 | Persistent constipation
+Patient wording: I've been struggling to pass stools for months and now have a specialist referral.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you developed sudden severe pain, vomited blood or passed black, sticky stools?
+Clinic: Gastroenterology & Hepatology
+Navigation: Contact Gastroenterology & Hepatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/gastroenterology
+Plan: conditional test
+Visit assessment: A blood draw is one option if the history suggests a secondary cause such as hypothyroidism or anaemia. The examination and medication review may be sufficient initially.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Bowel pattern, laxatives tried and prior investigations.
+Possible test: Routine venous blood draw [SVC001].
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB013 | Chronic hepatitis follow-up
+Patient wording: I'm moving my hepatitis B follow-up to another hospital. Which clinic should I contact?
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you developed sudden severe pain, vomited blood or passed black, sticky stools?
+Clinic: Gastroenterology & Hepatology
+Navigation: Contact Gastroenterology & Hepatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/gastroenterology
+Plan: conditional test
+Visit assessment: For transfer of hepatitis B care, the team may check liver blood tests or viral load if monitoring is due. The previous results and treatment plan help determine timing.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Previous hepatitis B results with dates, liver imaging and antiviral prescription.
+Possible test: Routine venous blood draw [SVC001].
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB017 | Dialysis follow-up
+Patient wording: I'm on dialysis and moving house. Which team should I contact to arrange ongoing kidney care?
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you had kidney or urine tests? Have you noticed blood in your urine or new breathlessness?
+Clinic: Nephrology
+Navigation: Contact Nephrology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/nephrology
+Plan: consultation first
+Visit assessment: Contact your current dialysis unit promptly to coordinate handover and maintain your prescribed schedule. This estimate covers a transfer consultation only. Dialysis sessions have their own arrangements.
+Review reference: https://www.cuhkmc.hk/clinical-specialties/nephrology
+Reference scope: CUHKMC specialty scope; consultation-only budget is a course planning decision for this referral.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Dialysis prescription, session schedule, access details and current unit contact.
+The estimate excludes dialysis treatment. If a session is at risk of being missed, contact the treating dialysis unit promptly.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB018 | Recurring headaches
+Patient wording: These headaches feel like my usual ones. My GP suggested a specialist headache assessment.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Is this your usual problem, or have you suddenly developed weakness on one side, facial drooping or trouble speaking?
+Clinic: Neurology
+Navigation: Contact Neurology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/neurology
+Plan: consultation first
+Visit assessment: Review the pattern of the usual headaches and examine the patient. For a typical diagnosed primary headache, imaging solely for reassurance is generally unnecessary. A new or markedly different headache needs fresh triage.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Headache diary, medicines used and prior assessments.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB019 | Long-standing numbness
+Patient wording: Both my feet have felt numb for months. I've been referred for a peripheral nerve assessment.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Is this your usual problem, or have you suddenly developed weakness on one side, facial drooping or trouble speaking?
+Clinic: Neurology
+Navigation: Contact Neurology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/neurology
+Plan: conditional test
+Visit assessment: If the assessment suggests a peripheral nerve problem, the neurologist may arrange a nerve conduction study. An accompanying needle EMG is a separate protocol.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Referral specifying the affected limbs, prior studies and implanted cardiac device details if applicable.
+Possible test: Peripheral nerve conduction study [SVC017].
+Where for Peripheral nerve conduction study: If arranged at CUHK Medical Centre, the service centre is the Clinical Neuroscience Centre on 7/F. Follow your test letter for the exact room.
+Test visit alone: 60 minutes. Simulated course planning estimate informed by external procedure guidance.
+Single study visit. If needle EMG is also requested, ask the unit for the combined duration.
+If separately scheduled on the same day, allow about 90–120 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB020 | Follow-up after a seizure
+Patient wording: A&E assessed me after a seizure. My discharge letter says to book an epilepsy clinic appointment.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Is this your usual problem, or have you suddenly developed weakness on one side, facial drooping or trouble speaking?
+Clinic: Neurology
+Navigation: Contact Neurology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/neurology
+Plan: conditional test
+Visit assessment: After a suspected first seizure, follow the urgent specialist referral plan. A routine awake EEG may help if history and examination suggest an epileptic seizure. A normal EEG cannot exclude epilepsy.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Emergency notes, an eyewitness account or an existing recording if available.
+Possible test: Routine awake electroencephalogram [SVC018].
+Where for Routine awake electroencephalogram: If arranged at CUHK Medical Centre, the service centre is the Clinical Neuroscience Centre on 7/F. Follow your test letter for the exact room.
+Test visit alone: 60–75 minutes. Simulated course planning estimate informed by external procedure guidance.
+Routine awake recording. Sleep-deprived, ambulatory and video EEG require different planning.
+If separately scheduled on the same day, allow about 90–135 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB021 | Hand tremor
+Patient wording: My hand has been shaking when I write. My doctor suggested having the tremor assessed.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Is this your usual problem, or have you suddenly developed weakness on one side, facial drooping or trouble speaking?
+Clinic: Neurology
+Navigation: Contact Neurology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/neurology
+Plan: consultation first
+Visit assessment: The clinician can observe the shaking during movement and review medicines and its effect on writing. Choose further tests after this assessment.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Medicine list and examples of affected activities or handwriting.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB023 | Diabetes follow-up
+Patient wording: I'm due for my routine diabetes complications screening. Which clinic should I contact?
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Do you have test results or a referral? Are you booking a review or feeling unwell now?
+Clinic: Endocrinology, Diabetes and Metabolism
+Navigation: Contact Endocrinology, Diabetes and Metabolism about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/endocrinology-diabetes-and-metabolism
+Plan: conditional test
+Visit assessment: If annual diabetes checks are due, the team may take blood for kidney function or HbA1c. A urine kidney check, foot review and retinal screening each have their own arrangements.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Diabetes review record and dates of kidney, eye and foot checks.
+Possible test: Routine venous blood draw [SVC001].
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB024 | Abnormal thyroid function
+Patient wording: My doctor says my thyroid blood tests are abnormal and wants a specialist to follow up.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Do you have test results or a referral? Are you booking a review or feeling unwell now?
+Clinic: Endocrinology, Diabetes and Metabolism
+Navigation: Contact Endocrinology, Diabetes and Metabolism about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/endocrinology-diabetes-and-metabolism
+Plan: conditional test
+Visit assessment: The specialist may request thyroid function tests suited to the initial TSH result, for example free T4. Review the dates and results before repeating a sample.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Thyroid results with dates and a list of medicines and supplements.
+Possible test: Routine venous blood draw [SVC001].
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB025 | Weight and metabolic assessment
+Patient wording: My doctor suggested seeing a specialist about my weight and metabolic health.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Do you have test results or a referral? Are you booking a review or feeling unwell now?
+Clinic: Endocrinology, Diabetes and Metabolism
+Navigation: Contact Endocrinology, Diabetes and Metabolism about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/endocrinology-diabetes-and-metabolism
+Plan: conditional test
+Visit assessment: If assessing metabolic risk, the clinician may request blood glucose and lipids. Fasting depends on the specific order.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Recent glucose, cholesterol and blood pressure results if available.
+Possible test: Routine venous blood draw [SVC001].
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB027 | Muscle pain after initial assessment
+Patient wording: I've seen my GP about muscle pain. They want a specialist to check for an inflammatory muscle condition.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Was there an injury? Do several joints keep swelling, or has one joint suddenly become red, swollen and very painful?
+Clinic: Rheumatology
+Navigation: Contact Rheumatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/rheumatology
+Plan: conditional test
+Visit assessment: If symptoms and examination raise concern for muscle inflammation, the specialist may request blood tests to assess muscle injury or review recent results.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Prior blood tests and a note of weakness during ordinary activities.
+Possible test: Routine venous blood draw [SVC001].
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB028 | Lupus assessment referral
+Patient wording: My referral letter mentions possible lupus. Which specialty deals with that?
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Was there an injury? Do several joints keep swelling, or has one joint suddenly become red, swollen and very painful?
+Clinic: Rheumatology
+Navigation: Contact Rheumatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/rheumatology
+Plan: conditional test
+Visit assessment: If the assessment supports investigating lupus, the specialist may request antibody blood tests alongside the clinical examination. One result alone does not establish lupus.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Referral, earlier blood and urine results and a timeline of symptoms.
+Possible test: Routine venous blood draw [SVC001].
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB029 | Groin hernia referral
+Patient wording: My doctor says the bulge in my groin is a hernia and has referred me for assessment.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Do you have a referral? Have you developed sudden severe pain or vomiting?
+Clinic: General Surgery
+Navigation: Contact General Surgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/general-sugery
+Plan: consultation first
+Visit assessment: An already identified groin hernia can often be assessed by examination. Imaging depends on uncertainty or an additional clinical concern.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: The referral and any prior hernia scan.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB030 | Breast lump referral
+Patient wording: A breast lump showed up on examination. My doctor advised follow-up at a breast surgery clinic.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Do you have a referral? Have you developed sudden severe pain or vomiting?
+Clinic: General Surgery
+Navigation: Contact General Surgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/general-sugery
+Plan: conditional test
+Visit assessment: Arrange the referred breast clinic assessment promptly. A targeted diagnostic ultrasound is one possible investigation of a palpable lump. The breast team selects imaging based on age and findings.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Referral specifying the side and location and any prior breast images.
+Possible test: Targeted diagnostic breast ultrasound [SVC019].
+Where for Targeted diagnostic breast ultrasound: If arranged at CUHK Medical Centre, the service centre is the Imaging & Interventional Radiology Centre on G/F. Follow your test letter for the exact room.
+Test visit alone: 30–45 minutes. Simulated course planning estimate informed by external procedure guidance.
+Ultrasound appointment only. A one-stop breast clinic may include other investigations.
+If separately scheduled on the same day, allow about 60–105 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB032 | Fracture follow-up
+Patient wording: A&E put my broken wrist in a splint. My discharge letter says to come back for a review.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Is this a new injury or a review after treatment? Have your symptoms suddenly got worse?
+Clinic: Orthopaedics and Traumatology
+Navigation: Contact Orthopaedics and Traumatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/orthopaedics-and-traumatology
+Plan: conditional test
+Visit assessment: For a distal radius fracture, the fracture clinic may repeat a wrist X-ray if movement of the fracture could change treatment. Follow the review interval in the discharge plan.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: A&E letter, date of injury and the original wrist X-rays if available.
+Possible test: Plain wrist X-ray [SVC020].
+Where for Plain wrist X-ray: If arranged at CUHK Medical Centre, the service centre is the Imaging & Interventional Radiology Centre on G/F. Follow your test letter for the exact room.
+Test visit alone: 30 minutes. Simulated course planning estimate informed by external procedure guidance.
+Wrist radiographs only. Allow separate time for cast care or reduction if the team plans it.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB033 | Sports injury follow-up
+Patient wording: I twisted my ankle playing football last month. My doctor referred me for a sports injury assessment.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Is this a new injury or a review after treatment? Have your symptoms suddenly got worse?
+Clinic: Orthopaedics and Traumatology
+Navigation: Contact Orthopaedics and Traumatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/orthopaedics-and-traumatology
+Plan: consultation first
+Visit assessment: The sports clinician first checks recovery, tenderness, stability and weight bearing. The referral describes a month-old injury with no specific imaging order.
+Review reference: https://www.cuhkmc.hk/clinical-specialties/orthopaedics-and-traumatology
+Reference scope: CUHKMC specialty scope; consultation-only budget is a course planning decision for this referral.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Earlier ankle images and a note of activities that still cause pain.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB034 | Long-standing knee pain
+Patient wording: My knee has hurt when I walk for a long time. My doctor wants the joint checked for wear.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Is this a new injury or a review after treatment? Have your symptoms suddenly got worse?
+Clinic: Orthopaedics and Traumatology
+Navigation: Contact Orthopaedics and Traumatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/orthopaedics-and-traumatology
+Plan: consultation first
+Visit assessment: The clinician can often assess a typical osteoarthritis pattern from history and examination. Imaging may be considered for atypical features.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Symptom duration, effect on walking and previous treatments.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB035 | Low back pain referral
+Patient wording: I've seen a doctor about long-standing lower back pain and have a referral for a spine assessment.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Is this a new injury or a review after treatment? Have your symptoms suddenly got worse?
+Clinic: Orthopaedics and Traumatology
+Navigation: Contact Orthopaedics and Traumatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/orthopaedics-and-traumatology
+Plan: consultation first
+Visit assessment: For stable low back pain, the specialist considers imaging when it is likely to change management. Start the visit budget with assessment and review.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Previous spine images or reports and a list of treatments attempted.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB036 | Brain surgery assessment
+Patient wording: After my MRI, my doctor asked me to take my scans to a specialist to discuss whether a meningioma needs surgery.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Does your referral specify neurosurgery? Has there been sudden weakness or a change in alertness?
+Clinic: Neurosurgery
+Navigation: Contact Neurosurgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/neurosurgery
+Plan: consultation first
+Visit assessment: The referral specifically asks the surgeon to review an existing MRI. A surveillance scan, if agreed, follows an individual schedule.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Actual MRI images or access link, report and dates of earlier scans.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB037 | Spine surgery assessment
+Patient wording: My doctor referred me to neurosurgery for pressure on my spinal cord. How do I book?
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Does your referral specify neurosurgery? Has there been sudden weakness or a change in alertness?
+Clinic: Neurosurgery
+Navigation: Contact Neurosurgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/neurosurgery
+Plan: consultation first
+Visit assessment: Use only for a previously assessed stable referral. Confirm the referral urgency before giving a routine plan. New or worsening weakness, walking difficulty or bladder or bowel changes require urgent reassessment.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Spine imaging, report and referral stating urgency.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB038 | Follow-up after brain surgery
+Patient wording: I've been stable since brain surgery. My discharge plan says to see the same team for a review.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Does your referral specify neurosurgery? Has there been sudden weakness or a change in alertness?
+Clinic: Neurosurgery
+Navigation: Contact Neurosurgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/neurosurgery
+Plan: consultation first
+Visit assessment: At a stable postoperative review the team follows the individual discharge plan and assesses recovery. Repeat imaging depends on the operation and prior findings.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Operation and discharge summaries, follow-up instructions and any planned scan report.
+The estimate covers the review. Bring previous images to avoid budgeting a repeat test that may not be needed.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB039 | Lung nodule surgical referral
+Patient wording: After my lung scan, I received a referral to discuss a nodule with a chest surgeon.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Does your referral name a surgical team? Do you have new chest pain or breathlessness?
+Clinic: Cardio-thoracic Surgery
+Navigation: Contact Cardio-thoracic Surgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/cardio-thoracic-surgery
+Plan: conditional test
+Visit assessment: The surgeon first reviews the existing chest CT. If surveillance is chosen, an interval low-dose chest CT may be scheduled. Use the plain CT budget only if the specified protocol is non-contrast.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Prior chest CT images, reports and dates for comparison.
+The estimate covers the review. Bring previous images to avoid budgeting a repeat test that may not be needed.
+Possible test: Routine CT without contrast [SVC005].
+Where for Routine CT without contrast: If arranged at CUHK Medical Centre, the service centre is the Imaging & Interventional Radiology Centre on G/F. Follow your test letter for the exact room.
+Test visit alone: 45 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+Plan about 30–60 minutes for this consultation. If booked, allow 45 minutes for the test on its own date.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB040 | Follow-up after pneumothorax surgery
+Patient wording: I'm doing well after surgery for a collapsed lung. My discharge plan says to see the chest surgery team.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Does your referral name a surgical team? Do you have new chest pain or breathlessness?
+Clinic: Cardio-thoracic Surgery
+Navigation: Contact Cardio-thoracic Surgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/cardio-thoracic-surgery
+Plan: conditional test
+Visit assessment: If the thoracic surgery team requests postoperative imaging, a chest X-ray can be part of follow-up. Check whether it was already arranged before the clinic visit.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Operation summary, discharge plan and latest chest X-ray.
+The estimate covers the review. Bring previous images to avoid budgeting a repeat test that may not be needed.
+Possible test: Plain chest X-ray [SVC002].
+Where for Plain chest X-ray: If arranged at CUHK Medical Centre, the service centre is the Imaging & Interventional Radiology Centre on G/F. Follow your test letter for the exact room.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB041 | Thymus surgery assessment
+Patient wording: I've been referred to a surgeon to discuss a mass in my thymus.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Does your referral name a surgical team? Do you have new chest pain or breathlessness?
+Clinic: Cardio-thoracic Surgery
+Navigation: Contact Cardio-thoracic Surgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/cardio-thoracic-surgery
+Plan: conditional test
+Visit assessment: The team reviews existing images of the thymus mass first. If the surgeon needs additional imaging to characterise it, a contrast-enhanced chest CT is an option. Apply the CT budget only to a new order.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Chest CT or MRI images, reports and any existing pathology report.
+The estimate covers the review. Bring previous images to avoid budgeting a repeat test that may not be needed.
+Possible test: CT with intravenous contrast [SVC006].
+Where for CT with intravenous contrast: If arranged at CUHK Medical Centre, the service centre is the Imaging & Interventional Radiology Centre on G/F. Follow your test letter for the exact room.
+Test visit alone: 90 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 120–150 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB042 | Ureteric stone follow-up
+Patient wording: A scan showed a stone in my ureter. My doctor asked me to arrange a urology review.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you already been assessed? Can you pass urine now? Do you have fever or severe pain in your side?
+Clinic: Urology
+Navigation: Contact Urology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/urology
+Plan: conditional test
+Visit assessment: If passage of the ureteric stone remains uncertain, the urologist may request follow-up imaging. Kidney and bladder ultrasound is one option. Use this estimate if that scan is selected.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Prior stone scan, date of symptoms and any record of stone passage.
+Possible test: Kidney and bladder ultrasound [SVC026].
+Where for Kidney and bladder ultrasound: If arranged at CUHK Medical Centre, the service centre is the Imaging & Interventional Radiology Centre on G/F. Follow your test letter for the exact room.
+Test visit alone: 45 minutes. Simulated course planning estimate informed by external procedure guidance.
+Kidney and bladder scan appointment. Ask the clinic whether bladder preparation starts before arrival.
+If separately scheduled on the same day, allow about 75–105 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB043 | Enlarged prostate follow-up
+Patient wording: I've been diagnosed with an enlarged prostate and want to arrange routine follow-up for my weak urine stream.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you already been assessed? Can you pass urine now? Do you have fever or severe pain in your side?
+Clinic: Urology
+Navigation: Contact Urology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/urology
+Plan: conditional test
+Visit assessment: For a weak stream at specialist review, a urine flow measurement with a post-void bladder scan can assess flow and how much urine remains. This is a single service block.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: A bladder diary if requested and prior flow or scan results.
+Possible test: Uroflowmetry with post-void bladder scan [SVC021].
+Where for Uroflowmetry with post-void bladder scan: If arranged at CUHK Medical Centre, the service centre is the Urology Centre on 2/F. Follow your test letter for the exact room.
+Test visit alone: 120 minutes. External visit guidance adopted for the course example.
+Adopts a two-hour external visit budget for a repeat-flow protocol. A unit using a single void may give a shorter allowance.
+If separately scheduled on the same day, allow about 150–180 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB044 | Recurrent urinary tract infection referral
+Patient wording: I keep getting urinary infections. My family doctor has referred me for a urinary tract assessment.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you already been assessed? Can you pass urine now? Do you have fever or severe pain in your side?
+Clinic: Urology
+Navigation: Contact Urology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/urology
+Plan: conditional test
+Visit assessment: For recurrent cystitis, a urine culture can help document infection, especially during a symptomatic episode. For a well patient attending to discuss past episodes, review existing cultures first.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Dates of infections, past culture reports and antibiotics used.
+Possible test: Midstream urine sample for culture [SVC022].
+Where for Midstream urine sample for culture: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 15–30 minutes. Simulated course planning estimate informed by external procedure guidance.
+Collection or drop-off block only. A sample already collected at home may simply be handed in.
+If separately scheduled on the same day, allow about 45–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB045 | Recurrent ear pain
+Patient wording: My ear keeps hurting. My GP suggested seeing an ear specialist for a review.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you suddenly lost hearing, had bleeding that will not stop or developed difficulty breathing?
+Clinic: Otorhinolaryngology (ENT)
+Navigation: Contact Otorhinolaryngology (ENT) about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/otorhinolaryngology-ent
+Plan: consultation first
+Visit assessment: Looking into the ear with an otoscope is part of the clinical assessment. Budget the ENT consultation first and let the findings guide separate testing.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: List of ear treatments and description of when the pain occurs.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB046 | Tinnitus
+Patient wording: I keep hearing a buzzing sound in my ear. My doctor suggested an ear and hearing assessment.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you suddenly lost hearing, had bleeding that will not stop or developed difficulty breathing?
+Clinic: Otorhinolaryngology (ENT)
+Navigation: Contact Otorhinolaryngology (ENT) about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/otorhinolaryngology-ent
+Plan: conditional test
+Visit assessment: Audiological assessment is appropriate for tinnitus. Pure-tone audiometry may be used to check for associated hearing loss. Sudden hearing loss needs urgent reassessment.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Previous hearing tests and a note of which ear is affected.
+Possible test: Pure-tone audiometry [SVC023].
+Where for Pure-tone audiometry: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30–45 minutes. Simulated course planning estimate informed by external procedure guidance.
+Single hearing assessment. Other audiology tests can add time.
+If separately scheduled on the same day, allow about 60–105 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB047 | Gradual hearing loss
+Patient wording: My hearing has slowly got worse over several years. I have a referral to get it checked.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you suddenly lost hearing, had bleeding that will not stop or developed difficulty breathing?
+Clinic: Otorhinolaryngology (ENT)
+Navigation: Contact Otorhinolaryngology (ENT) about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/otorhinolaryngology-ent
+Plan: conditional test
+Visit assessment: For gradual hearing loss, an audiologist may use pure-tone audiometry to measure hearing levels in each ear.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Hearing aids if used and any earlier audiograms.
+Possible test: Pure-tone audiometry [SVC023].
+Where for Pure-tone audiometry: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30–45 minutes. Simulated course planning estimate informed by external procedure guidance.
+Single hearing assessment. Other audiology tests can add time.
+If separately scheduled on the same day, allow about 60–105 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB048 | Persistent nasal blockage
+Patient wording: One side of my nose has felt blocked for a long time. My doctor suggested a nasal examination.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you suddenly lost hearing, had bleeding that will not stop or developed difficulty breathing?
+Clinic: Otorhinolaryngology (ENT)
+Navigation: Contact Otorhinolaryngology (ENT) about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/otorhinolaryngology-ent
+Plan: conditional test
+Visit assessment: For a persistently blocked nostril the ENT clinician may use a thin flexible scope to inspect areas beyond the front of the nose. It may be done within the consultation.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Nasal treatments tried and any previous sinus imaging.
+Possible test: Flexible ENT nasendoscopy (nose or larynx) [SVC024].
+Where for Flexible ENT nasendoscopy (nose or larynx): For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate informed by external procedure guidance.
+Add 30 minutes only for a separate procedure slot. If performed within the consultation, use the clinic's single visit budget.
+If the clinic includes the test in its review slot, use the clinic's quoted slot. If scheduled as two consecutive slots on the same day, allow about 60–90 minutes in total.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB049 | Recurrent nosebleeds, now stopped
+Patient wording: I've had several nosebleeds. The bleeding has stopped, and my doctor asked me to book a nose clinic assessment.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you suddenly lost hearing, had bleeding that will not stop or developed difficulty breathing?
+Clinic: Otorhinolaryngology (ENT)
+Navigation: Contact Otorhinolaryngology (ENT) about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/otorhinolaryngology-ent
+Plan: conditional test
+Visit assessment: The clinician first examines the front of the nose. Flexible nasal endoscopy may be considered for repeated one-sided bleeding or recurrence after packing or cautery. Apply the active-bleeding pathway if bleeding resumes.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Which nostril bled, previous packing or cautery details and current medicines.
+Possible test: Flexible ENT nasendoscopy (nose or larynx) [SVC024].
+Where for Flexible ENT nasendoscopy (nose or larynx): For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate informed by external procedure guidance.
+Add 30 minutes only for a separate procedure slot. If performed within the consultation, use the clinic's single visit budget.
+If the clinic includes the test in its review slot, use the clinic's quoted slot. If scheduled as two consecutive slots on the same day, allow about 60–90 minutes in total.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB050 | Recurrent sore throat and hoarseness
+Patient wording: My throat keeps getting sore and my voice goes hoarse. I've been referred for a throat examination.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you suddenly lost hearing, had bleeding that will not stop or developed difficulty breathing?
+Clinic: Otorhinolaryngology (ENT)
+Navigation: Contact Otorhinolaryngology (ENT) about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/otorhinolaryngology-ent
+Plan: conditional test
+Visit assessment: If hoarseness persists, the ENT team may look at the vocal cords with a flexible scope through the nose. The procedure can take place during the clinic examination.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Duration of voice changes and previous ENT or voice reports.
+Possible test: Flexible ENT nasendoscopy (nose or larynx) [SVC024].
+Where for Flexible ENT nasendoscopy (nose or larynx): For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate informed by external procedure guidance.
+Add 30 minutes only for a separate procedure slot. If performed within the consultation, use the clinic's single visit budget.
+If the clinic includes the test in its review slot, use the clinic's quoted slot. If scheduled as two consecutive slots on the same day, allow about 60–90 minutes in total.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB051 | Gradual sight loss with known cataract
+Patient wording: My cataract has been making my sight worse over time. My doctor suggested a specialist assessment.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Has your vision suddenly changed? Is your eye red and painful, or have you injured it?
+Clinic: Ophthalmology
+Navigation: Contact Ophthalmology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/ophthalmology
+Plan: consultation first
+Visit assessment: Vision testing and examination of the lens can form part of the cataract assessment. Preoperative measurements depend on a later decision about surgery.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Current glasses, optometrist report and any prior eye records.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB052 | Glaucoma follow-up
+Patient wording: I have glaucoma and would like to book my regular eye check.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Has your vision suddenly changed? Is your eye red and painful, or have you injured it?
+Clinic: Ophthalmology
+Navigation: Contact Ophthalmology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/ophthalmology
+Plan: conditional test
+Visit assessment: When glaucoma monitoring is due, a visual field test can track changes in peripheral vision. It may already be included in the eye clinic appointment.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Current eye drops, glasses and earlier visual field reports if available.
+Possible test: Visual field test (automated perimetry) [SVC025].
+Where for Visual field test (automated perimetry): If arranged at CUHK Medical Centre, the service centre is the Eye Centre on 2/F. Follow your test letter for the exact room.
+Test visit alone: 30 minutes. Simulated course planning estimate informed by external procedure guidance.
+Add a separate testing block only if the eye clinic schedules it separately from its usual review.
+If the clinic includes the test in its review slot, use the clinic's quoted slot. If scheduled as two consecutive slots on the same day, allow about 60–90 minutes in total.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB053 | Follow-up for recurrent red eyes
+Patient wording: My eye specialist already assessed my recurring red eyes. I'm due for my review and have no new symptoms.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Has your vision suddenly changed? Is your eye red and painful, or have you injured it?
+Clinic: Ophthalmology
+Navigation: Contact Ophthalmology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/ophthalmology
+Plan: consultation first
+Visit assessment: For a scheduled review of previously assessed red eyes, the ophthalmologist reviews symptoms and examines the eyes. Fresh pain or new vision change needs new triage.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Eye drops, prior eye notes and the follow-up plan.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB054 | Irregular periods
+Patient wording: My periods have been irregular for months. My doctor has referred me to a gynaecologist.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Is this a routine booking, or could you be pregnant and have pain or bleeding now?
+Clinic: Obstetrics and Gynaecology
+Navigation: Contact Obstetrics and Gynaecology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/obstetrics-and-gynaecology
+Plan: conditional test
+Visit assessment: For irregular cycles, a hormone blood test may be appropriate if the history raises a specific concern such as PCOS. Check pregnancy possibility and prior results with the clinician.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Menstrual dates, contraceptive and medicine list and previous hormone results.
+Possible test: Routine venous blood draw [SVC001].
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB056 | Antenatal booking
+Patient wording: I've just found out I'm pregnant. I feel well and want to book my first antenatal visit.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Is this a routine booking, or could you be pregnant and have pain or bleeding now?
+Clinic: Obstetrics and Gynaecology
+Navigation: Contact Obstetrics and Gynaecology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/obstetrics-and-gynaecology
+Plan: conditional test
+Visit assessment: At the first antenatal visit the team may offer screening blood tests, for example a blood count and blood group. The team explains the tests and confirms timing.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 60–90 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Pregnancy confirmation if available, last menstrual period date, prior pregnancy and blood group records.
+Possible test: Routine venous blood draw [SVC001].
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If the clinic includes the test in its review slot, use the clinic's quoted slot. If scheduled as two consecutive slots on the same day, allow about 90–120 minutes in total.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB057 | Child development assessment
+Patient wording: My child is four. Our family doctor recommended a growth and development assessment.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first. The course prototype uses this route for children under 14.
+Clarify first: How old is your child? Is this a planned review or is your child unwell now?
+Clinic: Paediatrics
+Navigation: Contact Paediatrics about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/paediatrics
+Plan: consultation first
+Visit assessment: Growth measurements and developmental history are part of this assessment. Further investigations depend on the child's findings and the referral question.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 60–90 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Child health and growth records, developmental concerns and relevant nursery observations.
+For a child, bring a parent or guardian with the child’s health records. Confirm paediatric arrangements with the clinic.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB058 | Child allergy follow-up
+Patient wording: My eight-year-old has had several visits for allergies. Can a general paediatric clinic help with follow-up?
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first. The course prototype uses this route for children under 14.
+Clarify first: How old is your child? Is this a planned review or is your child unwell now?
+Clinic: Paediatrics
+Navigation: Contact Paediatrics about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/paediatrics
+Plan: conditional test
+Visit assessment: Clarify the suspected trigger and reaction. If the history suggests an immediate food allergy, the clinician may offer a targeted specific-IgE blood test. A routine review alone does not justify an allergy panel.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Parent or guardian, reaction history, suspected triggers and earlier allergy results.
+For a child, bring a parent or guardian with the child’s health records. Confirm paediatric arrangements with the clinic.
+Allow extra time if the paediatric unit plans topical numbing cream on site. Use the unit’s instructions for your child.
+Possible test: Routine venous blood draw [SVC001].
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB059 | Recurrent cough in a child, scheduled review
+Patient wording: My six-year-old keeps getting a cough. The doctor assessed it and suggested a paediatric review. My child is breathing normally now.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first. The course prototype uses this route for children under 14.
+Clarify first: How old is your child? Is this a planned review or is your child unwell now?
+Clinic: Paediatrics
+Navigation: Contact Paediatrics about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/paediatrics
+Plan: conditional test
+Visit assessment: Ask whether the cough is daily and has lasted over four weeks. If so, paediatric assessment may include spirometry if the child can perform it, and chest radiography. For separate brief episodes, start with the visit alone.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Parent or guardian, a cough timeline, inhalers if used and previous assessments.
+For a child, bring a parent or guardian with the child’s health records. Confirm paediatric arrangements with the clinic.
+Possible test: Plain chest X-ray [SVC002].
+If the cough is confirmed to be daily for more than four weeks, paediatric assessment may include a chest X-ray. The recurrent-cough wording alone does not establish this pattern.
+Where for Plain chest X-ray: If arranged at CUHK Medical Centre, the service centre is the Imaging & Interventional Radiology Centre on G/F. Follow your test letter for the exact room.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+Possible test: Spirometry [SVC016].
+Where for Spirometry: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 60 minutes. Simulated course planning estimate informed by external procedure guidance.
+Basic spirometry visit. A comprehensive lung-function panel has a different schedule.
+If separately scheduled on the same day, allow about 90–120 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB060 | Child vaccination enquiry
+Patient wording: I'd like to arrange a vaccination consultation for my two-year-old.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first. The course prototype uses this route for children under 14.
+Clarify first: How old is your child? Is this a planned review or is your child unwell now?
+Clinic: Paediatrics
+Navigation: Contact Paediatrics about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/paediatrics
+Plan: consultation first
+Visit assessment: Review the vaccination record and discuss which doses are due. The visit estimate covers counselling. Any vaccine administration and observation follow the clinic's arrangements.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Parent or guardian and the child's vaccination record, including overseas doses.
+For a child, bring a parent or guardian with the child’s health records. Confirm paediatric arrangements with the clinic.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB061 | Persistent low mood
+Patient wording: I've been feeling low for several weeks and would like a specialist assessment.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Are you arranging a routine assessment? Is there an immediate risk that you might hurt yourself or someone else?
+Clinic: Psychiatry
+Navigation: Contact Psychiatry about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/psychiatry
+Plan: consultation first
+Visit assessment: A mood and safety assessment covers symptom duration, daily functioning and support. A separate investigation depends on a specific concern raised at assessment.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 60–90 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Current medicines, prior mental health care and concerns you want to discuss.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB062 | Anxiety affecting daily life
+Patient wording: I've been so anxious it's affecting school. My doctor suggested booking a mental health appointment.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Are you arranging a routine assessment? Is there an immediate risk that you might hurt yourself or someone else?
+Clinic: Psychiatry
+Navigation: Contact Psychiatry about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/psychiatry
+Plan: consultation first
+Visit assessment: Clarify age and the appropriate adult or youth service. Assess anxiety, school functioning and immediate safety. Start with the mental health consultation.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 60–90 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: A note of triggers, impact on attendance and existing school or clinical support.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB063 | Sleep problems with emotional distress
+Patient wording: I'm sleeping badly and feeling down most of the time. I have a referral for a mental health assessment.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Are you arranging a routine assessment? Is there an immediate risk that you might hurt yourself or someone else?
+Clinic: Psychiatry
+Navigation: Contact Psychiatry about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/psychiatry
+Plan: consultation first
+Visit assessment: Discuss sleep pattern, mood, medicines and daytime effects. A separate sleep study depends on features suggesting another sleep disorder.
+Reference scope: Public clinical context. Case selection and time budgeting are course decisions.
+Consultation alone: about 60–90 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Recent sleep diary if available and a list of medicines and caffeine use.
+Plan for the consultation only. A clinician can arrange a separate investigation if the assessment identifies a reason.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB001 | Palpitations
+Patient wording: Sometimes it feels like my heart skips a beat. My doctor wants me to have my heart rhythm checked.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Is this your planned review, or do you have chest pain, breathlessness or a feeling that you might faint right now?
+Clinic: Cardiology
+Navigation: Contact Cardiology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/cardiology
+Plan: conditional test
+Visit assessment: The clinician can review earlier findings before deciding whether another test is needed.
+Reference scope: Investigation option informed by external clinical guidance.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: A symptom diary and any rhythm-test request.
+Possible test: Resting electrocardiogram (ECG) [SVC011].
+A resting ECG can record the heart rhythm during the assessment of recurring palpitations.
+Where for Resting electrocardiogram (ECG): If arranged at CUHK Medical Centre, the service centre is the Cardiology Centre on 2/F. Follow your test letter for the exact room.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB005 | Persistent cough
+Patient wording: I've had this cough for weeks. My GP suggested seeing a specialist to find out why.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Are you more breathless than usual, or have you coughed up blood?
+Clinic: Respiratory Medicine
+Navigation: Contact Respiratory Medicine about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/respiratory-medicine
+Plan: conditional test
+Visit assessment: The clinician can review earlier findings before deciding whether another test is needed.
+Reference scope: Investigation option informed by external clinical guidance.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Cough timeline and any chest imaging.
+Possible test: Plain chest X-ray [SVC002].
+Depending on the history and chest examination, the clinician may consider a chest X-ray to investigate a persistent cough.
+Where for Plain chest X-ray: If arranged at CUHK Medical Centre, the service centre is the Imaging & Interventional Radiology Centre on G/F. Follow your test letter for the exact room.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB006 | Persistent phlegm
+Patient wording: I keep coughing up phlegm. My doctor referred me to have my lungs checked.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Are you more breathless than usual, or have you coughed up blood?
+Clinic: Respiratory Medicine
+Navigation: Contact Respiratory Medicine about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/respiratory-medicine
+Plan: conditional test
+Visit assessment: The clinician can review earlier findings before deciding whether another test is needed.
+Reference scope: Investigation option informed by external clinical guidance.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Previous chest X-rays and sputum results.
+Possible test: Plain chest X-ray [SVC002].
+Depending on the history and chest examination, the clinician may consider a chest X-ray to investigate a persistent cough.
+Where for Plain chest X-ray: If arranged at CUHK Medical Centre, the service centre is the Imaging & Interventional Radiology Centre on G/F. Follow your test letter for the exact room.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB014 | Protein in urine
+Patient wording: Several urine tests have shown protein. My doctor wants me to have my kidneys checked.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you had kidney or urine tests? Have you noticed blood in your urine or new breathlessness?
+Clinic: Nephrology
+Navigation: Contact Nephrology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/nephrology
+Plan: conditional test
+Visit assessment: The clinician can review earlier findings before deciding whether another test is needed.
+Reference scope: Investigation option informed by external clinical guidance.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Urine protein results and kidney blood tests.
+Possible test: Routine venous blood draw [SVC001].
+A blood sample can be used to check kidney function alongside the urine findings.
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB015 | Abnormal kidney function on follow-up
+Patient wording: My doctor says my kidney filtration rate is still low and asked me to bring my blood test results to a follow-up.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you had kidney or urine tests? Have you noticed blood in your urine or new breathlessness?
+Clinic: Nephrology
+Navigation: Contact Nephrology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/nephrology
+Plan: conditional test
+Visit assessment: The clinician can review earlier findings before deciding whether another test is needed.
+Reference scope: Investigation option informed by external clinical guidance.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Kidney function results with dates.
+Possible test: Routine venous blood draw [SVC001].
+A blood sample can be used to check kidney function alongside the urine findings.
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB016 | Ankle swelling with protein in urine
+Patient wording: My ankles are swollen and my urine test showed protein. My referral says to follow up on my kidney function.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Have you had kidney or urine tests? Have you noticed blood in your urine or new breathlessness?
+Clinic: Nephrology
+Navigation: Contact Nephrology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/nephrology
+Plan: conditional test
+Visit assessment: The clinician can review earlier findings before deciding whether another test is needed.
+Reference scope: Investigation option informed by external clinical guidance.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Recent urine protein and kidney function results.
+Possible test: Routine venous blood draw [SVC001].
+A blood sample can be used to check kidney function alongside the urine findings.
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB022 | Raised blood glucose on repeat testing
+Patient wording: My blood sugar was still high at my repeat test. My GP has referred me to a diabetes specialist.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Do you have test results or a referral? Are you booking a review or feeling unwell now?
+Clinic: Endocrinology, Diabetes and Metabolism
+Navigation: Contact Endocrinology, Diabetes and Metabolism about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/endocrinology-diabetes-and-metabolism
+Plan: conditional test
+Visit assessment: The clinician can review earlier findings before deciding whether another test is needed.
+Reference scope: Investigation option informed by external clinical guidance.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Prior glucose and HbA1c reports.
+Possible test: Routine venous blood draw [SVC001].
+The clinician may review existing results and consider a blood test to assess glucose levels.
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB026 | Pain and swelling in several joints
+Patient wording: Several finger joints keep swelling up and feel stiff in the morning. My doctor referred me to a rheumatologist.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Was there an injury? Do several joints keep swelling, or has one joint suddenly become red, swollen and very painful?
+Clinic: Rheumatology
+Navigation: Contact Rheumatology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/rheumatology
+Plan: conditional test
+Visit assessment: The clinician can review earlier findings before deciding whether another test is needed.
+Reference scope: Investigation option informed by external clinical guidance.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: A list of affected joints and any previous blood results.
+Possible test: Routine venous blood draw [SVC001].
+If inflammatory arthritis is suspected after examination, the clinician may request blood tests to help assess inflammation.
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB031 | Gallbladder surgery assessment
+Patient wording: I have confirmed gallstones. I'm not in acute pain now and want to book the surgical review on my referral.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Do you have a referral? Have you developed sudden severe pain or vomiting?
+Clinic: General Surgery
+Navigation: Contact General Surgery about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/general-sugery
+Plan: conditional test
+Visit assessment: The clinician can review earlier findings before deciding whether another test is needed.
+Reference scope: Investigation option informed by external clinical guidance.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Gallbladder scans and liver blood results.
+Possible test: Routine venous blood draw [SVC001].
+Blood tests may help assess liver function in a gallstone work-up. The clinician may already have sufficient results.
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+Possible test: Upper abdominal ultrasound (hepatobiliary assessment) [SVC003].
+The surgical team may review the existing scan and consider a further gallbladder ultrasound if more information is needed.
+Where for Upper abdominal ultrasound (hepatobiliary assessment): If arranged at CUHK Medical Centre, the service centre is the Imaging & Interventional Radiology Centre on G/F. Follow your test letter for the exact room.
+Test visit alone: 45 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 75–105 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB055 | Period-related lower abdominal pain
+Patient wording: I get lower tummy pain with my periods. I've had an initial assessment and want to book the recommended gynaecology review.
+Eligible when: Stable patient seeking the specific service or follow-up described here. Check current symptoms and priority rules first.
+Clarify first: Is this a routine booking, or could you be pregnant and have pain or bleeding now?
+Clinic: Obstetrics and Gynaecology
+Navigation: Contact Obstetrics and Gynaecology about the appointment and referral requirements. Have any referral letter and relevant test results ready.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/obstetrics-and-gynaecology
+Plan: conditional test
+Visit assessment: The clinician can review earlier findings before deciding whether another test is needed.
+Reference scope: Investigation option informed by external clinical guidance.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Cycle and pain dates and any previous pelvic scan.
+Possible test: Pelvic ultrasound [SVC004].
+If the assessment suggests a cause such as endometriosis, the clinician may discuss a pelvic ultrasound. The clinic determines the scan route.
+Where for Pelvic ultrasound: If arranged at CUHK Medical Centre, the service centre is the Imaging & Interventional Radiology Centre on G/F. Follow your test letter for the exact room.
+Test visit alone: 45–60 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 75–120 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+KB064 | Heart valve surgery assessment
+Patient wording: My cardiologist has referred me to a surgical team to discuss a heart valve operation.
+Eligible when: Stable patient with an existing cardiology referral for a surgical valve assessment. Check current symptoms and referral destination first.
+Clarify first: Does your referral name a surgical team? Do you have new chest pain or breathlessness?
+Clinic: Cardio-thoracic Surgery
+Navigation: Contact the cardiac surgery team named in your cardiologist's referral for a valve assessment.
+A cardiac surgeon can review the valve findings and discuss the options with a patient referred by a cardiologist.
+Plan: conditional test
+Visit assessment: Bring any previous echocardiogram for the surgeon to review. The referral identifies the surgical clinic. If another scan is needed, the ordering team will specify where to have it.
+Reference scope: Course referral scenario.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Cardiology referral, prior valve images and reports.
+Possible test: Transthoracic echocardiogram (TTE) [SVC012].
+The valve team may review existing images and consider a standard transthoracic echo to assess the valves.
+Where for Transthoracic echocardiogram (TTE): If arranged at CUHK Medical Centre, the service centre is the Cardiology Centre on 2/F. Follow your test letter for the exact room.
+Test visit alone: 60 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 90–120 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+NEW001 | Recurring skipped beats between episodes
+Patient wording: My heart sometimes feels like it skips a beat. It has happened a few times. Which clinic deals with this?
+Eligible when: Adult seeking specialty information for recurring, brief episodes; well between episodes. Establish duration and associated symptoms first. Persistent current palpitations or current chest pain, breathlessness or faintness need emergency help; recent episodes with those warning symptoms that have stopped need urgent clinical assessment.
+Clarify first: Are you feeling it now? During the episodes, did you have chest pain, trouble breathing or feel faint?
+Clinic: Cardiology
+Navigation: A family doctor can assess this first. If you are seeking specialist care, Cardiology is a relevant clinic to contact.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/cardiology
+Plan: conditional test
+Visit assessment: The clinician can review earlier findings before deciding whether another test is needed.
+Reference scope: Investigation option informed by external clinical guidance.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Dates of episodes and any previous ECG.
+Possible test: Resting electrocardiogram (ECG) [SVC011].
+A resting ECG can record the heart rhythm during the assessment of recurring palpitations.
+Where for Resting electrocardiogram (ECG): If arranged at CUHK Medical Centre, the service centre is the Cardiology Centre on 2/F. Follow your test letter for the exact room.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+NEW002 | Persistent cough, first specialty enquiry
+Patient wording: I have had a cough for four weeks. Which clinic could assess it?
+Eligible when: Adult with a persistent cough who is otherwise stable, after checking duration, change in breathing, chest pain, coughing blood and feeling very unwell. If concerning features are reported, use urgent or emergency guidance first.
+Clarify first: How long has it lasted? Are you short of breath, coughing up blood, having chest pain or feeling very unwell?
+Clinic: Respiratory Medicine
+Navigation: A family doctor can assess this first. If you are seeking specialist care, Respiratory Medicine is a relevant clinic to contact.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/respiratory-medicine
+Plan: conditional test
+Visit assessment: The clinician can review earlier findings before deciding whether another test is needed.
+Reference scope: Investigation option informed by external clinical guidance.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Cough duration and any previous assessment.
+Possible test: Plain chest X-ray [SVC002].
+Depending on the history and chest examination, the clinician may consider a chest X-ray to investigate a persistent cough.
+Where for Plain chest X-ray: If arranged at CUHK Medical Centre, the service centre is the Imaging & Interventional Radiology Centre on G/F. Follow your test letter for the exact room.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.
+
+===
+
+NEW003 | Long-standing heavy periods affecting everyday life
+Patient wording: For months my periods have been heavier than usual. They interfere with work. Where can I have this assessed?
+Eligible when: Adult with long-standing heavy periods asking about a specialist, clinically stable by reported history. First clarify possible pregnancy, current severe bleeding, pain and faintness. Acute heavy bleeding, collapse or severe pain needs prompt human assessment at the appropriate urgency.
+Clarify first: Could you be pregnant? Are you bleeding heavily right now, feeling faint or having severe pain?
+Clinic: Obstetrics and Gynaecology
+Navigation: A family doctor can assess this first. If you are seeking specialist care, Obstetrics and Gynaecology is a relevant clinic to contact.
+Clinic scope: https://www.cuhkmc.hk/clinical-specialties/obstetrics-and-gynaecology
+Plan: conditional test
+Visit assessment: The clinician can review earlier findings before deciding whether another test is needed.
+Reference scope: Investigation option informed by external clinical guidance.
+Consultation alone: about 30–60 minutes. Course planning estimate for registration, waiting and clinical review. Test availability, waiting and travel between units can vary.
+Bring valid identification, the referral or discharge letter if available, a medicine list and relevant previous results. Bring your insurance card or claim form if applicable.
+Helpful for this visit: Cycle dates and previous blood counts if available.
+Possible test: Routine venous blood draw [SVC001].
+For persistent heavy periods, a blood test may help check for anaemia.
+Where for Routine venous blood draw: For directions at CUHK Medical Centre, ask the Specialist Outpatient Centre reception on 1/F. The ordering team will confirm the test site.
+Test visit alone: 30 minutes. Simulated course planning estimate.
+Standalone test visit. Procedure time is included.
+If separately scheduled on the same day, allow about 60–90 minutes in total. If on another date, use the standalone test allowance for that visit.
+This guide provides general information about where to seek care. Your clinician will decide which tests, if any, are appropriate.

@@ -1,0 +1,21 @@
+{
+  "scope": "Local prototype safeguards for in-hospital staff review. These are not hospital records or clinically validated rules.",
+  "skin": [
+    "hives?", "urticaria", "rash(?:es)?", "welts?", "itchy (?:red )?(?:bumps|wheals|spots|patches)", "allergic reaction"
+  ],
+  "medicine": [
+    "(?:new|started|taking|took|given|after|on) (?:[a-z]+ ){0,3}(?:medicines?|medications?|meds?|drugs?|tablets?|pills?|antibiotics?|injections?|prescriptions?)"
+  ],
+  "airway": [
+    "(?:lips?|tongue|throat|mouth|face) (?:[a-z]+ ){0,3}(?:swell(?:ing)?|swollen|tight(?:ening)?|closing(?: up)?)",
+    "(?:swollen|swelling|tight(?:ness)?) (?:[a-z]+ ){0,4}(?:lips?|tongue|throat|mouth|face)",
+    "(?:can(?:not|'t)|hard to|trouble|difficulty|struggling to) (?:swallow(?:ing)?|breath(?:e|ing))"
+  ],
+  "with_skin": [
+    "wheezing", "short(?:ness)? of breath", "breathless", "faint(?:ing)?", "pass(?:ing)? out", "dizzy", "lightheaded", "hoarse"
+  ],
+  "change": [
+    "(?:now|also|just|suddenly|started to|developed|developing|new|worsening|getting worse|another) (?:[a-z]+ ){0,6}(?:pain|ache|headache|fever|swelling|vomiting|bleeding|numbness|symptoms?|cough|weakness|nausea|short of breath)",
+    "(?:new|another) symptom", "(?:symptoms?|pain) (?:[a-z]+ ){0,3}(?:worse|changed|worsening)"
+  ]
+}
