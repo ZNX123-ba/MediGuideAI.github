@@ -40,6 +40,8 @@
 #model-state{font-size:.83rem;color:#45665b;margin-left:auto}
 header .brand{gap:10px;flex-wrap:wrap}
 #case-state{background:#f4faf7;color:#285246;padding:10px 16px;font-size:.88rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.bubble .pack-title{border-top:1px solid #c1dcd1;padding-top:10px;margin-top:12px}
+.test-info{border-top:1px solid #c1dcd1;margin-top:14px}.test-info p{white-space:pre-line}
 .pack-item.focus{border-left:4px solid var(--teal);padding:10px 12px;background:white;border-radius:6px}
 .bubble summary{cursor:pointer;font-weight:600;color:var(--teal);margin-top:10px}
 @media(max-width:720px){#model-state{width:100%;font-size:.76rem;margin:0}}
@@ -221,10 +223,11 @@ function append(text, role, focus=null) {
     title.textContent=heading;
     restOfAnswer.append(title);
     if(details.length) restOfAnswer.append(details.join("\n").trim());
-    const [pack, disclaimer] = (rest || "").split("\n[Disclaimer]\n");
+    const [content, disclaimer] = (rest || "").split("\n[Disclaimer]\n");
+    const [pack, extra] = content.split("\n[Additional test information]\n");
     if (pack && !pack.includes("Pending appointment confirmation") && !pack.includes("Routine plan paused")) {
-      restOfAnswer.append("\n");
       const heading = document.createElement("strong");
+      heading.className = "pack-title";
       heading.textContent = "Pre-Visit Prep Pack";
       restOfAnswer.append(heading);
       for (const [i,line] of pack.split("\n").entries()) {
@@ -243,6 +246,13 @@ function append(text, role, focus=null) {
           message.append(selected);
         }
       }
+    }
+    if(extra){
+      const more=node("details",null,"test-info");
+      const label=extra.startsWith("Possible test:") ? "Possible tests · not booked" :
+        extra.startsWith("Requested test:") ? "Requested test details" : "Additional timing information";
+      more.append(node("summary",label),node("p",extra));
+      restOfAnswer.append(more);
     }
     if(focused)message.append(restOfAnswer);
     if (heading.startsWith("One hearing check")) {

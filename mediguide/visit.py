@@ -4,14 +4,59 @@ import re
 from data.visit_plan import compose, navigation_reply, MATERIALS, DISCLAIMER, LINKS
 
 
-def navigation(profile, service_id=""):
+def visit_plan(profile, service_id=""):
     plan = compose(profile.scenario, service_id or None)
     # Persistence despite treatment cannot be inferred from a reflux referral.
     if not service_id and profile.scenario == "KB010" and not re.search(
             r"persist\w* despite treatment", profile.symptoms, re.I):
         plan.update(options=[], case_note="Plan for the consultation first.",
                     test_note="Ask the specialist whether further investigation is relevant.")
-    return navigation_reply(plan).removesuffix(DISCLAIMER).rstrip()
+    return plan
+
+
+def navigation(profile, service_id=""):
+    return navigation_reply(visit_plan(profile, service_id)).removesuffix(DISCLAIMER).rstrip()
+
+
+def booking_summary(skills, profile):
+    """Lead with the reported appointment. Only use an allowance for a known visit."""
+    p = profile
+    service = skills.services.get(p.service_id)
+    when = " ".join(filter(None, (p.appointment_day, p.appointment_time or p.session)))
+    if p.test_only:
+        title = "Your requested test" if p.order_only else "Your booked test"
+        subject = service["service_name"] + f" [{p.service_id}]"
+        bounds = service.get(skills.time["test"])
+        event = "test visit"
+    else:
+        title = "Your booked visit"
+        subject = p.department
+        subject += " · " + (service["service_name"] if service else "Consultation only")
+        bounds = skills.reviews.get(p.scenario, {}).get(skills.time["consultation"])
+        event = "consultation"
+    if when:
+        title += " · " + when
+    if bounds and p.appointment_time:
+        start = datetime.strptime(p.appointment_time, "%H:%M")
+        subject += f"\nEstimated {event} finish: {finish(start, bounds)}."
+    return title, subject
+
+
+def additional_test_info(profile):
+    """Keep the helper's option, directions and timing text separate from the booked pack."""
+    if not profile.scenario or profile.pending or profile.test_only:
+        return ""
+    plan = visit_plan(profile, profile.service_id)
+    if not plan["options"]:
+        return plan.get("timing_note", "")
+    # The clinic contact, consultation budget, materials and escort already have
+    # dedicated sections. Preserve all option paragraphs from navigation_reply.
+    paragraphs = navigation_reply(plan).split("\n\n")
+    return "\n\n".join(part for part in paragraphs
+                        if part.startswith(("Possible test:", "Requested test:"))
+                        or any(part.startswith(o["name"] + ":") for o in plan["options"])
+                        or part == plan.get("timing_note"))
+
 
 
 def finish(start, bounds):

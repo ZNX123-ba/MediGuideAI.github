@@ -33,12 +33,40 @@ class Hybrid(unittest.TestCase):
         self.assertIn("Monday 10:00",a.run("I cancelled the gastroscopy."))
         self.assertFalse(a.profile.service_id)
 
+    def test_ent_booking_leads_with_preparation(self):
+        for via_form in (True, False):
+            with self.subTest(via_form=via_form):
+                a=Agent(course_only=True)
+                a.run("My left ear feels blocked and I hear ringing for 3 days. I am 28, female.")
+                route=a.run("No suddenly dropped, it just feel blocked.")
+                self.assertIn("Clinic to contact:",route)
+                reply=(a.prepare_booking(a.profile.department,"Monday","10:00") if via_form
+                       else a.run("I have booked on Monday 10am."))
+                header, rest=reply.split("[Pre-Visit Prep Pack]")
+                self.assertIn("Your booked visit · Monday 10:00",header)
+                self.assertIn("Otorhinolaryngology (ENT) · Consultation only",header)
+                self.assertIn("10:30–11:00",header)
+                self.assertNotIn("Clinic to contact:",reply)
+                pack, optional=rest.split("[Additional test information]")
+                self.assertIn("Previous hearing tests",pack)
+                self.assertNotIn("1/F",pack)
+                self.assertNotIn("audiometry",pack)
+                self.assertIn("Possible test: Pure-tone audiometry",optional)
+                self.assertIn("ordering team will confirm",optional)
+                self.assertTrue(reply.endswith(DISCLAIMER))
+                self.assertIn("Requested test: Pure-tone audiometry",a.run("I also booked pure-tone audiometry."))
+                self.assertIn("triage nurse now",a.run("I have chest pain."))
+
     def test_visit_and_order(self):
         a=self.a
         a.run(a.scenarios["KB001"]["utterance"])
         a.run("No, I feel fine.")
         r=a.run("I have booked Cardiology for Monday at 10am with a resting ECG. What should I bring?")
-        self.assertIn(navigation_reply(compose("KB001","SVC011")).removesuffix(DISCLAIMER).rstrip(),r)
+        ordered = compose("KB001","SVC011")
+        self.assertIn(navigation_reply(ordered).split("\n\n")[1],r)
+        self.assertIn(ordered["options"][0]["time_explanation"],r)
+        self.assertNotIn("Clinic to contact:",r)
+        self.assertLess(r.index("Monday 10:00"),r.index("Requested test:"))
         self.assertIn("11:00–11:30",r)
         self.assertIn("10:30–11:00",r)
         self.assertIn(SERVICES["SVC011"]["bring_for_this_test"],r)

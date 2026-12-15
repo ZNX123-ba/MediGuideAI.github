@@ -40,6 +40,8 @@
 #model-state{font-size:.83rem;color:#45665b;margin-left:auto}
 header .brand{gap:10px;flex-wrap:wrap}
 #case-state{background:#f4faf7;color:#285246;padding:10px 16px;font-size:.88rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.bubble .pack-title{border-top:1px solid #c1dcd1;padding-top:10px;margin-top:12px}
+.test-info{border-top:1px solid #c1dcd1;margin-top:14px}.test-info p{white-space:pre-line}
 .pack-item.focus{border-left:4px solid var(--teal);padding:10px 12px;background:white;border-radius:6px}
 .bubble summary{cursor:pointer;font-weight:600;color:var(--teal);margin-top:10px}
 @media(max-width:720px){#model-state{width:100%;font-size:.76rem;margin:0}}
@@ -73,7 +75,7 @@ header .brand{gap:10px;flex-wrap:wrap}
 </main>
 <dialog id="viewer" aria-labelledby="viewer-title"><div class="bar"><button id="back" hidden>Back</button><h2 id="viewer-title"></h2><button id="close">Close</button></div><section id="record"></section></dialog>
 <script src="ort.wasm.min.js"></script>
-<script src="match.js?v=c342077e0606"></script>
+<script src="match.js?v=1c34178e7a75"></script>
 <script src="pyodide.js"></script>
 <script>
 const statusLine=document.getElementById("startup");
@@ -96,7 +98,7 @@ function startModel(){
   }
   modelState.textContent="Loading on-device language model…"
   try {
-    worker=new Worker("intent.js?v=c342077e0606")
+    worker=new Worker("intent.js?v=1c34178e7a75")
     worker.onerror=stopModel
     worker.onmessage=({data})=>{
       if(data.failed) return stopModel()
@@ -132,7 +134,7 @@ async function assist(result){
   }
   return result
 }
-const engine=Promise.all([loadPyodide({indexURL:new URL("./",location.href).href}),fetch("guide.json?v=c342077e0606").then(r=>r.json())]).then(([py,files])=>{
+const engine=Promise.all([loadPyodide({indexURL:new URL("./",location.href).href}),fetch("guide.json?v=1c34178e7a75").then(r=>r.json())]).then(([py,files])=>{
 for(const dir of ["mediguide","skills","data"])py.FS.mkdirTree(py.FS.cwd()+"/"+dir);
 for(const [path,body] of Object.entries(files))py.FS.writeFile(path,body);
 py.runPython(files["bridge.py"]);
@@ -150,7 +152,7 @@ async function localRequest(path,options={}) {
   statusLine.textContent="Searching locally… Loading the local search model.";
   let similarities={};
   try {
-    matcher=matcher||loadMatcher("?v=c342077e0606");
+    matcher=matcher||loadMatcher("?v=1c34178e7a75");
     const match=await matcher;
     similarities=await match(encode);
     statusLine.textContent="Fictional cases only · No live bookings · Search stays in this browser";
@@ -306,10 +308,11 @@ function append(text, role, focus=null) {
     title.textContent=heading;
     restOfAnswer.append(title);
     if(details.length) restOfAnswer.append(details.join("\n").trim());
-    const [pack, disclaimer] = (rest || "").split("\n[Disclaimer]\n");
+    const [content, disclaimer] = (rest || "").split("\n[Disclaimer]\n");
+    const [pack, extra] = content.split("\n[Additional test information]\n");
     if (pack && !pack.includes("Pending appointment confirmation") && !pack.includes("Routine plan paused")) {
-      restOfAnswer.append("\n");
       const heading = document.createElement("strong");
+      heading.className = "pack-title";
       heading.textContent = "Pre-Visit Prep Pack";
       restOfAnswer.append(heading);
       for (const [i,line] of pack.split("\n").entries()) {
@@ -328,6 +331,13 @@ function append(text, role, focus=null) {
           message.append(selected);
         }
       }
+    }
+    if(extra){
+      const more=node("details",null,"test-info");
+      const label=extra.startsWith("Possible test:") ? "Possible tests · not booked" :
+        extra.startsWith("Requested test:") ? "Requested test details" : "Additional timing information";
+      more.append(node("summary",label),node("p",extra));
+      restOfAnswer.append(more);
     }
     if(focused)message.append(restOfAnswer);
     if (heading.startsWith("One hearing check")) {

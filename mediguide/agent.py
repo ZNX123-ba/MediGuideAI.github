@@ -8,7 +8,7 @@ from .rules import Skills, rows
 from .search import INDEX
 from data.visit_plan import LINKS, DISCLAIMER
 from .context import context, named_services, topic_match
-from .visit import source_pack, test_details, navigation
+from .visit import source_pack, test_details, navigation, booking_summary, additional_test_info
 from .library import ROUTING, ALIASES, normal
 from .guidance import (Directory, UNKNOWN, ASK_TEST, UNSUPPORTED, NEGATED_TEST,
                        check_answer, ambiguity, reference_case, options_text, resolve_exam)
@@ -70,13 +70,15 @@ class Profile:
     sedation: bool | None = None
 
 
-def render(department, action="", pack=None):
+def render(department, action="", pack=None, *, test_info=""):
     items = pack or (NOT_READY,) * 5
     lines = ["[Department Recommendation]", department]
     if action:
         lines.append(action)
     lines.append("[Pre-Visit Prep Pack]")
     lines.extend(f"{i}. {label}: {value}" for i, (label, value) in enumerate(zip(PACK_LABELS, items), 1))
+    if test_info:
+        lines.extend(["[Additional test information]", test_info])
     return "\n".join([*lines, "[Disclaimer]", DISCLAIMER])
 
 
@@ -252,17 +254,9 @@ class Agent:
 
     def booking_reply(self):
         p = self.profile
-        if p.test_only and p.service_id:
-            sid = p.service_id
-            label = "Your requested test" if p.order_only else "Your booked test"
-            return render(f"{label} · {self.skills.services[sid]['service_name']} [{sid}]",
-                          pack=source_pack(self.skills, p, sid))
-        heading = f"Your booked visit · {p.department}"
-        if p.scenario:
-            heading += f" [{p.scenario}]"
-        if p.scenario and not p.pending:
-            heading = navigation(p,p.service_id)
-        return render(heading, pack=source_pack(self.skills, p, p.service_id))
+        title, summary = booking_summary(self.skills, p)
+        return render(title, summary, source_pack(self.skills, p, p.service_id),
+                      test_info=additional_test_info(p))
 
     def run(self, text, *, web=False):
         web = web or self.course_only
