@@ -1,6 +1,10 @@
 <!doctype html>
 <html lang="en">
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; img-src 'self' data:; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Explore fictional hospital navigation scenarios, look up clinics and prepare for a visit with the English MediGuide AI demo.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MediGuide AI · Hospital visit navigator</title>
 <style>
@@ -9,60 +13,172 @@
 .reference summary,.booked summary{font-weight:650;color:var(--teal);cursor:pointer}.booked form{padding:8px 0 0;border:0}.reference input,.booked select,.booked input{width:100%;padding:7px;border:1px solid var(--line);border-radius:8px;font:inherit;background:white;color:inherit}.booked label{margin:7px 0}.booked button{width:100%;margin-top:10px}.pack-item{margin:10px 0;white-space:normal}.pack-item strong{color:var(--teal);margin:0}.bubble .note{margin-bottom:0}.bubble{line-height:1.45}
 .answers{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}.answers button{background:white;border:1px solid var(--teal);color:var(--teal);font-size:.94rem}.answers button:hover{background:var(--teal);color:white}
 #lookup{padding:10px 0;border:0;display:flex;gap:5px}#lookup input{min-width:0}#lookup button{width:auto}#matches{max-height:380px;overflow:auto;overflow-wrap:anywhere}#matches details{padding:10px 0;border-top:1px solid var(--line)}#matches summary{font-size:.95rem}#matches dt{font-weight:650;margin-top:8px}#matches dd{margin:0;font-size:.92rem}
+.booked select{appearance:none;padding-right:32px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M3 6l5 5 5-5' stroke='%23176653' fill='none' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 10px center}
+#startup{font-size:.9rem}.layout{align-items:start}.sidebar,.layout>section,.side{min-width:0}.bubble{flex-shrink:0}
+@media(max-width:720px){.layout{grid-template-columns:minmax(0,1fr)}#log{height:clamp(280px,43vh,420px)}.intro{padding-top:6px;padding-bottom:16px}}
+#reference>p,.hint{font-size:.92rem;color:#46645b;margin:.6em 0}
+.quick{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:.88rem}
+.chip{font-size:.86rem;padding:5px 9px;overflow-wrap:anywhere}
+.record-link{color:#125b4d;padding:0;border:none;background:transparent;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.sources{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}.sources summary{font-size:.9rem}
+#source-list{margin-top:12px}#matches p{margin:6px 0}#matches:not(:empty){margin-top:12px}
+#matches summary{line-height:1.4}
+#viewer{width:min(700px,92vw);max-height:88vh;border:0;border-radius:16px;padding:0;color:inherit;box-shadow:0 15px 55px #102e2855}
+#viewer::backdrop{background:#14332c88}#viewer .bar{gap:10px}#viewer-title{font-size:1rem;flex:1;overflow-wrap:anywhere}
+#record{padding:18px 24px 26px;box-sizing:border-box;overflow:auto;max-height:calc(88vh - 80px);overflow-wrap:anywhere}
+#record h2{font-size:1.35rem;line-height:1.25}
+#record dt{color:var(--teal);font-weight:650;margin:16px 0 3px}
+#record dd{margin:0}
+#record pre,#record details p,#record dd{white-space:pre-wrap;overflow-wrap:anywhere}
+#record pre{font: .92rem/1.6 ui-monospace,monospace}
+#record summary{font-weight:600;color:var(--teal);cursor:pointer;padding:12px 0}
+#record details{border-top:1px solid var(--line)}
+#record .quick{margin-top:14px}
+.directory button{text-align:left;border:0;padding:0 2px}
+:focus-visible{outline:3px solid #3478b9;outline-offset:1px}
+#reference input{width:auto;flex:1}
 </style>
 <header><div class="brand"><span class="cross" aria-hidden="true">+</span>MediGuide AI</div></header>
 <main>
-<section class="intro"><h1>Plan your hospital visit</h1><p>Find a clinic, then get a preparation pack for your booked visit.</p></section>
+<section class="intro"><h1>Plan your hospital visit</h1><p>Find a clinic, then get a preparation pack for your booked visit.</p><p id="startup" role="status">Loading the guide… Use fictional cases only.</p></section>
 <div class="layout">
 <section class="panel" aria-labelledby="chat"><div class="bar"><h2 id="chat">Triage chat</h2><button id="reset">New case</button></div>
 <div id="log" role="log" aria-label="Conversation"></div>
-<form id="form"><label for="message">Fictional patient message</label><div class="compose"><textarea id="message" maxlength="2000" rows="2" required placeholder="Describe your symptoms or referral"></textarea><button class="primary" id="send">Send</button></div></form></section>
+<form id="form"><label for="message">Fictional patient message</label><div class="compose"><textarea autocomplete="off" spellcheck="false" id="message" maxlength="2000" rows="2" required placeholder="Describe your symptoms or referral"></textarea><button class="primary" id="send">Send</button></div></form></section>
 <aside class="sidebar">
 <details class="panel side booked"><summary>Already booked? Get your prep pack</summary>
 <form id="booking">
-<label>Booked clinic<select id="department" required><option value="">Choose a clinic</option></select></label>
+<label>Booked clinic<select id="department" required><option value="">Choose a clinic</option><option value="TEST_ONLY">Test only · no consultation</option></select></label>
 <label>Day<select id="day" required><option value="">Select day</option></select></label>
 <label>Appointment time<input type="time" id="slot" required></label>
-<label>Additional booked exam<select id="exam"><option value="">Consultation only</option></select></label>
+<label><span id="exam-label">Additional booked exam</span><select id="exam"><option value="">Consultation only</option></select></label>
 <button class="primary" id="make-pack">Show prep pack</button>
 </form></details><details class="panel side reference" id="reference"><summary>Search the knowledge base</summary>
-<p>Reference only · 90 records plus 3 first visits. Use triage chat for guidance.</p>
-<form id="lookup"><input aria-label="Record search" required maxlength="1500" placeholder="Symptom, topic or ID"><button class="primary">Search</button></form>
-<div id="matches" aria-live="polite"></div></details>
+<p>Search 93 guidance records and 26 tests. Only the 13 project files are used.</p>
+<form id="lookup"><input aria-label="Record search" required maxlength="1500" placeholder="Symptom, test or ID" autocomplete="off"><button class="primary">Search</button></form>
+<div id="quick" class="quick"></div>
+<div id="matches" aria-live="polite"></div>
+<details class="sources"><summary>Browse all 13 project files</summary><div class="quick" id="source-list"></div></details></details>
 <section class="panel side"><h2>Try a scenario</h2><div class="examples" id="examples" style="margin-top:10px"></div></section>
 <section class="panel side"><h2>Clinic directory</h2><input class="clinic-filter" id="clinic-search" type="search" placeholder="Search clinics" aria-label="Search clinics"><ul class="directory" id="directory"></ul></section></aside>
 </div>
-<footer>Course demo. Use fictional details only. Times are estimates. Check the exact room and instructions on your appointment letter.</footer>
+<footer>This demo is not clinically validated. For urgent symptoms, alert hospital staff immediately or contact local emergency services. Times are estimates. Check the exact room and instructions on your appointment letter.</footer>
 </main>
+<dialog id="viewer" aria-labelledby="viewer-title"><div class="bar"><button id="back" hidden>Back</button><h2 id="viewer-title"></h2><button id="close">Close</button></div><section id="record"></section></dialog>
+<!-- runtime -->
 <script>
-document.querySelector("#lookup").onsubmit = async event => {
-  event.preventDefault();
-  const results = document.querySelector("#matches");
-  const query = event.target.querySelector("input").value.trim();
-  results.textContent = "Searching…";
-  try {
-    const response = await fetch("/api/search", {method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query})});
-    if (!response.ok) throw Error();
-    const records = await response.json();
-    results.textContent = records.length ? "Related records" : "No close match.";
-    for(const record of records) {
-      const panel = document.createElement("details");
-      const summary = document.createElement("summary");
-      summary.textContent = record.id + " · " + record.topic;
-      const list = document.createElement("dl");
-      for (const [key,value] of Object.entries(record)) {
-        if (!value || key === "id" || key === "topic") continue;
-        const term = document.createElement("dt"), info = document.createElement("dd");
-        term.textContent = key.replaceAll("_"," ").replace(/^./,c=>c.toUpperCase());
-        if (key === "source_url") linkify(info,value);
-        else info.textContent = value;
-        list.append(term,info);
-      }
-      panel.append(summary,list);
-      results.append(panel);
+const statusLine=document.getElementById("startup");
+statusLine.textContent="Fictional cases only · No live bookings · Local project search";
+const localRequest=(path,options)=>fetch(path,options);
+</script>
+<!-- end runtime -->
+<script>
+const reference = document.querySelector("#reference");
+const results = document.querySelector("#matches");
+const viewer = document.querySelector("#viewer");
+const content = document.querySelector("#record");
+const historyStack = [];
+function node(tag, text, className="") {
+  const el = document.createElement(tag);
+  if (className) el.className = className;
+  if (text) el.textContent = text;
+  return el;
+}
+function action(label, fn, css="chip") {
+  const button = node("button", label, css);
+  button.type = "button";
+  button.onclick = fn;
+  return button;
+}
+function inspect(record, push=true) {
+  if (!viewer.open) {
+    historyStack.length=0;
+    viewer.showModal();
+  }
+  if (push) historyStack.push(record);
+  document.querySelector("#back").hidden = historyStack.length<2;
+  document.querySelector("#viewer-title").textContent=record.id;
+  content.replaceChildren(node("h2", record.topic));
+  if (record.reference_text) {
+    content.append(node("p","For project review only. Use triage chat for navigation.","hint"));
+    content.append(node("pre",record.reference_text));
+  } else {
+    content.append(node("p",record.id.startsWith("SVC") ? "Check your exact test order before using these instructions." :
+      "Reference example only. Use triage chat for a personal visit plan.","hint"));
+    if (record.related?.length) {
+      const group=node("div",null,"quick");
+      group.append(node("span",record.id.startsWith("SVC") ? "Related scenarios" : "Possible tests"));
+      for (const id of record.related) group.append(action(id,()=>openRecord(id)));
+      content.append(group);
     }
-  } catch { results.textContent = "Search unavailable. Please try again."; }
+    const dl=node("dl");
+    content.append(dl);
+    const labels={utterance:"Example question",condition:"When this applies",next_step:"Next step",clarifying_question:"What to check",
+      timing_scope:"Time covered",visit_planning_allowance:"Time on site",case_note:"Visit assessment",search_terms:"Also called",
+      possible_investigations:"Possible tests if requested",location_kind:"Location type"};
+    for (const [key,value] of Object.entries(record)) {
+      if (!value || ["id","topic","related","files","service_name","allowance_minutes"].includes(key)) continue;
+      if (["visit_card","service_card","pathway_notes"].includes(key)) {
+        const d=node("details");
+        d.append(node("summary",key.replaceAll("_"," ").replace(/^./,c=>c.toUpperCase())),node("p",value));
+        content.append(d);
+        continue;
+      }
+      dl.append(node("dt",labels[key]||key.replaceAll("_"," ").replace(/^./,c=>c.toUpperCase())),node("dd",String(value).replaceAll("_"," ")));
+    }
+    const sources=node("div",null,"quick");
+    for (const file of record.files) sources.append(action(file,()=>openRecord(file)));
+    content.append(node("h3","Local project files"),sources);
+  }
+  content.scrollTop=0;
+  document.querySelector("#close").focus();
+}
+document.querySelector("#close").onclick = () => viewer.close();
+document.querySelector("#back").onclick = () => {
+  historyStack.pop();
+  inspect(historyStack.at(-1),false);
 };
+async function findRecords(query) {
+  const response=await localRequest("/api/search",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query})});
+  if (!response.ok) throw Error("Search failed");
+  return response.json();
+}
+async function openRecord(key) {
+  try {
+    const [record] = await findRecords(key);
+    if (record && record.id === key) inspect(record);
+    else throw Error();
+  } catch { statusLine.textContent="This record could not be loaded. Please refresh."; }
+}
+let lastSearch=0;
+async function showSearch(query) {
+  const n=++lastSearch;
+  reference.open=true;
+  document.querySelector("#lookup input").value=query;
+  results.textContent="Searching the project files…";
+  try {
+    const records=await findRecords(query);
+    if(n!==lastSearch) return;
+    results.textContent=records.length ? "" : "The available records cannot confirm this. Check the name or ask hospital staff.";
+    for(const record of records) {
+      const panel=node("details");
+      panel.append(node("summary",record.id+" · "+record.topic));
+      const intro=record.department||record.centre||record.clarifying_question||record.action||"Local project document";
+      panel.append(node("p",intro),action("View full record",()=>inspect(record)));
+      results.append(panel);
+      if(records.length===1)panel.open=true;
+    }
+    results.scrollTop=0;
+  } catch { if(n===lastSearch) results.textContent="Search unavailable. Please try again."; }
+}
+document.querySelector("#lookup").onsubmit=event=>{
+  event.preventDefault();
+  showSearch(event.target.querySelector("input").value.trim());
+};
+for (const q of ["Resting ECG","ABPM","KB046"]) document.querySelector("#quick").append(action(q,()=>showSearch(q)));
+localRequest("/api/files").then(r=>r.json()).then(names=>{
+  for (const n of names) document.querySelector("#source-list").append(action(n,()=>openRecord(n)));
+}).catch(()=>{document.querySelector("#source-list").textContent="Reload to view project files."});
 const log = document.querySelector("#log");
 const input = document.querySelector("#message");
 const submit = document.querySelector("#send");
@@ -70,20 +186,10 @@ const reset = document.querySelector("#reset");
 const examples = document.querySelector("#examples");
 let session = null;
 function linkify(parent, text) {
-  const matches = text.matchAll(/https:\/\/www\.cuhkmc\.hk\/[^\s]+/g);
-  let offset = 0;
-  for (const match of matches) {
-    const url = match[0].replace(/[.,;]+$/, "");
-    parent.append(text.slice(offset, match.index));
-    const anchor = document.createElement("a");
-    anchor.href = url;
-    anchor.target = "_blank";
-    anchor.rel = "noopener noreferrer";
-    anchor.textContent = "Open CUHK Medical Centre information";
-    parent.append(anchor);
-    offset = match.index + url.length;
+  for(const part of text.split(/(\[(?:KB|NEW|SVC|R)\d{3}\])/g)) {
+    if (/^\[(?:KB|NEW|R|SVC)\d{3}\]$/.test(part)) parent.append(action(part,()=>openRecord(part.slice(1,-1)),"record-link"));
+    else parent.append(part);
   }
-  parent.append(text.slice(offset));
 }
 function append(text, role) {
   const message = document.createElement("div");
@@ -93,9 +199,10 @@ function append(text, role) {
     const [recommendation, rest] = text.replace(/^\[Department Recommendation\]\n/, "").split("\n[Pre-Visit Prep Pack]\n");
     const [heading, ...details] = recommendation.split("\n");
     const title = document.createElement("strong");
-    title.textContent = heading;
+    if (message.classList.contains("alert")) title.textContent=heading;
+    else linkify(title,heading);
     message.append(title);
-    if (details.length) linkify(message, details.join("\n").replace(/ Specialty information: | CUHK Medical Centre specialty information: /g, "\n"));
+    if (details.length) linkify(message, details.join("\n"));
     const [pack, disclaimer] = (rest || "").split("\n[Disclaimer]\n");
     if (pack && !pack.includes("Pending appointment confirmation") && !pack.includes("Routine plan paused")) {
       message.append("\n\n");
@@ -145,6 +252,7 @@ function newCase() {
   session = null;
   document.querySelector(".booked").hidden = false;
   document.querySelector("#booking").reset();
+  updateExamLabel();
   log.replaceChildren();
   input.value = "";
   append("Tell me what brings you in, when it started, and whether this is a planned review or referral.", "assistant");
@@ -157,7 +265,7 @@ async function send(text, booking = null) {
   const buttons = [submit, reset, document.querySelector("#make-pack"), ...examples.querySelectorAll("button")];
   buttons.forEach(button => button.disabled = true);
   try {
-    const response = await fetch("/api/chat", {
+    const response = await localRequest("/api/chat", {
       method: "POST",
       headers: {"Content-Type": "application/json"},
       body: JSON.stringify({message: text, session, booking})
@@ -167,9 +275,10 @@ async function send(text, booking = null) {
     session = result.session;
     document.querySelector(".booked").hidden = !!result.paused;
     document.querySelector("#department").value = result.department || "";
+    updateExamLabel();
     append(result.reply, "assistant");
   } catch (error) {
-    append(error.message, "assistant");
+    append("Unable to load the guide. Please reload the page or ask hospital staff for assistance.", "assistant");
     input.value = text;
   } finally {
     buttons.forEach(button => button.disabled = false);
@@ -194,7 +303,7 @@ for (const [label, text] of [
 }
 const filter = document.querySelector("#clinic-search");
 const directory = document.querySelector("#directory");
-fetch("/api/departments").then(response => {
+localRequest("/api/departments").then(response => {
   if (!response.ok) throw new Error();
   return response.json();
 }).then(clinics => {
@@ -202,12 +311,12 @@ fetch("/api/departments").then(response => {
   function showClinics() {
     const query = filter.value.trim().toLowerCase();
     directory.replaceChildren();
-    for (const [name, url] of clinics.filter(([name]) => name.toLowerCase().includes(query))) {
+    for (const [name] of clinics.filter(([name]) => name.toLowerCase().includes(query))) {
       const item = document.createElement("li");
-      const label = document.createElement(url ? "a" : "span");
-      label.textContent = name;
-      if (url) { label.href = url; label.target = "_blank"; label.rel = "noopener noreferrer"; }
-      item.append(label);
+      item.append(action(name,()=>{
+        showSearch(name);
+        reference.scrollIntoView({block:"nearest"});
+      }, "clinic"));
       directory.append(item);
     }
   }
@@ -218,18 +327,27 @@ for (const day of ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"
   document.querySelector("#day").add(new Option(day, day));
 }
 const examSelect = document.querySelector("#exam");
-fetch("/api/services").then(response => response.json()).then(services => {
+localRequest("/api/services").then(response => response.json()).then(services => {
   for (const [id, name] of services) examSelect.add(new Option(name, id));
   examSelect.add(new Option("Painless gastroscopy (sedated)", "SVC013-sedated"));
   examSelect.add(new Option("Painless colonoscopy (sedated)", "SVC014-sedated"));
 }).catch(() => { examSelect.add(new Option("Reload to see available exams", "")); });
+function updateExamLabel() {
+  const solo=document.querySelector("#department").value==="TEST_ONLY";
+  examSelect.required=solo;
+  examSelect.options[0].text=solo?"Choose the test on your letter":"Consultation only";
+  document.querySelector("#exam-label").textContent=solo?"Booked test":"Additional booked exam";
+}
+document.querySelector("#department").onchange=updateExamLabel;
 document.querySelector("#booking").onsubmit = event => {
   event.preventDefault();
   const value = id => document.getElementById(id).value;
   const exam = value("exam") ? " Also booked: " + examSelect.selectedOptions[0].text + "." : " Consultation only.";
   const booking = {clinic:value("department"), day:value("day"), time:value("slot"),
     service:value("exam").split("-")[0], sedated:value("exam").endsWith("-sedated")};
-  send("I have booked " + value("department") + " on " + value("day") + " at " + value("slot") + "." + exam, booking);
+  const solo=booking.clinic==="TEST_ONLY";
+  const label=solo?examSelect.selectedOptions[0].text:booking.clinic;
+  send("I have booked " + label + " on " + value("day") + " at " + value("slot") + "." + (solo?"":exam), booking);
   document.querySelector(".booked").open = false;
 };
 newCase();

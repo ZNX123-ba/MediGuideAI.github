@@ -16,7 +16,7 @@ class VisitTests(unittest.TestCase):
             answer = (a.prepare_booking(GI, 'Monday','09:30') if mode == 'form' else
                       a.run('I have booked Gastroenterology & Hepatology on Monday at 09:30. Consultation only.', web=True))
             for term in ('meal and pain diary', 'previous abdominal investigations', 'Monday 09:30',
-                         '09:45–10:15','enquiry point', 'Only the consultation', DISCLAIMER):
+                         'check-in starts at 09:30', '10:00–10:30','enquiry point', 'Only the consultation', DISCLAIMER):
                 self.assertIn(term, answer)
             self.assertNotIn('Before registering', answer)
             self.assertIn('triage nurse now', a.run('I passed black, tarry stools.', web=True))

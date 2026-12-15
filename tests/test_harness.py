@@ -16,7 +16,7 @@ class HarnessTests(unittest.TestCase):
         agent = Agent()
         answer = asthma(agent)
         self.assertIn("Respiratory Medicine [KB007]", answer)
-        self.assertIn("Specialty information:", answer)
+        self.assertNotIn("https://", answer)
         self.assertIn("Pending appointment", answer)
         pack = agent.run("I have booked an afternoon appointment. What should I bring?")
         self.assertEqual((agent.profile.age, agent.profile.sex, agent.profile.duration), (36, "female", "three months"))
@@ -80,7 +80,7 @@ class HarnessTests(unittest.TestCase):
                 answer = agent.run(reply)
                 self.assertIn("Otorhinolaryngology (ENT) [KB046]", answer)
                 self.assertNotIn("Has your hearing suddenly dropped", answer)
-                self.assertIn("otorhinolaryngology-ent", answer)
+                self.assertNotIn("https://", answer)
 
     def test_ear_sudden_change_overrides_denial_or_blockage(self):
         for reply in ("Yes.", "My hearing dropped suddenly.",

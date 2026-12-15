@@ -1,6 +1,6 @@
 import unittest
 from mediguide.agent import Agent
-from mediguide.library import NOTES,CARDS,SOURCES
+from mediguide.library import NOTES,VISITS,DOCS
 from data.visit_plan import LINKS,SERVICES,compose
 QUESTION="No, I feel fine. I need to book a Resting ECG. Can I do it the same day"
 
@@ -21,7 +21,9 @@ class Scheduling(unittest.TestCase):
         self.assertIn("60–90",a.run('Can I do it today?',web=True))
         self.assertIn('KB001',probe.data['supporting_files']['pathways'])
         self.assertIn('SVC011',probe.data['services'])
-        self.assertEqual((len(NOTES),len(CARDS),len(SOURCES)),(67,64,35))
+        self.assertEqual((len(NOTES),len(VISITS),len(DOCS)),(67,67,13))
+        self.assertNotIn("sources.csv",DOCS)
+        self.assertNotIn("department_cards.txt",DOCS)
         self.assertIn("triage nurse now",a.run(QUESTION+" But now I have chest pain.",web=True))
 
     def test_links(self):

@@ -16,7 +16,7 @@ FILES = [ROOT / 'data' / name for name in ('knowledge_base.jsonl', 'first_visit.
 MODEL = ROOT / 'models'
 DB = ROOT / 'data' / 'search.sqlite3'
 FIELDS = 'id action topic utterance condition department rationale clarifying_question next_step source_scope source_url'.split()
-GROUPS = [('topic',), ('utterance',), ('condition','clarifying_question'), ('rationale','next_step'), ('id','action','department','source_scope','source_url')]
+GROUPS = [('topic',), ('utterance',), ('condition','clarifying_question'), ('rationale','next_step'), ('id','action','department','source_scope')]
 TOKEN = re.compile('[a-z0-9]+')
 
 def normalize(s):
@@ -59,8 +59,8 @@ class Search:
             else:
                 self.records = {key:json.loads(record) for key,record,_ in rows}
                 self.matrix = np.stack([np.frombuffer(row[2],dtype=np.float32) for row in rows]).reshape(len(rows),len(GROUPS),-1)
-        self.fields = [set(normalize(v) for v in row.values() if v) for row in self.records.values()]
-        self.words = [set(TOKEN.findall(' '.join(row.values()).lower())) for row in self.records.values()]
+        self.fields = [set(normalize(v) for k,v in row.items() if v and k!='source_url') for row in self.records.values()]
+        self.words = [set(TOKEN.findall(' '.join(v for k,v in row.items() if k!='source_url').lower())) for row in self.records.values()]
 
     def encode(self,texts,source=False):
         tokens = self.tokenizer.encode_batch(texts)
@@ -71,6 +71,20 @@ class Search:
         states = self.session.run(None,feed)[0]
         pooled = (states*feed['attention_mask'][:,:,None].astype(np.float32)).sum(axis=1)
         return pooled/np.maximum(np.linalg.norm(pooled,axis=1,keepdims=True),1e-8)
+
+    def reference_vectors(self):
+        from .library import extra_segments
+        if not hasattr(self,"auxiliary"):
+            groups = extra_segments()
+            chunks = [text for row in groups.values() for text in row]
+            vectors = np.vstack([self.encode(chunks[i:i+12], True) for i in range(0,len(chunks),12)])
+            self.auxiliary = list(groups), vectors.reshape(len(groups),5,-1)
+        return self.auxiliary
+
+    def reference_scores(self,text):
+        keys, vectors = self.reference_vectors()
+        query = self.encode([text])[0]
+        return {**dict(zip(self.keys,self.matrix @ query)), **dict(zip(keys,vectors @ query))}
 
     def query(self,text,limit=5):
         normalized = normalize(text)

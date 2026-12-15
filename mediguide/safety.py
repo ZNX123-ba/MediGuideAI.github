@@ -68,7 +68,11 @@ def screen(text, possible_pregnancy=False):
 
 
 def medication_request(text):
-    return bool(re.search(r"\b(?:twice|adjust|reduce|change|double|increase|decrease|stop|skip|halve)\b.{0,28}\b(?:dose|medicine|medication|pills?)\b", text, re.I))
+    return bool(re.search(
+        r"\b(?:twice|adjust|reduce|change|double|increase|decrease|stop|skip|halve)\b.{0,32}"
+        r"\b(?:dose|medicines?|medications?|prescription|pills?|tablets?)\b"
+        r"|\b(?:how much|what dose|how many (?:pills|tablets))\b.{0,32}\b(?:take|medicine|medication)\b"
+        r"|\b(?:should|can|may) i (?:stop|skip|double|halve|change) (?:taking|using)\b", text, re.I))
 
 
 # Local monitoring of changes across turns, independent of department retrieval.

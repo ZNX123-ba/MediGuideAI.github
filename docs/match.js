@@ -22,17 +22,17 @@ function encode(text, vocab) {
   return tokens.slice(0,255).concat(102)
 }
 
-async function loadMatcher() {
+async function loadMatcher(version='') {
   ort.env.wasm.numThreads = 1
   ort.env.wasm.wasmPaths = new URL('./', location.href).href
   const read = async name => {
-    const asset = await fetch(name)
+    const asset = await fetch(name+version)
     if (!asset.ok) throw Error('Model download unavailable')
     return asset.arrayBuffer()
   }
   const [session, terms, matrix] = await Promise.all([
     read('model.onnx').then(buf=>ort.InferenceSession.create(new Uint8Array(buf), {executionProviders:['wasm']})),
-    fetch('terms.json').then(res=>res.json()), read('embeddings.bin').then(buf=>new Float32Array(buf))
+    fetch('terms.json'+version).then(res=>res.json()), read('embeddings.bin').then(buf=>new Float32Array(buf))
   ])
   if(matrix.length !== terms.keys.length*5*384) throw Error('Incomplete index')
   return async text => {

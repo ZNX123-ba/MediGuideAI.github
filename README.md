@@ -4,84 +4,51 @@
 
 MediGuide AI helps users explore hospital departments and plan a fictional visit. The demo is for education only. It has no connection to hospital appointments and is not clinically validated. Never enter real patient information.
 
-## Browser edition
+## What the published guide uses
 
-The `docs/` directory contains a snapshot of the published site, including the Python runtime, search model, knowledge records and licenses. It runs locally in the browser without API keys. To serve it on your computer, run the following from the project root and open http://localhost:8080.
+The English GitHub Pages app runs in the browser. It loads static assets from this project, including the Pyodide runtime, the course records and a local MiniLM search encoder. Questions and appointment details stay in the tab. There is no live booking, generative API, external search or retrieval from hospital websites. The browser restricts connections to the same origin. Use fictional examples only.
+
+Open **Search the knowledge base** and try `SVC011`, `Resting ECG`, `ABPM` or `KB046`. Choose **View full record** to see related cases, tests and source files. The **Browse all 13 project files** menu opens local text for review. Original reference URLs remain in the unmodified source archive. Search results and replies omit outbound citations. Viewing a reference does not change the chat state or create a booking.
+
+For a booked test with no consultation, select **Test only · no consultation** in the appointment form. Only give the test name and details stated on the appointment letter. For a symptom or a change in symptoms, use the chat and follow the hospital staff's instructions.
+
+## Active edition
+
+The 13 files listed in `mediguide/library.py` are pinned by digest in `data/manifest.json`. Historical files, the old department cards and the earlier source index are excluded. Technical files are available as reference text and cannot supply an additional diagnosis, clinic, order or medication instruction.
+
+| Files | Role |
+| --- | --- |
+| `knowledge_base.jsonl`, `first_visit.jsonl` | 90 main records and 3 first visits |
+| `routing_rules.json` | 26 priority, clarification and handoff records, also present in the main set |
+| `scenario_review.jsonl`, `test_links.json` | 67 visit plans, 48 conditional links across 46 scenarios |
+| `service_directory.jsonl` | 26 services with preparation, location, timing and contact details |
+| `visit_cards.txt`, `service_cards.txt`, `Pathway_Index.md` | Full cards, scenario notes and cross-references |
+| `workflow.txt`, supplied `README.md` | Workflow and interpretation conventions, available for review separately from clinical entries |
+| `visit_plan.py`, `export_cards.py` | Runtime plan composition and build-time regeneration checks |
+
+The library finds 119 unique IDs. Plan and test vectors can rank reference matches but cannot select a clinic or confirm an order. Language recognition, safety checks and the fixed disclaimer are application controls. The separate mock logistics under `skills/` and the experimental dialogue adapter are excluded from the published bundle. Neither the website nor the command-line entry point enables external model calls. The app can miss phrasings and return an incorrect match. Its coverage tests are not clinical validation.
+
+## Run and publish
+
+Serve the existing snapshot with the following command and open http://localhost:8080.
 
 ```sh
 python -m http.server 8080 --bind 127.0.0.1 --directory docs
 ```
 
-The first semantic search downloads model assets from the same site. A keyword search is available when model loading fails. Run `node tests/browser.cjs` with Node 22 or newer to test the bundled application. Editing Python source does not automatically refresh this snapshot.
-
-### Publishing to GitHub Pages
-
-GitHub Pages serves the files in `/docs` on `main` at [https://znx123-ba.github.io/MediGuideAI.github/](https://znx123-ba.github.io/MediGuideAI.github/). Push changes to that directory to update the live site. Keep asset paths relative to the project URL and retain `docs/.nojekyll` to serve the bundled files unchanged. Check the [deployment runs](https://github.com/ZNX123-ba/MediGuideAI.github/actions) after publishing.
-
-The browser edition runs the navigation rules and search locally. It needs no Python server, API key or ChatGPT account. Never include secrets in the published files.
-
-## Python edition
-
-Use Python 3.12 with SQLite FTS5 and install the dependencies in a virtual environment.
+To work on the Python version, use Python 3.12 and install dependencies in a virtual environment. Run the following commands from the project root.
 
 ```sh
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m mediguide.web
-```
-
-On Windows PowerShell, activate the environment with `.venv\Scripts\Activate.ps1`. The Python service starts on http://localhost:3000. Use it in a trusted development environment. The application rebuilds local SQLite indexes from the records and upload manifest. The static demo and the development server use different runtimes.
-
-## Local retrieval
-
-The model files under models/ are the tokenizer and quantized ONNX encoder from [sentence-transformers/all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) (Apache 2.0). The source paths are tokenizer.json and onnx/model_quint8_avx2.onnx, saved as tokenizer.json and model.onnx. The preview runs CPU inference locally. The index is rebuilt on startup if the inputs or model change.
-
-The SQLite documents table stores each full source record, filename and five normalized 384-dimensional float32 embeddings in the order defined by GROUPS in mediguide/search.py. The main file contains 90 records. Three supplemental first visits are indexed separately by source. Queries use cosine similarity, word overlap and exact matches. The reference panel shows up to eight hits. Scores are search signals, not clinical probabilities. The optional chat model receives matching rows under matched_records. No fine-tuning occurs. Emergency screening takes precedence. Never infer that a similar record proves eligibility.
-
-Run `python -m unittest discover -s tests -v` to check source coverage, sample paraphrases, safety and simulated model requests.
-
-## English website
-
-Run `python -m mediguide.web` from this directory and visit http://localhost:3000.
-Use fictional information. The website uses the supplied directory for locations and the course planning estimates for visit durations. The mock map and schedule below apply to the CLI. A structured booking bypasses model interpretation and preserves the matching case. Open safety checks remain reminders. Booking does not confirm clinical eligibility.
-
-The optional interpreter uses `mediguide/context.py` to select relevant records from both card files, reviews, test links, service records and routing rules. The supplied `data/visit_plan.py` produces scenario plans. A potential link cannot establish a booked test. No key is required for the local paths. Setting OPENAI_API_KEY on the server enables sending fictional chat data and retrieved material to OpenAI. Do not enter real patient data.
-
-## Run
-
-```sh
-python -m mediguide --offline
+python tools/build_pages.py
 python -m unittest discover -s tests -v
+node tests/browser.cjs
 ```
 
-For hybrid mode, provide `OPENAI_API_KEY` in the environment and run `python -m mediguide`.
-`MEDIGUIDE_MODEL` defaults to `gpt-4.1-mini`. The model receives fictional conversation context and candidate records, and returns structured evidence and an optional known scenario ID. The agent controls safety checks, routing confirmation, the displayed text and all logistics. Local mode remains available if the model cannot be reached. Use `/reset` for a new patient and `/quit` to exit.
+Use Node 22 or newer for the browser runtime checks. On Windows PowerShell activate the environment with `.venv\Scripts\Activate.ps1`. Run `python -m mediguide.web` for the Python development server on port 3000 or `python -m mediguide --offline` for the terminal guide.
 
-Try these turns in order:
+The build uses the two pinned Python helpers to verify both card files and the pathway index against the structured data. Review any new helper code before updating the manifest. The build packages the shared interface in `mediguide/web.html` with the browser adapter in `browser/`, regenerates the 93 triage, 67 planning and 26 service vector groups, and writes the static edition to `docs/`. Run it again after source edits. Retain `docs/.nojekyll` and push the updated `docs/` to `main` to deploy through GitHub Pages.
 
-1. `My asthma has been stable lately. Where can I book my usual review?`
-2. `I am 36, female. It has been stable for three months. No increased breathlessness and no blood.`
-3. `I have booked an afternoon appointment. What should I bring?`
-
-For a different case, reset and paste the full patient wording from a supplied visit card. Reply to the check and confirm the listed conditions. Natural-language coverage in local mode includes the two focused follow-up examples and the uploaded patient wording.
-
-## Layout
-
-| Path | Purpose |
-| --- | --- |
-| `mediguide/agent.py` | Dialogue state, scenario selection, booking and preparation gates, and the required response template |
-| `mediguide/dialogue.py` | Optional OpenAI dialogue interpreter |
-| `mediguide/safety.py` | Local red-flag and medication screening before model or logistics calls |
-| `mediguide/rules.py` | Deterministic engines for the five data-driven skills |
-| `skills/prep_rules.json` | Exact-order preparation and special considerations |
-| `skills/time_simulation.json` | Morning/afternoon schedules, consultation blocks and exam timing |
-| `skills/materials_checklist.json` | Registration, test-specific, fasting and surgery materials |
-| `skills/escort_logic.json` | Sedation, children, older adults and mobility support |
-| `skills/wayfinding.json` | Fictional building, floor and zone, plus a mock booking URL |
-| `data/` | Supplied outpatient, review, routing and service data plus local screening patterns and a supported-exam catalog |
-| `tests/` | Regression checks for the 67 supplied prompts, multi-turn state, safety bypass and prep rules |
-
-The booking URL uses the reserved `.example` domain. Specialty links point to the supplied hospital information. Clock times, map locations and escort policies labeled mock are fictional. The timing simulator assumes a separate, same-day test block only for an explicitly named booked test. It omits a combined finish if blocks do not fit. A consultation-first case never creates a test order. If a patient is instructed to fast, the appointment letter controls the interval and permitted fluids. A possible pregnancy is disclosed to imaging staff before X-ray. Menstrual guidance depends on the exact exam. Planned surgery and sedation follow the facility's own instructions.
-
-The prototype does not diagnose, book, validate authorizations or provide clinical clearance. Tests cover scripted examples and a stubbed model integration. The rules and LLM may both miss urgent paraphrases. Use fictional details only.
+The local search model uses the tokenizer and quantized ONNX encoder from sentence-transformers/all-MiniLM-L6-v2 (Apache 2.0). Bundled runtime and model licenses are in `docs/licenses/`. The first semantic search loads the model from the same site. A lexical fallback remains available if that fails.

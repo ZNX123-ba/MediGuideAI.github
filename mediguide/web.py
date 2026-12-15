@@ -9,20 +9,18 @@ from threading import Lock
 from time import monotonic
 
 from .agent import Agent
-from .search import INDEX
-from .dialogue import LLMDialogue
+from .catalog import search
+from .library import FILES
 from .rules import rows
 from .safety import screen, medication_request, signals
 
 PAGE = Path(__file__).with_name("web.html").read_bytes()
 SESSIONS = {}
 SESSION_LOCK = Lock()
-DIALOGUE = LLMDialogue.from_environment()
-PAGE = PAGE.replace(b"Course demo.", b"Course demo. " + (b"Model interpreter enabled." if DIALOGUE else b"Local semantic search and rules."))
 CLINICS = {}
 for row in rows("knowledge_base", "id").values():
     if row["action"] == "department":
-        CLINICS.setdefault(row["department"], row.get("source_url") or "")
+        CLINICS.setdefault(row["department"], "")
 SERVICES = rows("service_directory", "service_id")
 EXAMS = json.dumps([(key, row["service_name"]) for key, row in SERVICES.items()]).encode()
 DIRECTORY = json.dumps(sorted(CLINICS.items())).encode()
@@ -46,6 +44,8 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path in {"/", "/index.html"}:
             self.respond(200, PAGE, "text/html")
+        elif self.path == "/api/files":
+            self.respond(200, json.dumps(FILES).encode())
         elif self.path == "/api/services":
             self.respond(200, EXAMS)
         elif self.path == "/api/departments":
@@ -64,7 +64,7 @@ class Handler(BaseHTTPRequestHandler):
                     raise ValueError
             except (ValueError, TypeError, KeyError):
                 return self.respond(400,b'{"error":"Enter a search term."}')
-            matches = [INDEX.records[k] for k,score,_ in INDEX.query(query,8) if score >= .32]
+            matches = search(query)
             return self.respond(200,json.dumps(matches).encode())
         if self.path != "/api/chat":
             return self.respond(404, b'{"error":"Not found."}')
@@ -78,7 +78,7 @@ class Handler(BaseHTTPRequestHandler):
             booking = data.get("booking")
             message = data.get("message", "")
             if booking is not None:
-                if not isinstance(booking, dict) or booking["clinic"] not in CLINICS:
+                if not isinstance(booking, dict) or booking["clinic"] not in [*CLINICS,"TEST_ONLY"]:
                     raise ValueError
                 if booking["day"] not in "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split():
                     raise ValueError
@@ -107,7 +107,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self.respond(503, b'{"error":"The demo is busy. Please try again shortly."}')
             if not token:
                 token = secrets.token_urlsafe(24)
-                SESSIONS[token] = Agent(DIALOGUE), Lock(), now
+                SESSIONS[token] = Agent(course_only=True), Lock(), now
             agent, lock, _ = SESSIONS[token]
             SESSIONS[token] = agent, lock, now
 

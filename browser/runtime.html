@@ -1,0 +1,34 @@
+<script src="ort.wasm.min.js"></script>
+<script src="match.js?v=__BUILD__"></script>
+<script src="pyodide.js"></script>
+<script>
+const statusLine=document.getElementById("startup");
+const engine=Promise.all([loadPyodide({indexURL:new URL("./",location.href).href}),fetch("guide.json?v=__BUILD__").then(r=>r.json())]).then(([py,files])=>{
+for(const dir of ["mediguide","skills","data"])py.FS.mkdirTree(py.FS.cwd()+"/"+dir);
+for(const [path,body] of Object.entries(files))py.FS.writeFile(path,body);
+py.runPython(files["bridge.py"]);
+statusLine.textContent="Fictional cases only · No live bookings · Search stays in this browser";
+return py.globals.get("respond");
+}).catch(e=>{statusLine.textContent="Guide unavailable. Reload to try again.";throw e});
+let matcher;
+async function localRequest(path,options={}) {
+  const run=await engine;
+  const raw=options.body||"{}";
+  const first=run(path,raw);
+  const {encode}=JSON.parse(first);
+  if(!encode) return new Response(first);
+  statusLine.textContent="Searching locally… Loading the local search model.";
+  let similarities={};
+  try {
+    matcher=matcher||loadMatcher("?v=__BUILD__");
+    const match=await matcher;
+    similarities=await match(encode);
+    statusLine.textContent="Fictional cases only · No live bookings · Search stays in this browser";
+  } catch {
+    statusLine.textContent="Course demo · Using keyword search · Fictional cases only";
+    matcher=null;
+  }
+  return new Response(run(path,JSON.stringify({...JSON.parse(raw),similarities})));
+}
+
+</script>

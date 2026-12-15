@@ -42,5 +42,35 @@ for(const phrase of ['weeksNo','weeks No','weeks. No','weeksno','weeksNO','weeks
 }
 const extra=await query({message:scenario+" But I vomited blood."})
 assert(extra.reply.includes("R007"))
+const library=await query({},'/api/files')
+assert.equal(library.length,13)
+for(const file of library){
+ const [doc]=await query({query:file},'/api/search')
+ assert(doc.reference_text && doc.id===file && !/https?:/.test(doc.reference_text))
+}
+for(const r of JSON.parse(files["data/routing_rules.json"])){
+ const result=await query({message:r.utterance})
+ assert(result.reply.includes("["+r.id+"]"),r.id)
+}
+for(const f of ['knowledge_base.jsonl','first_visit.jsonl','service_directory.jsonl']){
+ for(const line of files["data/"+f].trim().split("\n")){
+  const row=JSON.parse(line),id=row.id||row.service_id
+  const [record]=await query({query:id},'/api/search')
+  assert.equal(record.id,id)
+  assert(!/https?:/.test(JSON.stringify(record)))
+  if(row.service_id){
+   const pack=await query({booking:{clinic:"TEST_ONLY",service:id,day:'Friday',time:'09:00'}})
+   assert(pack.reply.includes(row.preparation) && pack.reply.includes(row.companion))
+   assert(!pack.reply.includes("https:"))
+  }
+ }
+}
+const [ecg]=await query({query:"Resting ECG"},'/api/search')
+assert.equal(ecg.id,"SVC011")
+assert(ecg.related.includes("KB001"))
+assert.equal((await query({query:"SVC999"},'/api/search')).length,0)
+const ct=await query({message:"How should I prepare for CT?"})
+assert(ct.reply.includes("contrast"))
+assert((await query({message:"with contrast",session:ct.session})).reply.includes("SVC006"))
 console.log('QA passed')
 })().catch(e=>{console.error(e);process.exitCode=1})

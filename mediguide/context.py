@@ -1,29 +1,10 @@
 """Ground dialogue in scenario and service evidence, keeping orders separate."""
 import re
 from data.visit_plan import LINKS, SERVICES, REVIEWS, compose
-from .rules import ROOT, load
 from .search import INDEX
-from .library import references
+from .library import references, VISITS, EXAMS, ROUTING, named_services
 
-
-def cards(name):
-    text = (ROOT / "data" / (name + "_cards.txt")).read_text(encoding="utf8")
-    return {s.split()[0]: s.strip() for s in re.split(r"(?m)(?=^(?:KB|NEW|SVC)\d{3} \|)", text) if s.strip()}
-
-
-VISITS, EXAMS = cards("visit"), cards("service")
-RULES = [{k: r[k] for k in ("id", "action", "condition", "topic")} for r in load("data", "routing_rules")]
-
-
-def named_services(text):
-    matches = set()
-    for sid, row in SERVICES.items():
-        aliases = [sid, row["service_name"], *row["search_terms"].split("; ")]
-        if sid == "SVC015":
-            aliases.append("24-hour blood pressure monitor")
-        if any(re.search(r"\b" + re.escape(a) + r"\b", text, re.I) for a in aliases):
-            matches.add(sid)
-    return matches
+RULES = list(ROUTING.values())
 
 
 def context(text, profile, scenarios, candidate, hits=None):
