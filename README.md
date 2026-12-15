@@ -1,6 +1,6 @@
 # MediGuide AI
 
-[Open the English demo](https://mediguide-visit-guide.lovelygala64.chatgpt.site/)
+**[Open MediGuide AI on GitHub Pages](https://znx123-ba.github.io/MediGuideAI.github/)** · English demo · No sign-in required
 
 MediGuide AI helps users explore hospital departments and plan a fictional visit. The demo is for education only. It has no connection to hospital appointments and is not clinically validated. Never enter real patient information.
 
@@ -13,6 +13,12 @@ python -m http.server 8080 --bind 127.0.0.1 --directory docs
 ```
 
 The first semantic search downloads model assets from the same site. A keyword search is available when model loading fails. Run `node tests/browser.cjs` with Node 22 or newer to test the bundled application. Editing Python source does not automatically refresh this snapshot.
+
+### Publishing to GitHub Pages
+
+GitHub Pages serves the files in `/docs` on `main` at [https://znx123-ba.github.io/MediGuideAI.github/](https://znx123-ba.github.io/MediGuideAI.github/). Push changes to that directory to update the live site. Keep asset paths relative to the project URL and retain `docs/.nojekyll` to serve the bundled files unchanged. Check the [deployment runs](https://github.com/ZNX123-ba/MediGuideAI.github/actions) after publishing.
+
+The browser edition runs the navigation rules and search locally. It needs no Python server, API key or ChatGPT account. Never include secrets in the published files.
 
 ## Python edition
 
